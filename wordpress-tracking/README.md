@@ -52,3 +52,9 @@ SHA-256 `4a626f5a2c56e22eafdd6b2d2108efcb4d508f991aab74f892e1cf7a08c84970`
 Engellektuel-WordPress-1.12.8.zip üzerinde WordPress 7.2, PHP 8.3 ve SQLite ile temiz kurulum, modül durumları, profil seçimi, çerez reddi, kayıt sayımı ve kaldırma denendi. Plugin Check 2.2.0 statik denetimi 0 hata ve 30 uyarı verdi. Bunlar doğrudan sorgu (14), önbellek (13) ve LiteSpeed kancaları (3) ile ilgilidir. Site indirmeleri değiştirilmedi. WordPress.org başvurusu yapılmadı.
 
 SHA-256 `3fc91decc2d2a03cea81509b414ee25536db34bb0ee6ee48afe92c3c73eb3152`
+
+### Dizin adayı 1.12.9
+
+Engellektuel-WordPress-1.12.9.zip, WordPress 7.2 ve PHP 8.3 ile SQLite üzerinde temiz kurulum ve 1.12.8 üzerinden yükseltme testlerinden geçti. Rapor toplamları kısa süreli önbelleğe alınıyor ve yeni karar kaydıyla yenileniyor. CSV testinde 503 kayıt dışa aktarıldı. Plugin Check 2.2.0 statik taramasında 0 hata ve 18 uyarı kaldı (10 doğrudan sorgu, 6 önbellek, 2 LiteSpeed kancası). Site dağıtım paketi değiştirilmedi.
+
+SHA-256 `b7761b5ca3af2297497e03edc63752ff8d2b04511bae03320ab8039971253644`
