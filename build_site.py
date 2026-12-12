@@ -9,9 +9,9 @@ from build_social_links import footer_social_links
 
 
 LANGUAGES = {
-    "tr": "Türkçe", "en": "English", "ru": "Русский", "de": "Deutsch",
-    "fr": "Français", "el": "Ελληνικά", "az": "Azərbaycanca", "tk": "Türkmençe",
-    "ar": "العربية", "fa": "فارسی", "zh": "简体中文",
+    "tr": "Türkçe", "en": "English", "de": "Deutsch", "fr": "Français",
+    "ru": "Русский", "az": "Azərbaycanca", "tk": "Türkmençe", "el": "Ελληνικά",
+    "zh": "简体中文", "ar": "العربية", "fa": "فارسی",
 }
 ORIGIN = "https://erisim-dugmesi-aykan.aykaninal.chatgpt.site"
 MENU_GUIDE_SLUG = "erisilebilirlik-menusu-rehberi"

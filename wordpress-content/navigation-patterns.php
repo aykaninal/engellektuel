@@ -182,7 +182,8 @@ add_action('init', static function () {
         $account = array('button', $spec['account'], add_query_arg('lang', $lang, account_url()));
         foreach (array('header' => __('Header'), 'footer' => __('Footer')) as $area => $title) {
             $content = $area === 'footer' ? pattern_footer_row($lang, $spec, $pages)
-                : pattern_navigation($lang, $spec, $pages) . "\n\n" . content_blocks(array($account), $pages);
+                : pattern_navigation($lang, $spec, $pages) . "\n\n" . content_blocks(array($account), $pages)
+                    . "\n\n" . block('shortcode', '[engellektuel_language_switcher]');
             register_block_pattern('engellektuel/' . $area . '-' . $lang, array(
                 'title' => 'Engellektuel · ' . $title . ' · ' . $language,
                 'categories' => array($area), 'blockTypes' => array('core/template-part/' . $area),

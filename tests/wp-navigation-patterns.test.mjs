@@ -54,6 +54,26 @@ test('the packaged member portal includes its rendered menus and both local styl
   }
 });
 
+test('WordPress block-theme header and footer can use editable template parts', () => {
+  const layout = file('public-layout.php');
+  const page = file('public-page.php');
+  const patterns = file('navigation-patterns.php');
+  assert.match(layout, /function public_block_template_part_content\(\$slug\)/);
+  assert.match(layout, /wp_is_block_theme\(\)/);
+  assert.ok(layout.includes("get_block_template(get_stylesheet() . '//' . $slug, 'wp_template_part')"));
+  assert.match(page, /public_block_template_part_content\('header'\)/);
+  assert.match(page, /public_block_template_part_content\('footer'\)/);
+  assert.match(patterns, /block\('shortcode', '\[engellektuel_language_switcher\]'\)/);
+});
+
+test('the automatic language choice comes first and RTL languages are grouped at the end', () => {
+  const expected = ['tr', 'en', 'de', 'fr', 'ru', 'az', 'tk', 'el', 'zh', 'ar', 'fa'];
+  assert.deepEqual(Object.keys(JSON.parse(file('languages.json'))), expected);
+  const languagePicker = file('home-language.php');
+  assert.match(languagePicker, /class="eng-public-auto-language" data-engellektuel-language="auto"/);
+  assert.match(languagePicker, /eng-public-auto-icon/);
+});
+
 test('WordPress offers email and password sign-in and registration while the hosted portal retains its platform login', () => {
   const wp = file('account/panel.html');
   for (const id of ['login-email', 'login-password', 'open-register', 'member-logout']) {

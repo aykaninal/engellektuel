@@ -74,7 +74,8 @@ function edition_switcher($post, $key, $current, $in_header = false) {
         return '<img class="eng-public-flag" src="' . esc_url(plugins_url('flags/' . $code . '.png', __FILE__)) .
             '" alt="" width="26" height="19">';
     };
-    $items = '<li><a data-engellektuel-language="auto" href="' . esc_url(add_query_arg('eng_select', 'auto', get_permalink($post))) . '">' .
+    $auto_icon = '<svg class="eng-public-auto-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 7h14M5 17h14"/></svg>';
+    $items = '<li><a class="eng-public-auto-language" data-engellektuel-language="auto" href="' . esc_url(add_query_arg('eng_select', 'auto', get_permalink($post))) . '">' . $auto_icon .
         esc_html(!is_wp_error($copy) ? $copy['home']['deviceLanguage'] : $names[$current]) . '</a></li>';
     foreach ($names as $lang => $name) {
         $alternate = edition_pages($lang)[$key] ?? null;

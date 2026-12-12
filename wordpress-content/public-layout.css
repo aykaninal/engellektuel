@@ -230,6 +230,8 @@ body.admin-bar.eng-public-layout {
     color: #18263d;
     text-decoration: none;
 }
+.eng-public-header .eng-editions a.eng-public-auto-language { font-weight: 750; }
+.eng-public-header .eng-public-auto-icon { width: 1.1rem; height: 1.1rem; flex: 0 0 1.1rem; margin-inline-end: .55rem; vertical-align: middle; fill: none; stroke: currentColor; stroke-width: 1.6; }
 .eng-public-header .eng-editions a:is(:hover, [aria-current]),
 .eng-public-header :is(.eng-public-account, .eng-public-toggle, .eng-editions summary):hover {
     background: #edf0fd;
