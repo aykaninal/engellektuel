@@ -4,9 +4,9 @@
 
 | Paket | Teslim sürümü | Başlangıç dosyası |
 | --- | --- | --- |
-| Engellektüel V9 site | 9.7.0 | engellektuel-v9/engellektuel-v9.php |
+| Engellektüel V9 site | 9.7.1 | engellektuel-v9/engellektuel-v9.php |
 | Erişilebilirlik ve çerez yönetimi | 1.12.5 | erisim-dugmesi/erisim-dugmesi.php |
-| Ayrı içerik eklentisi | 1.16.8 | engellektuel-icerik/engellektuel-icerik.php |
+| Ayrı içerik eklentisi | 1.16.9 | engellektuel-icerik/engellektuel-icerik.php |
 
 [Dosya listesi ve SHA-256 değerleri](versions.json) teslim paketlerinin içeriğini tanımlar. Depodaki 1.8.0 uygulamasının wordpress ve wordpress-content kaynakları ayrı bir geliştirme hattıdır. Oradaki 1.11.3 ve 1.16.3 başlıkları bu teslimlerden eskidir. Bu dizin tek başına paketlerin kaynak kodunu içermez. Eski derlemeyi teslim sürümünün üzerine kurmayın.
 
@@ -33,9 +33,9 @@
 5. İzole WordPress üzerinde kurulum, yükseltme, kaldırma ve sayfa testlerini yapın. Onaydan sonra birleştirin. Yayın ayrı bir adımdır.
 
 ```sh
-python3 scripts/wp-track.py --site Engellektuel-V9.7.0-Site.zip \
+python3 scripts/wp-track.py --site Engellektuel-V9.7.1-Site.zip \
   --plugin Engellektuel-WordPress-1.12.5.zip \
-  --content Engellektuel-Icerik-1.16.8.zip
+  --content Engellektuel-Icerik-1.16.9.zip
 ```
 
 Parametresiz kontrol yalnızca kayıt yapısını ve site ile eklenti arasındaki eşleşmeyi doğrular. ZIP verildiğinde dosyalar diske çıkarılmadan karşılaştırılır. Site içindeki eklenti için iç dosya listesinin ve sürümün sıralanmış JSON özet değeri kullanılır. Böylece sıkıştırma tarihi değişse bile aynı içerik tanınır. Üye kayıtlarını, özel bağlantı anahtarlarını ve sunucu ayarlarını eklemeyin.
