@@ -6,7 +6,8 @@
   "scripts": {
     "build": "python3 build.py && node central/build-worker.mjs",
     "dev": "node central/preview.mjs",
-    "db:generate": "drizzle-kit generate"
+    "db:generate": "drizzle-kit generate",
+    "locales:check": "node scripts/check-locales.mjs"
   },
   "devDependencies": {
     "drizzle-kit": "0.31.10",

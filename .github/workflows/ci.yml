@@ -24,5 +24,6 @@ jobs:
           python-version: "3.12"
       - run: npm ci
       - run: node scripts/prepare-local.mjs
+      - run: npm run locales:check
       - run: npm run build
       - run: node --test tests/*.test.mjs central/tests/*.test.mjs
