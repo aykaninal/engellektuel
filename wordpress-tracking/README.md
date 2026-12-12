@@ -46,3 +46,9 @@ Parametresiz kontrol yalnızca kayıt yapısını ve site ile eklenti arasındak
 Engellektuel-WordPress-1.12.7.zip yalnızca dizin adayıdır. Site paketindeki 1.12.6 değişmedi. GPLv2 veya sonrası lisansı, yerel betikler, isteğe bağlı tanıtım bağlantıları ve mobil çerez bildirimi düzeltmesi eklendi. WordPress 6.2.6 üzerinde yükseltme ve 6.5.5 üzerinde temiz kurulum PHP 8.3 ile sınandı. Resmî Plugin Check ve güncel WordPress sürümünde doğrulama bekliyor.
 
 SHA-256 `4a626f5a2c56e22eafdd6b2d2108efcb4d508f991aab74f892e1cf7a08c84970`
+
+### Dizin adayı 1.12.8
+
+Engellektuel-WordPress-1.12.8.zip üzerinde WordPress 7.2, PHP 8.3 ve SQLite ile temiz kurulum, modül durumları, profil seçimi, çerez reddi, kayıt sayımı ve kaldırma denendi. Plugin Check 2.2.0 statik denetimi 0 hata ve 30 uyarı verdi. Bunlar doğrudan sorgu (14), önbellek (13) ve LiteSpeed kancaları (3) ile ilgilidir. Site indirmeleri değiştirilmedi. WordPress.org başvurusu yapılmadı.
+
+SHA-256 `3fc91decc2d2a03cea81509b414ee25536db34bb0ee6ee48afe92c3c73eb3152`
