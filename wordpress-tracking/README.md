@@ -1,10 +1,10 @@
 # WordPress sürüm takibi
 
-12 Aralık 2026 tarihinde teslim edilen dosyalar esas alındı. Bu tablo canlı sitenin kurulu sürümlerini göstermez.
+13 Aralık 2026 itibarıyla hazırlanan dosyalar esas alındı. Bu tablo canlı sitenin kurulu sürümlerini göstermez.
 
 | Paket | Teslim sürümü | Başlangıç dosyası |
 | --- | --- | --- |
-| Engellektüel V9 site | 9.6.6 | engellektuel-v9/engellektuel-v9.php |
+| Engellektüel V9 site | 9.7.0 | engellektuel-v9/engellektuel-v9.php |
 | Erişilebilirlik ve çerez yönetimi | 1.12.5 | erisim-dugmesi/erisim-dugmesi.php |
 | Ayrı içerik eklentisi | 1.16.8 | engellektuel-icerik/engellektuel-icerik.php |
 
@@ -15,6 +15,7 @@
 | Alan | Paket içindeki dosyalar | Kontrol |
 | --- | --- | --- |
 | Ana sayfa | home.html, portal.php | Üç kart, başlık ve özet hizası |
+| Üyeliksiz kurulum | guest.php, guest.html, downloads/ | Altı indirme, kurulum rehberi ve Wix betiği |
 | Blog | extra.php, blog-shell.html | /?eng_v9=blog&dil=tr, kapaklar, sayfalama |
 | Yazı detayı | portal.php, blog-shell.html | Etiketler, yorum, üst ve alt menü |
 | Demo | demo.html | Menü ve seçili dilde kılavuz |
@@ -32,7 +33,7 @@
 5. İzole WordPress üzerinde kurulum, yükseltme, kaldırma ve sayfa testlerini yapın. Onaydan sonra birleştirin. Yayın ayrı bir adımdır.
 
 ```sh
-python3 scripts/wp-track.py --site Engellektuel-V9.6.6-Site.zip \
+python3 scripts/wp-track.py --site Engellektuel-V9.7.0-Site.zip \
   --plugin Engellektuel-WordPress-1.12.5.zip \
   --content Engellektuel-Icerik-1.16.8.zip
 ```

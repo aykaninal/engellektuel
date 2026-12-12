@@ -2,6 +2,7 @@
 
 ## Bekleyen değişiklikler
 
+- Site 9.7.0 için üyeliksiz indirme alanı, altı platform paketi ve ilgili kurulum yönergeleri hazırlandı. Üretim kurulumu bekliyor.
 - WordPress site 9.6.6, erişilebilirlik ve çerez eklentisi 1.12.5, içerik eklentisi 1.16.8 için dosya listesi ve çevrimdışı karşılaştırma eklendi. Canlı sürümler doğrulanmadı.
 ## 2026-12-12 · GitHub başlangıç kaydı
 
