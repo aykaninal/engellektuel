@@ -2,6 +2,7 @@
 
 ## Bekleyen değişiklikler
 
+- WordPress site 9.6.6, erişilebilirlik ve çerez eklentisi 1.12.5, içerik eklentisi 1.16.8 için dosya listesi ve çevrimdışı karşılaştırma eklendi. Canlı sürümler doğrulanmadı.
 ## 2026-12-12 · GitHub başlangıç kaydı
 
 - Erişilebilirlik projesinin 62 numaralı kaynak sürümünden mevcut paket sürümü 1.8.0 korundu. Kaynak commit'i 8573aa6bc67c9ce664e229fa7c4f069022e30070.

@@ -1,0 +1,40 @@
+# WordPress sürüm takibi
+
+12 Aralık 2026 tarihinde teslim edilen dosyalar esas alındı. Bu tablo canlı sitenin kurulu sürümlerini göstermez.
+
+| Paket | Teslim sürümü | Başlangıç dosyası |
+| --- | --- | --- |
+| Engellektüel V9 site | 9.6.6 | engellektuel-v9/engellektuel-v9.php |
+| Erişilebilirlik ve çerez yönetimi | 1.12.5 | erisim-dugmesi/erisim-dugmesi.php |
+| Ayrı içerik eklentisi | 1.16.8 | engellektuel-icerik/engellektuel-icerik.php |
+
+[Dosya listesi ve SHA-256 değerleri](versions.json) teslim paketlerinin içeriğini tanımlar. Depodaki 1.8.0 uygulamasının wordpress ve wordpress-content kaynakları ayrı bir geliştirme hattıdır. Oradaki 1.11.3 ve 1.16.3 başlıkları bu teslimlerden eskidir. Bu dizin tek başına paketlerin kaynak kodunu içermez. Eski derlemeyi teslim sürümünün üzerine kurmayın.
+
+## Sayfa ve bileşen haritası
+
+| Alan | Paket içindeki dosyalar | Kontrol |
+| --- | --- | --- |
+| Ana sayfa | home.html, portal.php | Üç kart, başlık ve özet hizası |
+| Blog | extra.php, blog-shell.html | /?eng_v9=blog&dil=tr, kapaklar, sayfalama |
+| Yazı detayı | portal.php, blog-shell.html | Etiketler, yorum, üst ve alt menü |
+| Demo | demo.html | Menü ve seçili dilde kılavuz |
+| İletişim ve kılavuz | contact-*.html, guide-*.html | 12 dilde bağlantılar |
+| Üyelik | member/portal.php, member/account/ | Giriş, siteler, indirilen eklenti |
+| Politikalar ve hizmetler | extra.php | Çerez ve gizlilik bağlantıları |
+| Yönetici paneli | admin-nav.php, consent-admin.php, assets/dashboard.css | Tek Engellektuel menüsü ve iki ayar ekranı |
+
+## Sonraki değişiklikler
+
+1. GitHub üzerinde güncel main dalını alın. Açık PR varsa aynı dosyaları etkileyip etkilemediğine bakın. Bu kayıttaki sürümü ve başlangıç commit kimliğini doğrulayın.
+2. İlgili paketi aşağıdaki komutla kontrol edin. Tek paket için yalnızca o seçeneği kullanabilirsiniz. Fark varsa dosyaları inceleyin ve doğru kaynağı belirlemeden ilerlemeyin.
+3. Ayrı dalda kaynakları değiştirin. PHP sürümünü, ilgili sabitleri ve tabloyu güncelleyin. Eklenti değiştiğinde site içindeki indirilebilir kopyayı da güncelleyin.
+4. Yeni paketleri hazırlayın. Bilinçli sürüm değişikliğinde aşağıdaki komuta `--record` ekleyin. Ardından aynı komutu bu seçenek olmadan tekrarlayın. Değişen dosyaları ve sürümleri PR içinde inceleyin.
+5. İzole WordPress üzerinde kurulum, yükseltme, kaldırma ve sayfa testlerini yapın. Onaydan sonra birleştirin. Yayın ayrı bir adımdır.
+
+```sh
+python3 scripts/wp-track.py --site Engellektuel-V9.6.6-Site.zip \
+  --plugin Engellektuel-WordPress-1.12.5.zip \
+  --content Engellektuel-Icerik-1.16.8.zip
+```
+
+Parametresiz kontrol yalnızca kayıt yapısını ve site ile eklenti arasındaki eşleşmeyi doğrular. ZIP verildiğinde dosyalar diske çıkarılmadan karşılaştırılır. Site içindeki eklenti için iç dosya listesinin ve sürümün sıralanmış JSON özet değeri kullanılır. Böylece sıkıştırma tarihi değişse bile aynı içerik tanınır. Üye kayıtlarını, özel bağlantı anahtarlarını ve sunucu ayarlarını eklemeyin.

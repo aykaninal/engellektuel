@@ -1,5 +1,7 @@
 # Engellektüel · Erişilebilirlik ve çerez tercihleri
 
+[WordPress sayfaları, eklentiler ve teslim sürümleri](wordpress-tracking/README.md)
+
 Bu depo, erişilebilirlik menüsü, çerez izinleri, tarayıcılar, üye paneli ve WordPress dağıtımlarının kaynaklarını içerir. GitHub'a kayıt yapmak canlı yayın adımı değildir.
 
 ## Yerel kurulum
