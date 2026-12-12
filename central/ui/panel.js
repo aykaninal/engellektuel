@@ -334,11 +334,11 @@
       expectedPolicyVersion:site.policyVersion, privacyUrl:''};
   }
   function embedCode(site, mode, icon) {
-    const source = 'https://engellektuel.com/?eng_embed=' + encodeURIComponent(site.key);
+    const source = 'https://engellektuel.com/menu.js';
     const iconAttribute = mode === 'cookies' ? '' : ' data-icon="' + icon + '"';
     const relay = site.memberEnabled && mode !== 'accessibility'
       ? ' data-member-endpoint="/.well-known/engellektuel/member-consent"' : '';
-    return '<script src="' + source + '" data-service="' + mode + '"' + iconAttribute + relay +
+    return '<script defer src="' + source + '" data-eng-site="' + encodeURIComponent(site.key) + '" data-service="' + mode + '"' + iconAttribute + relay +
       ' crossorigin="anonymous" referrerpolicy="origin"></script>';
   }
   function paintInstallation() {

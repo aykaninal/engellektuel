@@ -92,7 +92,7 @@ add_action( 'init', function () {
 add_action( 'wp_enqueue_scripts', function () {
     $key = edug_hosted_key();
     if ( $key ) {
-        wp_enqueue_script( 'engellektuel-hosted', edug_hosted_script_url( $key ), array(), EDUG_VERSION, false );
+        wp_enqueue_script( 'engellektuel-hosted', edug_hosted_script_url( $key ), array(), null, false );
     } elseif ( edug_options()['enabled'] && ( ! edug_hosted_mismatched_origin() || false !== get_option( 'edug_settings', false ) ) ) {
         wp_enqueue_script( 'erisim-dugmesi', edug_widget_url(), array(), EDUG_VERSION, true );
     }
@@ -111,6 +111,8 @@ add_filter( 'script_loader_tag', function ( $tag, $handle ) {
         $processor->set_attribute( 'data-' . $field, $settings[ $field ] );
     }
     if ( 'engellektuel-hosted' === $handle ) {
+        $processor->set_attribute( 'data-eng-site', edug_hosted_key() );
+        $processor->set_attribute( 'defer', 'defer' );
         if ( ! $settings['enabled'] ) {
             $processor->set_attribute( 'data-widget-disabled', 'true' );
         }

@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TRACK = ROOT / "wordpress-tracking"
 NESTED = "engellektuel-v9/member/account/engellektuel-wordpress.zip"
 HEADERS = {
+    'center': 'engellektuel-merkez/merkez.php',
     "site": "engellektuel-v9/engellektuel-v9.php",
     "plugin": "erisim-dugmesi/erisim-dugmesi.php",
     "content": "engellektuel-icerik/engellektuel-icerik.php",

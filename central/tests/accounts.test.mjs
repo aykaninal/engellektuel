@@ -268,7 +268,7 @@ test('site owner gets one localized installation mail per added site with their 
   assert.match(welcome.subject,/Hoş geldiniz/);
   assert.match(welcome.body,/Merhaba Aykan <Tester>/);
   assert.match(welcome.html,/Merhaba Aykan &lt;Tester&gt;/);
-  assert.match(welcome.body,new RegExp('https://engellektuel\\.com/\\?eng_embed='+created.body.siteKey+'" data-service="accessibility" data-icon="brand"'));
+  assert.match(welcome.body,new RegExp('https://engellektuel\\.com/menu\\.js" data-eng-site="'+created.body.siteKey+'" data-service="accessibility" data-icon="brand"'));
   assert.match(welcome.html,/&lt;script/);
   assert.doesNotMatch(welcome.html,/<script\b/i);
   assert.equal(welcome.recipient,'test@example.test');

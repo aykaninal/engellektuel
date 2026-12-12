@@ -6,7 +6,7 @@ define( 'EDUG_HOSTED_ORIGIN', 'https://erisim-dugmesi-aykan.aykaninal.chatgpt.si
 
 // Use the canonical public host directly so browsers never redirect cross-origin preflights.
 function edug_hosted_script_url( $key ) {
-    return 'https://engellektuel.com/?eng_embed=' . rawurlencode( $key );
+    return 'https://engellektuel.com/menu.js';
 }
 
 function edug_hosted_origin( $url ) {
@@ -114,8 +114,8 @@ function edug_hosted_parse_code( $input ) {
     }
     $url = trim( $input );
     if ( isset( $url[0] ) && '<' === $url[0] ) {
-        $attributes = '(?:src|crossorigin|referrerpolicy|data-member-endpoint|data-service|data-icon)\s*=\s*(?:"[^"<>]*"|\'[^\'<>]*\')';
-        if ( ! preg_match( '~^<script(?:\s+' . $attributes . ')+\s*>\s*</script\s*>$~iD', $url )
+        $attributes = '(?:src|data-eng-site|crossorigin|referrerpolicy|data-member-endpoint|data-service|data-icon)\s*=\s*(?:"[^"<>]*"|\'[^\'<>]*\')';
+        if ( ! preg_match( '~^<script(?:\s+defer)?(?:\s+' . $attributes . ')+\s*>\s*</script\s*>$~iD', $url )
             || 1 !== preg_match_all( '~\ssrc\s*=~i', $url ) ) {
             return '';
         }
@@ -124,6 +124,10 @@ function edug_hosted_parse_code( $input ) {
             return '';
         }
         $url = $tag->get_attribute( 'src' );
+        if ( 'https://engellektuel.com/menu.js' === $url && 1 === preg_match_all( '~\sdata-eng-site\s*=~i', $input ) ) {
+            $key = $tag->get_attribute( 'data-eng-site' );
+            return is_string($key) && wp_is_uuid(strtolower($key),4) ? strtolower($key) : '';
+        }
     }
     if ( is_string( $url ) && preg_match( '~^https://(?:www\.)?engellektuel\.com/\?eng_embed=([a-fA-F0-9-]{36})$~D', $url, $branded ) ) {
         return wp_is_uuid( strtolower( $branded[1] ), 4 ) ? strtolower( $branded[1] ) : '';
