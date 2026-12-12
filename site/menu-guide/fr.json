@@ -1,0 +1,26 @@
+{
+  "title": "Guide du menu d’accessibilité",
+  "intro": "Utilisez le menu pour agrandir le texte, suivre une ligne pendant la lecture ou changer les couleurs. Essayez un réglage directement sur cette page.",
+  "openLabel": "Essayer le menu ici",
+  "startTitle": "Comment utiliser le menu ?",
+  "steps": [
+    "Appuyez sur le « e » d’Engellektuel dans un coin de la page, ou sur les touches Alt + U.",
+    "Le menu s’ouvre sur « {quick} ». Choisissez l’un des huit profils ou ouvrez « {settings} » pour régler chaque outil. Dans chaque onglet, le lien « {guide} » se trouve en haut du menu, à côté du raccourci Alt + U.",
+    "Fermez le menu avec la croix ou la touche Échap. Vos réglages restent actifs sur la page."
+  ],
+  "tasksTitle": "Que souhaitez-vous faire ?",
+  "questions": [
+    "Comment agrandir le texte pour le lire plus facilement ?",
+    "Comment changer les couleurs et le contraste ?",
+    "Comment suivre ma ligne de lecture ou limiter les mouvements qui me distraient ?",
+    "Comment repérer les liens, les titres, mon pointeur ou l’élément sélectionné au clavier ?",
+    "Comment écouter le texte ou vérifier les libellés de la page ?"
+  ],
+  "profilesTitle": "Profils prêts à l’emploi",
+  "profilesIntro": "Un profil applique plusieurs réglages ensemble. Vous pouvez en utiliser un à la fois. Sélectionnez-le à nouveau pour le désactiver. Vous retrouvez vos préférences précédentes et gardez les réglages modifiés à la main.",
+  "navTitle": "Parcourir la page",
+  "navText": "Dans « {navigation} », choisissez un titre, une région de la page, un lien ou une image avec description. Le focus clavier se déplace sur cet élément. Si le menu couvre presque tout l’écran, il se ferme automatiquement.",
+  "resetTitle": "Revenir à l’affichage initial",
+  "resetText": "Choisissez « {reset} » dans le menu pour retrouver l’affichage par défaut.",
+  "contentsLabel": "Dans ce guide"
+}

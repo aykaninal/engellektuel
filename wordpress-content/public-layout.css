@@ -1,0 +1,326 @@
+/* The managed template supplies its own page frame. Other WordPress pages keep their theme. */
+body.eng-public-layout {
+    --eng-gutter: clamp(1rem, 3vw, 3rem);
+    --eng-frame: 90rem;
+    --eng-admin-offset: 0px;
+    margin: 0;
+    padding: 0;
+    color: #15223b;
+    background: #fff;
+    font: 1rem/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+body.admin-bar.eng-public-layout {
+    --eng-admin-offset: var(--wp-admin--admin-bar--height, 32px);
+}
+.eng-public-layout .eng-public-row,
+.eng-public-layout .eng-public-main {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: var(--eng-frame);
+    margin-inline: auto;
+    padding-inline: var(--eng-gutter);
+}
+.eng-public-layout .eng-public-content,
+.eng-public-content > .eng-studio-page {
+    box-sizing: border-box;
+    inline-size: 100%;
+    max-inline-size: none;
+    min-inline-size: 0;
+    margin-inline: 0;
+}
+.eng-public-content > .eng-studio-page { padding-inline: 0; }
+.eng-public-main { min-block-size: 55vh; }
+.eng-public-layout .eng-public-title {
+    margin: clamp(1.5rem, 4vw, 3rem) 0 0;
+    color: #142139;
+    font: 740 clamp(2rem, 4.3vw, 4rem)/1.08 system-ui, sans-serif;
+    letter-spacing: -.04em;
+    overflow-wrap: anywhere;
+}
+.eng-public-main :where([id]) {
+    scroll-margin-block-start: calc(6rem + var(--eng-admin-offset));
+}
+.eng-public-sr-only, .eng-public-skip:not(:focus) {
+    position: absolute !important;
+    inline-size: 1px !important;
+    block-size: 1px !important;
+    margin: -1px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    clip-path: inset(50%);
+    overflow: hidden;
+    white-space: nowrap;
+}
+.eng-public-skip:focus {
+    position: fixed;
+    z-index: 10000;
+    inset-block-start: calc(.5rem + var(--eng-admin-offset));
+    inset-inline-start: var(--eng-gutter);
+    padding: .65rem 1rem;
+    border-radius: .65rem;
+    background: #fff;
+    color: #263bb8;
+}
+.eng-public-layout :is(.eng-public-header, .eng-public-footer, .eng-public-skip) :focus-visible,
+.eng-public-layout .eng-public-skip:focus-visible {
+    outline: 3px solid #3449dc;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 3px #fff;
+}
+.eng-public-layout .eng-public-header {
+    position: sticky;
+    z-index: 100;
+    inset-block-start: var(--eng-admin-offset);
+    border-block-end: 1px solid #dce1ee;
+    background: #fff;
+}
+.eng-public-bar, .eng-public-foot, .eng-public-tools, .eng-public-social {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .65rem 1.15rem;
+}
+.eng-public-bar {
+    min-block-size: 5rem;
+    padding-block: .55rem;
+    justify-content: space-between;
+}
+.eng-public-layout .eng-public-brand {
+    display: inline-flex;
+    flex: 0 1 auto;
+    align-items: center;
+    min-block-size: 44px;
+    max-inline-size: 100%;
+    text-decoration: none;
+}
+.eng-public-brand img {
+    display: block;
+    width: clamp(12.8rem, 17vw, 15.3rem);
+    max-width: 100%;
+    height: auto;
+}
+.eng-public-layout :is(.eng-public-nav, .eng-public-footer-nav) ul {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .1rem clamp(.1rem, .5vw, .6rem);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+:is(.eng-public-nav, .eng-public-footer-nav) li { margin: 0; padding: 0; }
+.eng-public-layout :is(.eng-public-nav, .eng-public-footer-nav) a {
+    display: inline-flex;
+    align-items: center;
+    box-sizing: border-box;
+    min-block-size: 44px;
+    padding: .4rem .42rem;
+    border-radius: .5rem;
+    color: #18263d;
+    font: 650 .98rem/1.35 system-ui, sans-serif;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+.eng-public-layout :is(.eng-public-nav, .eng-public-footer-nav) a:is(:hover, [aria-current]) {
+    color: #273bb8;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: .3em;
+}
+.eng-public-layout .eng-public-nav a[data-eng-key="demo"] {
+    gap: .5rem;
+    padding-inline: 1rem;
+    border: 1px solid #283bbb;
+    border-radius: 100vmax;
+    background: #3449dc;
+    color: #fff;
+}
+.eng-public-nav a[data-eng-key="demo"]::before {
+    content: "";
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: .3rem 0 .3rem .47rem;
+    border-color: transparent transparent transparent currentColor;
+}
+.eng-public-layout .eng-public-nav a[data-eng-key="demo"]:hover { background: #2639ae; }
+.eng-public-tools { gap: .5rem; margin-inline-start: auto; }
+.eng-public-layout .eng-public-account, .eng-public-header .eng-editions summary,
+.eng-public-header .eng-public-toggle {
+    box-sizing: border-box;
+    min-block-size: 44px;
+    margin: 0;
+    padding: .55rem .82rem;
+    border: 1px solid #c5ccdc;
+    border-radius: .75rem;
+    background: #fff;
+    color: #18263d;
+    font: 620 .94rem/1.35 system-ui, sans-serif;
+    text-decoration: none;
+    cursor: pointer;
+}
+.eng-public-layout .eng-public-account,
+.eng-public-header .eng-editions summary {
+    display: inline-flex;
+    align-items: center;
+    gap: .45rem;
+}
+.eng-public-header .eng-editions {
+    position: relative;
+    max-width: 100%;
+    margin: 0;
+}
+.eng-public-header .eng-editions summary {
+    justify-content: center;
+    min-width: 56px;
+    border-radius: 100vmax;
+    list-style: none;
+}
+.eng-public-header img.eng-public-flag {
+    display: inline-block;
+    flex: none;
+    width: 26px;
+    height: 19px;
+    border: 1px solid #a7b2c4;
+    border-radius: .2rem;
+    object-fit: cover;
+}
+.eng-public-header .eng-editions summary::-webkit-details-marker { display: none; }
+.eng-public-header .eng-editions summary::after {
+    display: block;
+    width: .4em;
+    height: .4em;
+    margin-inline-start: .15rem;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: translateY(-.13em) rotate(45deg);
+    content: "";
+}
+.eng-public-header .eng-editions[open] summary::after {
+    transform: translateY(.14em) rotate(225deg);
+}
+.eng-public-header .eng-editions ul {
+    position: absolute;
+    z-index: 1;
+    inset-block-start: calc(100% + .4rem);
+    inset-inline-end: 0;
+    display: grid;
+    gap: .125rem;
+    width: min(15rem, 75vw);
+    max-height: min(60vh, 25rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    margin: 0;
+    padding: .5rem;
+    border: 1px solid #c5ccdc;
+    border-radius: .85rem;
+    background: #fff;
+    box-shadow: 0 .75rem 2rem #192a521e;
+    list-style: none;
+    box-sizing: border-box;
+}
+.eng-public-header .eng-editions a {
+    display: flex;
+    gap: .6rem;
+    align-items: center;
+    min-height: 44px;
+    box-sizing: border-box;
+    padding: .4rem .75rem;
+    border-radius: .5rem;
+    color: #18263d;
+    text-decoration: none;
+}
+.eng-public-header .eng-editions a:is(:hover, [aria-current]),
+.eng-public-header :is(.eng-public-account, .eng-public-toggle, .eng-editions summary):hover {
+    background: #edf0fd;
+    color: #273bb8;
+}
+.eng-public-header .eng-public-toggle { display: none; }
+.eng-public-footer {
+    margin-block-start: clamp(2rem, 6vw, 5rem);
+    border-block-start: 1px solid #dce1ee;
+    background: #f4f6fc;
+}
+.eng-public-foot {
+    justify-content: space-between;
+    padding-block: 1.4rem;
+}
+.eng-public-foot .eng-public-brand img { width: 10.5rem; }
+.eng-public-social .eg-footer-channels svg {
+    color: inherit;
+    stroke: currentColor;
+    fill: none;
+}
+@media (min-width: 68.01rem) and (max-width: 75rem) {
+    .eng-public-bar, .eng-public-foot { column-gap: .65rem; }
+    .eng-public-bar .eng-public-brand img { width: 11rem; }
+    .eng-public-foot .eng-public-brand img { width: 8.5rem; }
+    .eng-public-social .eg-footer-channels { gap: .3rem; }
+    .eng-public-social .eg-footer-whatsapp { padding-inline: .65rem; }
+    .eng-public-layout :is(.eng-public-nav, .eng-public-footer-nav) a {
+        padding-inline: .28rem;
+        font-size: .94rem;
+    }
+    .eng-public-layout .eng-public-nav a[data-eng-key="demo"] { padding-inline: .85rem; }
+}
+@media (max-width: 68rem) {
+    .eng-public-bar {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto auto;
+        gap: .4rem .65rem;
+        min-block-size: 4.2rem;
+    }
+    .eng-public-bar > .eng-public-brand { grid-area: 1 / 1; justify-self: start; }
+    .eng-public-bar > .eng-public-tools { grid-area: 1 / 2; }
+    .eng-public-bar > .eng-public-toggle:not([hidden]) {
+        grid-area: 1 / 3;
+        display: inline-grid;
+        place-items: center;
+        width: 44px;
+        padding: .5rem;
+    }
+    .eng-public-toggle svg { width: 1.35rem; height: 1.35rem; }
+    .eng-public-toggle[aria-expanded="true"] { border-color: #3449dc; background: #edf0fd; }
+    .eng-public-bar > .eng-public-nav {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        min-width: 0;
+    }
+    .eng-public-header[data-eng-menu="closed"] .eng-public-nav { display: none; }
+    .eng-public-layout .eng-public-nav ul { padding-block: .25rem; }
+    .eng-public-header:not([data-eng-menu]) { position: relative; inset-block-start: auto; }
+    .eng-public-header[data-eng-menu="open"] {
+        max-height: calc(100vh - var(--eng-admin-offset));
+        max-height: calc(100dvh - var(--eng-admin-offset));
+        overflow-y: auto;
+    }
+}
+@media (max-width: 36rem) {
+    .eng-public-bar { gap: .3rem; }
+    .eng-public-bar .eng-public-brand img { width: clamp(9.875rem, 48vw, 12.2rem); }
+    .eng-public-bar > .eng-public-tools { display: contents; }
+    .eng-public-language { grid-area: 1 / 2; }
+    .eng-public-bar .eng-public-account { grid-column: 1 / -1; grid-row: 3; justify-self: start; }
+    .eng-public-header[data-eng-menu="closed"] .eng-public-account { display: none; }
+    .eng-public-header .eng-editions summary { padding-inline: .5rem; }
+    .eng-public-layout .eng-public-nav ul { display: grid; grid-template-columns: 1fr 1fr; }
+    .eng-public-foot { align-items: flex-start; flex-direction: column; gap: 1rem; }
+    .eng-public-foot .eng-public-brand img { width: 10.5rem; }
+}
+@media (max-width: 21rem) {
+    .eng-public-layout .eng-public-foot { padding-inline: .75rem; }
+}
+@media (max-width: 600px) {
+    body.admin-bar.eng-public-layout { --eng-admin-offset: 0px; }
+}
+@media (forced-colors: active) {
+    .eng-public-social .eg-footer-channels > a {
+        color: LinkText;
+        background: Canvas;
+        border-color: LinkText;
+    }
+    .eng-public-layout a:focus-visible, .eng-public-layout button:focus-visible,
+    .eng-public-layout summary:focus-visible { outline-color: Highlight; }
+    .eng-public-layout .eng-public-nav a[aria-current],
+    .eng-public-header .eng-public-toggle[aria-expanded="true"] { border: 2px solid Highlight; }
+}

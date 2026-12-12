@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="{{htmlLang}}" dir="{{direction}}" data-entry="{{entry}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fbfcff">
+  <meta name="description" content="{{homeDescription}}">
+  <title>{{homeSeoTitle}}</title>
+  <link rel="canonical" href="{{canonicalUrl}}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Engellektuel">
+  <meta property="og:title" content="{{homeSeoTitle}}">
+  <meta property="og:description" content="{{homeDescription}}">
+  <meta property="og:url" content="{{canonicalUrl}}">
+  <meta property="og:image" content="{{origin}}{{heroArtPath}}">
+  <meta property="og:image:alt" content="{{heroArtAlt}}">
+  <meta property="og:image:width" content="{{heroArtWidth}}"><meta property="og:image:height" content="{{heroArtHeight}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{{siteSchema}}</script>
+  {{alternateLinks}}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/studio-mark.css">
+  <script defer src="/central-ui/header-height.js"></script>
+  <link rel="stylesheet" href="/engellektuel-flags.css">
+  <link rel="stylesheet" href="/studio-home.css">
+  <link rel="stylesheet" href="/home-scanners.css">
+  <link rel="stylesheet" href="/home-standards.css">
+  <link rel="stylesheet" href="/hero-reference-art.css">
+  <link rel="stylesheet" href="/home-privacy.css">
+  <link rel="stylesheet" href="/studio-system.css">
+  <script defer src="/studio-nav.js"></script>
+  <script defer src="/engellektuel-flags.js"></script>
+  <script defer src="/scan-address.js"></script>
+  <script defer src="/home-scanners.js"></script>
+  <script defer src="/studio-home.js"></script>
+  <script defer src="/erisim-dugmesi.js" data-position="right" data-language="{{htmlLang}}"></script>
+  <link rel="stylesheet" href="/site-navigation.css">
+  <link rel="stylesheet" href="/footer-social.css">
+</head>
+<body class="edition-home">
+  <a class="skip" href="#icerik">{{skip}}</a>
+  <header data-sticky-mast class="studio-head site-mast">
+    <div class="frame header-row mast-inner">
+      {{studioBrand}}
+      <nav class="main-nav" data-site-nav="primary" aria-label="{{nav}}">{{primaryLinks}}</nav>
+      <div class="head-actions">
+        <div class="language"><select id="studio-language" aria-label="{{language}}">{{languageOptions}}</select></div>
+        <a class="panel-link" href="/panel?lang={{code}}">{{ownerNav}}<svg class="studio-arrow" aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+      </div>
+    </div>
+  </header>
+  <main id="icerik" tabindex="-1">
+    <div class="edition-scan frame">{{scanEntry}}</div>
+
+    <section class="edition-hero frame" aria-labelledby="ana-baslik">
+      <div class="hero-copy">
+        <h2 id="ana-baslik">{{headlineLines}}</h2>
+        <p>{{studioIntro}}</p>
+        <div class="hero-actions">
+          <a class="button primary demo-cta" href="/hizmetleri-dene.html?lang={{code}}">{{demo}}</a>
+          <a class="text-link hero-guide" href="#cerez-ve-riza">{{privacyJump}} <svg class="edition-arrow" aria-hidden="true" viewBox="0 0 20 20" focusable="false"><path d="M10 3v14m-6-6 6 6 6-6"/></svg></a>
+        </div>
+      </div>
+      {{heroReferenceArt}}
+    </section>
+
+    {{homeStandards}}
+
+    <section class="edition-services frame" id="hizmetler" aria-labelledby="hizmet-baslik">
+      <h2 id="hizmet-baslik">{{studioServiceTitle}}</h2>
+      <div class="service-grid">
+        <article class="service-card access-card" id="erisilebilirlik" aria-labelledby="menu-baslik">
+          <div class="card-intro">
+            <h3 id="menu-baslik">{{navAccessibility}}</h3>
+            <p>{{studioAccessText}}</p>
+          </div>
+          <div class="card-art type-art" aria-hidden="true">
+            <span class="type-paper"><b>Aa</b><i></i><i></i></span>
+          </div>
+          <div class="card-actions">
+            <a class="text-link" href="{{menuGuidePath}}">{{menuGuideTitle}}</a>
+            <a class="text-link service-detail" href="/erisilebilirlik-{{code}}.html" aria-label="{{navAccessibility}} · {{studioMore}}">{{studioMore}} <svg class="edition-arrow" aria-hidden="true" viewBox="0 0 20 20" focusable="false"><path d="M2.5 10h15m-6-6 6 6-6 6"/></svg></a>
+          </div>
+        </article>
+        <article class="service-card cookie-card" id="cerez-izinleri" aria-labelledby="cerez-baslik">
+          <div class="card-intro">
+            <h3 id="cerez-baslik">{{navCookies}}</h3>
+            <p>{{studioCookieText}}</p>
+          </div>
+          <div class="card-art switch-art" aria-hidden="true">
+            <div class="switch-plate"><i></i><i></i></div>
+          </div>
+          <div class="card-actions">
+            <a class="text-link service-detail" href="/cerez-izinleri-{{code}}.html" aria-label="{{navCookies}} · {{studioMore}}">{{studioMore}} <svg class="edition-arrow" aria-hidden="true" viewBox="0 0 20 20" focusable="false"><path d="M2.5 10h15m-6-6 6 6-6 6"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    {{homePrivacy}}
+
+    <section class="edition-play" id="canli-ornek" aria-labelledby="ornegi-dene">
+      <div class="frame play-spread">
+        <div class="play-copy">
+          <h2 id="ornegi-dene">{{studioLiveTitle}}</h2>
+          <p>{{studioLiveIntro}}</p>
+          <a class="play-more demo-cta" href="/hizmetleri-dene.html?lang={{code}}">{{studioFullDemo}}</a>
+        </div>
+        <div class="studio-widget">
+          <div role="tablist" id="studio-tabs" aria-label="{{studioExample}}">
+            <button type="button" id="studio-tab-read" role="tab" aria-selected="true" aria-controls="studio-read"><span class="tab-glyph glyph-read" aria-hidden="true">Aa</span>{{studioReadTab}}</button>
+            <button type="button" id="studio-tab-cookies" role="tab" aria-selected="false" aria-controls="studio-cookies" tabindex="-1"><span class="tab-glyph glyph-cookie" aria-hidden="true"></span>{{studioCookieTab}}</button>
+          </div>
+          <div id="studio-read" role="tabpanel" aria-labelledby="studio-tab-read" tabindex="0">
+            <p class="sample-sentence" id="studio-sentence">{{studioWitness}}</p>
+            <div class="sample-setting">
+              <span id="sample-size-label">{{size}}</span>
+              <div class="stepper">
+                <button type="button" id="studio-shrink" aria-label="{{studioShrink}}" disabled>−</button>
+                <output id="studio-size" aria-labelledby="sample-size-label" aria-live="polite">100%</output>
+                <button type="button" id="studio-grow" aria-label="{{studioGrow}}">+</button>
+              </div>
+            </div>
+          </div>
+          <div id="studio-cookies" role="tabpanel" aria-labelledby="studio-tab-cookies" tabindex="0" hidden>
+            <label class="consent-choice"><span>{{studioNecessary}}</span><input id="studio-necessary" type="checkbox" checked disabled></label>
+            <label class="consent-choice"><span>{{studioAnalytics}}</span><input id="studio-analytics" type="checkbox"></label>
+            <div class="consent-result"><button type="button" id="studio-save">{{studioSave}}</button><p id="studio-consent-status" role="status" aria-live="polite" data-yes="{{studioSavedYes}}" data-no="{{studioSavedNo}}"></p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="edition-setup frame" id="kurulum" aria-labelledby="kurulum-baslik">
+      <div class="setup-copy">
+        <h2 id="kurulum-baslik">{{studioStepsTitle}}</h2>
+        <div class="setup-actions">
+          <a class="button primary" href="/panel?lang={{code}}&amp;view=add">{{add}}</a>
+          <a class="text-link" href="/kurulum-{{code}}.html#kurulum">{{goSetup}}</a>
+        </div>
+      </div>
+      <ol class="steps">
+        <li><h3>{{stepSiteTitle}}</h3><p>{{stepSiteText}}</p></li>
+        <li><h3>{{stepServiceTitle}}</h3><p>{{stepServiceText}}</p></li>
+        <li><h3>{{stepInstallTitle}}</h3><p>{{stepInstallText}}</p></li>
+      </ol>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="frame foot-row site-footer-inner">
+    {{studioBrand}}
+    <nav class="site-footer-nav" data-site-nav="primary" aria-label="{{footerNav}}">{{primaryLinks}}</nav>
+    {{footerSocial}}
+  </div></footer>
+</body>
+</html>

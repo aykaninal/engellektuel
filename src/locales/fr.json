@@ -1,0 +1,307 @@
+{
+  "choices": {
+    "size": [
+      "Taille du texte",
+      "Par défaut",
+      "125 %",
+      "150 %",
+      "200 %"
+    ],
+    "line": [
+      "Interligne",
+      "Par défaut",
+      "1,7×",
+      "2×",
+      "2,4×"
+    ],
+    "spacing": [
+      "Espacement des lettres",
+      "Par défaut",
+      "Léger",
+      "Moyen",
+      "Large"
+    ],
+    "font": [
+      "Police de caractères",
+      "Police du site",
+      "Sans empattement",
+      "Avec empattement",
+      "Chasse fixe"
+    ],
+    "align": [
+      "Alignement du texte",
+      "Alignement du site",
+      "À gauche",
+      "Centré",
+      "À droite"
+    ],
+    "contrast": [
+      "Contraste",
+      "Couleurs du site",
+      "Fond clair",
+      "Fond sombre"
+    ],
+    "cursor": [
+      "Pointeur de souris",
+      "Pointeur du site",
+      "Grand pointeur sombre",
+      "Grand pointeur blanc"
+    ],
+    "images": [
+      "Masquer les images"
+    ],
+    "motion": [
+      "Suspendre les animations"
+    ],
+    "tooltip": [
+      "Infobulles"
+    ],
+    "magnify": [
+      "Loupe de texte"
+    ],
+    "guide": [
+      "Guide de lecture"
+    ],
+    "mask": [
+      "Masque de lecture"
+    ],
+    "links": [
+      "Souligner les liens"
+    ],
+    "focus": [
+      "Renforcer le focus clavier"
+    ],
+    "mute": [
+      "Couper le son des médias"
+    ],
+    "targets": [
+      "Agrandir les zones cliquables"
+    ],
+    "reader": [
+      "Mode lecture"
+    ],
+    "colorFilter": [
+      "Filtre pour le daltonisme",
+      "Désactivé",
+      "Protanopie (rouge)",
+      "Deutéranopie (vert)",
+      "Tritanopie (bleu et jaune)"
+    ],
+    "mono": [
+      "Niveaux de gris"
+    ],
+    "saturation": [
+      "Saturation",
+      "Par défaut",
+      "Faible",
+      "Vive"
+    ],
+    "brightness": [
+      "Luminosité",
+      "Par défaut",
+      "Atténuée",
+      "Élevée"
+    ],
+    "strength": [
+      "Niveau de contraste",
+      "Par défaut",
+      "Modéré",
+      "Élevé"
+    ],
+    "autoNight": [
+      "Mode sombre automatique"
+    ],
+    "headingHighlight": [
+      "Mettre les titres en évidence"
+    ],
+    "hoverHighlight": [
+      "Mettre en évidence l’élément survolé"
+    ],
+    "textColor": [
+      "Couleur du texte",
+      "Couleur du site",
+      "Encre foncée",
+      "Blanc",
+      "Bleu",
+      "Violet",
+      "Vert foncé",
+      "Crème"
+    ],
+    "headingColor": [
+      "Couleur des titres",
+      "Couleur du site",
+      "Encre foncée",
+      "Blanc",
+      "Bleu",
+      "Violet",
+      "Vert foncé",
+      "Crème"
+    ],
+    "backgroundColor": [
+      "Couleur de fond",
+      "Couleur du site",
+      "Encre foncée",
+      "Blanc",
+      "Bleu",
+      "Violet",
+      "Vert foncé",
+      "Crème"
+    ]
+  },
+  "profiles": [
+    "Mode lecture",
+    "Basse vision",
+    "Mode concentration",
+    "Visibilité renforcée",
+    "Réduire les mouvements",
+    "Navigation au clavier",
+    "Clic facilité",
+    "Lecture et dyslexie",
+    "Daltonisme"
+  ],
+  "profileHelp": [
+    "Utilise une police simple, espace les lignes et réduit la largeur des longs paragraphes. Survolez un élément pour lire sa description si le site en fournit une. Les animations sont également mises en pause.",
+    "Affiche le texte à 150 % sur un fond sombre. Le pointeur agrandi se repère plus facilement à l’écran.",
+    "Assombrit le contenu au-dessus et au-dessous de la ligne de lecture, réduit les mouvements et coupe le son des médias. Touchez une autre ligne pour déplacer la bande de lecture.",
+    "Applique un fond clair à fort contraste et met en évidence les titres et les liens.",
+    "Met en pause les animations et les vidéos en cours de lecture et désactive les effets de transition.",
+    "Souligne les liens. Un cadre indique l’élément actif lors des déplacements avec la touche Tab.",
+    "Agrandit le pointeur et la zone de clic des boutons. Un cadre suit votre position lorsque vous avancez avec la touche de tabulation.",
+    "Utilise une police simple et espace les lettres et les lignes. Le sens d’écriture de la page est conservé.",
+    "Encadre les liens et l’élément sélectionné au clavier. Essayez les trois filtres et gardez celui qui vous permet de mieux distinguer les couleurs."
+  ],
+  "copy": {
+    "quickProfilesHint": "Choisissez un profil pour appliquer ses réglages. Vous pouvez les modifier dans Réglages.",
+    "quickProfilesTitle": "Profils rapides",
+    "tabHelp": "Aide",
+    "tabQuickProfiles": "Réglages rapides",
+    "quick": "Réglages rapides",
+    "contrastSettings": "Contraste",
+    "contrastTheme": "Thème de fond",
+    "helpSections": "Ouvrir ou fermer une section",
+    "panelHeading": "Paramètres d’accessibilité",
+    "colorFilterHint": "Choisissez un filtre. Les couleurs de la page changent aussitôt.",
+    "languageTitle": "Choisissez la langue du menu",
+    "languageHint": "Le menu s’ouvre dans la langue de votre navigateur. Vous pouvez choisir une autre langue ici.",
+    "languageBack": "Fermer le choix de la langue",
+    "tabProfiles": "Profils",
+    "tabSettings": "Réglages",
+    "tabNavigate": "Navigation dans la page",
+    "profileIntro": "Choisissez un profil, puis ajustez les réglages à votre convenance.",
+    "keyboardHelp": "Raccourcis clavier",
+    "helpToggle": "Ouvrir ou fermer le menu",
+    "helpClose": "Fermer le menu",
+    "helpNext": "Avancer ou reculer parmi les options",
+    "helpTabs": "Les flèches gauche et droite changent d’onglet. Début passe au premier onglet et Fin au dernier.",
+    "navHeadings": "Titres",
+    "navRegions": "Zones de la page",
+    "navLinks": "Liens",
+    "navLevel": "Titre de niveau {level}",
+    "navNoRegions": "Aucune zone de navigation trouvée sur cette page.",
+    "navNoLinks": "Aucun lien nommé trouvé sur cette page.",
+    "navMore": "Afficher plus",
+    "navMain": "Contenu principal",
+    "navHeader": "En-tête de page",
+    "navFooter": "Pied de page",
+    "navNavigation": "Menu de navigation",
+    "navAside": "Contenu complémentaire",
+    "navSearch": "Recherche",
+    "decrease": "Diminuer",
+    "increase": "Augmenter",
+    "title": "Menu d’accessibilité",
+    "launch": "Ouvrir le menu d’accessibilité",
+    "close": "Fermer le menu",
+    "profiles": "Profils prédéfinis",
+    "type": "Texte et contenu",
+    "read": "Lecture et navigation",
+    "tools": "Outils de la page",
+    "colors": "Couleurs",
+    "nightHint": "Applique un fond sombre lorsque votre appareil passe en mode sombre. Un thème clair ou sombre choisi manuellement reste prioritaire.",
+    "reset": "Réinitialiser les réglages",
+    "refreshed": "Les réglages par défaut ont été rétablis.",
+    "off": "Désactivé",
+    "on": "Activé",
+    "default": "Affichage par défaut",
+    "active": "Réglages actifs : {count}",
+    "language": "Langue du menu",
+    "headings": "Aller à un titre",
+    "scan": "Vérifier les libellés",
+    "speech": "Lire le texte à voix haute",
+    "stop": "Arrêter la lecture",
+    "empty": "Aucun texte à lire sur cette page.",
+    "nosound": "La lecture à voix haute nécessite une voix de synthèse disponible dans votre navigateur.",
+    "speaking": "La lecture a commencé.",
+    "finished": "La lecture est terminée.",
+    "stopped": "La lecture a été interrompue.",
+    "zeroHeadings": "Aucun titre visible sur cette page.",
+    "scanIntro": "Vérification des noms et des libellés de la page",
+    "altIssue": "Images sans attribut alt",
+    "controlIssue": "Champs de formulaire sans nom détecté",
+    "buttonIssue": "Boutons ou liens sans nom détecté",
+    "scanHint": "Ces résultats vous aident à vérifier la page manuellement.",
+    "closeResult": "Fermer le résultat",
+    "statement": "Informations sur l’accessibilité",
+    "feedback": "Envoyer un commentaire",
+    "guideLink": "Guide du menu",
+    "opensInNewTab": "S’ouvre dans un nouvel onglet",
+    "poweredBy": "Proposé par Engellektuel.com",
+    "presetOff": "Le profil a été désactivé.",
+    "readHint": "Pour déplacer le guide ou le masque de lecture, touchez une ligne, déplacez le pointeur ou maintenez Alt et appuyez sur la flèche du haut ou du bas.",
+    "bubbleHint": "Pour utiliser la loupe ou afficher une infobulle, touchez le texte, survolez-le avec le pointeur ou accédez à l’élément au clavier.",
+    "automatic": "Automatique · Utiliser la langue du navigateur",
+    "aiLabel": "Suggestions de libellés par l’IA de l’appareil",
+    "aiBusy": "Préparation des suggestions…",
+    "aiError": "Le modèle de votre appareil n’a pas pu proposer de libellé.",
+    "toolsGuide": "À quoi servent ces réglages ?",
+    "nightPurpose": "Suivre le thème de votre appareil",
+    "customColors": "Couleurs personnalisées",
+    "customColorHint": "La couleur du texte ou des titres est trop proche de celle du fond. Essayez une teinte plus claire ou plus foncée pour faciliter la lecture.",
+    "navImages": "Images avec description",
+    "navNoImages": "Aucune image avec description n’a été trouvée sur cette page.",
+    "navigationCategory": "Que recherchez-vous ?",
+    "navigationHint": "Choisissez un élément pour le rejoindre sur la page."
+  },
+  "toolHelp": {
+    "size": "Utilisez les boutons plus et moins pour régler le texte entre 100 % et 200 % de sa taille d’origine. Pour agrandir toute la page, images comprises, utilisez le zoom du navigateur.",
+    "font": "Appuyez pour comparer une police simple, une police à empattements, une police à chasse fixe et celle du site.",
+    "line": "Le bouton plus écarte les lignes. Utilisez le bouton moins pour les rapprocher.",
+    "align": "Aligne le texte à gauche, au centre ou à droite. Appuyez de nouveau pour revenir à la disposition du site.",
+    "spacing": "Réglez l’espace entre les lettres avec les boutons plus et moins. Le résultat est visible immédiatement dans le texte.",
+    "magnify": "Touchez ou survolez un texte pour en afficher un court extrait en gros caractères.",
+    "contrast": "Choisissez un fond clair ou sombre. Sélectionnez les couleurs du site pour retrouver son apparence initiale.",
+    "strength": "Choisissez un niveau de contraste dans la liste pour accentuer la différence entre les tons clairs et foncés.",
+    "mono": "Affiche la page en niveaux de gris. Appuyez de nouveau pour rétablir les couleurs.",
+    "saturation": "Rend les couleurs plus discrètes ou plus vives. Appuyez pour comparer les niveaux.",
+    "brightness": "Assombrit ou éclaircit le contenu de la page. La luminosité de votre écran reste inchangée.",
+    "colorFilter": "Dans les réglages, activez le filtre de couleur, puis choisissez l’un des trois filtres.",
+    "reader": "Réduit la largeur des longs paragraphes du contenu principal et espace les lignes pour faciliter le retour à la ligne suivante.",
+    "guide": "Une ligne horizontale indique où vous en êtes. Touchez une ligne ou appuyez sur Alt et la flèche vers le haut ou le bas pour la déplacer.",
+    "mask": "Assombrit la page au-dessus et au-dessous d’une bande de lecture. Touchez une ligne ou déplacez le pointeur pour déplacer la bande.",
+    "speech": "Sélectionnez du texte, puis appuyez pour l’écouter. Sans sélection, le navigateur lit le contenu principal de la page.",
+    "mute": "Coupe le son des lecteurs audio et vidéo de la page. Désactivez ce réglage pour rétablir l’état sonore précédent de chaque lecteur.",
+    "motion": "Met en pause les animations et les lecteurs vidéo propres à la page. Désactive aussi le défilement fluide et les effets de transition.",
+    "images": "Masque les images tout en conservant leur place dans la page. Appuyez de nouveau pour les réafficher au même endroit.",
+    "focus": "Encadre le lien, le bouton ou le champ que vous atteignez avec la touche de tabulation.",
+    "links": "Souligne et encadre les liens pour qu’ils se repèrent dans le texte.",
+    "cursor": "Choisissez un grand pointeur sombre ou blanc. Un contour contrasté vous aide à le repérer sur la page.",
+    "targets": "Agrandit la zone à toucher des boutons, des liens de navigation et de la plupart des champs de formulaire.",
+    "tooltip": "Touchez un élément, survolez-le ou placez-y le focus au clavier pour afficher sa description lorsque le site en fournit une.",
+    "scan": "Compte les images sans texte alternatif et les champs, boutons et liens dont le nom est introuvable. Le menu affiche les résultats pour cette page.",
+    "headingHighlight": "Encadre les titres pour vous aider à repérer le début de chaque section en parcourant la page.",
+    "hoverHighlight": "Survolez un lien, un bouton ou un champ de formulaire pour faire apparaître un cadre autour de cet élément.",
+    "textColor": "Choisissez une couleur pour le corps du texte. Les couleurs des titres et du fond se règlent séparément.",
+    "headingColor": "Choisissez une couleur pour les titres. Le corps du texte conserve sa propre couleur.",
+    "backgroundColor": "Choisissez une couleur de fond pour la page. Vous pouvez aussi ajuster la couleur du texte pour faciliter la lecture."
+  },
+  "profilePurpose": [
+    "Suivre plus facilement les longs passages",
+    "Lire en gros caractères sur fond sombre",
+    "Faire ressortir la ligne en cours",
+    "Faire ressortir les titres et les liens",
+    "Mettre en pause animations et vidéos",
+    "Repérer le focus du clavier",
+    "Agrandir le pointeur et les zones de clic",
+    "Espacer les lettres et les lignes",
+    "Distinguer les couleurs plus facilement"
+  ]
+}

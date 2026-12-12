@@ -1,0 +1,1 @@
+ALTER TABLE `hub_sites` ADD `service_mode` text DEFAULT 'both' NOT NULL;

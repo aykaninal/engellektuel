@@ -1,0 +1,45 @@
+.eng-privacy, .eng-privacy * {box-sizing:border-box}
+.eng-privacy {--egp-ink:#171b38;--egp-muted:#43516a;--egp-blue:#302c91;container-type:inline-size;scroll-margin-block-start:1rem;background:#fff;color:var(--egp-ink);font-family:inherit}
+.eng-privacy .egp-wrap {max-width:80rem;margin-inline:auto;padding:clamp(2.5rem,6vw,5.5rem) clamp(1rem,4vw,3.5rem)}
+.eng-privacy :is(h2,h3,h4,p) {margin:0;color:inherit;font-family:inherit}
+.eng-privacy .egp-cover {display:grid;grid-template-columns:1.05fr 1fr;align-items:stretch;overflow:hidden;background:#ececfb;border:1px solid #d5d5e9;border-radius:1.6rem}
+.eng-privacy .egp-lead {align-self:center;padding:clamp(1.5rem,4vw,3.5rem)}
+.eng-privacy .egp-lead h2 {font-size:clamp(2.1rem,4.7vw,4.4rem);font-weight:780;line-height:1.01;letter-spacing:-.046em;text-wrap:balance}
+.eng-privacy .egp-lead p {max-width:45ch;margin:.95rem 0 1.25rem;color:var(--egp-muted);font-size:clamp(1rem,1.4vw,1.18rem);line-height:1.55}
+.eng-privacy .egp-art {display:block;align-self:stretch;width:100%;height:100%;aspect-ratio:1.64;object-fit:cover;min-height:0}
+.eng-privacy .egp-action {display:inline-flex;align-items:center;justify-content:center;gap:.75em;min-height:2.8rem;padding:.55rem 1rem;border-radius:.6rem;background:var(--egp-ink);color:#fff;font-weight:650;text-decoration:none;line-height:1.35}
+.eng-privacy .egp-action:hover {background:var(--egp-blue)}
+.eng-privacy .egp-regulations,.eng-privacy .egp-install {margin-block-start:clamp(2rem,4vw,3.2rem)}
+.eng-privacy h3 {font-size:clamp(1.35rem,2.5vw,2.1rem);line-height:1.2;font-weight:740;letter-spacing:-.025em}
+.eng-privacy .egp-laws,.eng-privacy .egp-methods {display:grid;gap:clamp(.75rem,1.6vw,1.25rem);margin-block-start:1rem}
+.eng-privacy .egp-laws {grid-template-columns:repeat(3,minmax(0,1fr))}
+.eng-privacy .egp-law {padding:clamp(1rem,2.4vw,1.7rem);border:1px solid #dce0e9;border-radius:1rem;background:#fafbfd}
+.eng-privacy .egp-symbol {display:block;width:3rem;height:3rem;padding:.57rem;border-radius:.8rem;fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+.eng-privacy .egp-flag {display:block;width:3rem;height:auto;align-self:center;border-radius:.16rem}
+.eng-privacy .egp-gdpr .egp-symbol {background:#dedfff;color:#302c91}
+.eng-privacy .egp-lgpd .egp-symbol {background:#cdefdf;color:#19553f}
+.eng-privacy .egp-law-heading {display:flex;align-items:baseline;gap:.6rem .8rem;flex-wrap:wrap;margin-block:.9rem .4rem}
+.eng-privacy .egp-law-heading span {color:var(--egp-muted);font-size:.92rem}
+.eng-privacy h4 {font-size:clamp(1.2rem,1.8vw,1.55rem);font-weight:730;line-height:1.25;letter-spacing:-.022em}
+.eng-privacy .egp-laws p,.eng-privacy .egp-method p {color:var(--egp-muted);font-size:1rem;line-height:1.56}
+.eng-privacy .egp-methods {grid-template-columns:repeat(2,minmax(0,1fr));border-block:1px solid #d6dbe5;gap:0}
+.eng-privacy .egp-method {display:grid;grid-template-columns:3.4rem minmax(0,1fr);gap:.9rem;align-items:start;padding:1.35rem 0}
+.eng-privacy .egp-method+.egp-method {padding-inline-start:1.5rem;border-inline-start:1px solid #d6dbe5}
+.eng-privacy .egp-platform,.eng-privacy .egp-code {display:block;width:3.4rem;height:3.4rem}
+.eng-privacy .egp-code {padding:.42rem;stroke:#3849a0;stroke-width:2.4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.eng-privacy .egp-code rect {fill:#eeeffd;stroke:none}
+.eng-privacy .egp-method p {margin-block:.4rem .6rem;max-width:55ch}
+.eng-privacy .egp-method a {color:var(--egp-blue);font-weight:650;text-decoration:underline;text-underline-offset:.19em;display:inline-block;padding-block:.3rem}
+.eng-privacy a:focus-visible {outline:3px solid #20265a;outline-offset:4px;box-shadow:0 0 0 3px white}
+.eng-privacy .egp-arrow {display:inline-block;width:.95em;height:.95em;vertical-align:-.08em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+[dir=rtl] .eng-privacy .egp-forward {transform:scaleX(-1)}
+@container (max-width:46rem) {
+ .eng-privacy .egp-cover {grid-template-columns:1fr}
+ .eng-privacy .egp-art {width:100%;height:auto;aspect-ratio:2.15;object-position:center 52%}
+ .eng-privacy .egp-laws,.eng-privacy .egp-methods {grid-template-columns:1fr}
+ .eng-privacy .egp-law {display:grid;grid-template-columns:3rem minmax(0,1fr);gap:.35rem .9rem;align-items:center}
+ .eng-privacy .egp-law-heading {margin:0}
+ .eng-privacy .egp-law p {grid-column:2}
+ .eng-privacy .egp-method+.egp-method {border-inline-start:0;border-block-start:1px solid #d6dbe5;padding-inline-start:0}
+}
+@media (forced-colors:active) {.eng-privacy .egp-action,.eng-privacy .egp-symbol {border:1px solid currentColor}}

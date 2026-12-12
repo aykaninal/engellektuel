@@ -1,0 +1,101 @@
+{
+  "tr": {
+    "jump": "Sitemi tara",
+    "demo": "Canlı deneme",
+    "add": "Siteme ekle",
+    "demoTitle": "Hizmetleri deneyin",
+    "studioHeadline": "Sitenizde seçim\nziyaretçinin.",
+    "studioIntro": "Bir ziyaretçi yazıyı büyütmek, bir diğeri reklam çerezlerini kapatmak isteyebilir. İki aracı da burada deneyin, siteniz için gerekeni seçin.",
+    "importedHeadline": "Herkes için erişim.\nTamamen ücretsiz."
+  },
+  "en": {
+    "jump": "Scan my site",
+    "demo": "Live demo",
+    "add": "Add to my site",
+    "demoTitle": "Try the services",
+    "studioHeadline": "Your website,\ntheir choice.",
+    "studioIntro": "One visitor wants larger text. Another would rather skip advertising cookies. Try both tools here and choose what to add to your website.",
+    "importedHeadline": "Access for everyone.\nCompletely free."
+  },
+  "de": {
+    "jump": "Website prüfen",
+    "demo": "Live-Demo",
+    "add": "Auf meiner Website einbinden",
+    "demoTitle": "Dienste ausprobieren",
+    "studioHeadline": "Ihre Website.\nIhre Besucher wählen.",
+    "studioIntro": "Manche möchten den Text vergrößern, andere Werbe-Cookies ablehnen. Probieren Sie beide Werkzeuge aus und wählen Sie, welches Sie auf Ihrer Website einsetzen.",
+    "importedHeadline": "Zugang für alle.\nVöllig kostenlos."
+  },
+  "fr": {
+    "jump": "Analyser mon site",
+    "demo": "Démonstration",
+    "add": "Ajouter à mon site",
+    "demoTitle": "Essayez les services",
+    "studioHeadline": "Votre site,\nleurs choix.",
+    "studioIntro": "Une personne agrandit le texte, une autre préfère refuser les cookies publicitaires. Essayez les deux outils et choisissez celui qui convient à votre site.",
+    "importedHeadline": "Un web pour tous.\nEntièrement gratuit."
+  },
+  "ru": {
+    "jump": "Проверить сайт",
+    "demo": "Демонстрация",
+    "add": "Добавить на мой сайт",
+    "demoTitle": "Попробуйте сервисы",
+    "studioHeadline": "Ваш сайт.\nВыбор посетителя.",
+    "studioIntro": "Одному посетителю нужен крупный шрифт, другой хочет отключить рекламные cookie. Попробуйте оба инструмента и выберите, какой добавить на свой сайт.",
+    "importedHeadline": "Доступ для всех.\nПолностью бесплатно."
+  },
+  "az": {
+    "jump": "Saytımı yoxla",
+    "demo": "Canlı sınaq",
+    "add": "Saytıma əlavə et",
+    "demoTitle": "Xidmətləri sınayın",
+    "studioHeadline": "Sayt sizindir,\nseçim ziyarətçinin.",
+    "studioIntro": "Bir ziyarətçi mətni böyütmək, digəri reklam kukilərini söndürmək istəyir. Hər iki aləti burada sınayın və saytınıza uyğun olanı seçin.",
+    "importedHeadline": "Hər kəs üçün əlçatan.\nTamamilə pulsuz."
+  },
+  "tk": {
+    "jump": "Saýtymy barla",
+    "demo": "Synag meýdançasy",
+    "add": "Saýtyma goş",
+    "demoTitle": "Hyzmatlary synap görüň",
+    "studioHeadline": "Siziň saýtyňyz,\nsaýlaw olaryňky.",
+    "studioIntro": "Bir myhman teksti ulaltmak isleýär, beýlekisi mahabat kökelerini öçürmek isleýär. Iki guraly hem synap görüň we saýtyňyza gereklisini saýlaň.",
+    "importedHeadline": "Hemmeler üçin elýeterli.\nDoly mugt."
+  },
+  "ar": {
+    "jump": "افحص موقعي",
+    "demo": "تجربة تفاعلية",
+    "add": "أضِفها إلى موقعي",
+    "demoTitle": "جرّب الخدمات",
+    "studioHeadline": "موقعك،\nوالاختيار لزوّارك.",
+    "studioIntro": "قد يرغب زائر في تكبير النص، ويفضّل آخر إيقاف ملفات تعريف الارتباط الإعلانية. جرّب الأداتين هنا واختر ما يناسب موقعك.",
+    "importedHeadline": "الوصول للجميع.\nمجانًا بالكامل."
+  },
+  "fa": {
+    "jump": "بررسی سایت من",
+    "demo": "آزمایش زنده",
+    "add": "افزودن به سایت من",
+    "demoTitle": "خدمات را امتحان کنید",
+    "studioHeadline": "سایت شما،\nانتخاب با بازدیدکننده",
+    "studioIntro": "یک نفر می‌خواهد نوشته را بزرگ کند و دیگری ترجیح می‌دهد کوکی‌های تبلیغاتی را خاموش کند. هر دو ابزار را اینجا امتحان کنید و هر کدام را که لازم دارید به سایتتان اضافه کنید.",
+    "importedHeadline": "دسترسی برای همه.\nکاملاً رایگان."
+  },
+  "el": {
+    "jump": "Έλεγχος του ιστότοπού μου",
+    "demo": "Ζωντανή δοκιμή",
+    "add": "Προσθήκη στον ιστότοπό μου",
+    "demoTitle": "Δοκιμάστε τις υπηρεσίες",
+    "studioHeadline": "Ο ιστότοπός σας,\nοι επιλογές τους.",
+    "studioIntro": "Κάποιος θέλει μεγαλύτερα γράμματα, κάποιος άλλος προτιμά να κλείσει τα διαφημιστικά cookies. Δοκιμάστε και τα δύο εργαλεία και επιλέξτε τι θα προσθέσετε στον ιστότοπό σας.",
+    "importedHeadline": "Πρόσβαση για όλους.\nΕντελώς δωρεάν."
+  },
+  "zh": {
+    "jump": "扫描我的网站",
+    "demo": "在线体验",
+    "add": "添加到我的网站",
+    "demoTitle": "试用服务",
+    "studioHeadline": "您的网站，\n让访客自己选。",
+    "studioIntro": "有些访客想把文字放大，有些访客希望关闭广告 Cookie。在这里试用两种工具，再选择适合您网站的服务。",
+    "importedHeadline": "让每个人都能访问。\n完全免费。"
+  }
+}

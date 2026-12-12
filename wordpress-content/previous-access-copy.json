@@ -1,0 +1,57 @@
+{
+  "tr": {
+    "wp3": "Eklentiyi etkinleştirin. Ayarlar → Engellektuel bölümünde panelden aldığınız site kodunu yapıştırıp bağlantıyı kaydedin. Bağımsız kurulumda aynı ekrandaki yerel ayarları kullanabilirsiniz.",
+    "shareText": "Menü dosyasını kendi sunucunuzda barındırıyorsanız diğer siteler de bu dosyayı kullanabilir. WordPress, paylaşım kodunu eklenti ayarlarında hazırlar. Dosyayı kendiniz yüklediyseniz aşağıya herkese açık adresini girerek kod oluşturabilirsiniz.",
+    "artAlt": "Engellektuel menüsünde İçerik ayarları. Metin boyutu ve Okunaklı yazı tipi yan yana görünüyor."
+  },
+  "en": {
+    "wp3": "Activate the plugin. Under Settings → Engellektuel, paste the site’s setup code from the panel and save the connection. For a standalone setup, use the local settings on the same screen.",
+    "shareText": "If you host the menu yourself, other sites can use the same file. WordPress creates a shareable snippet in the plugin settings. You can also generate one below using your public file URL.",
+    "artAlt": "Text size and font controls in the Settings tab of the Engellektuel menu."
+  },
+  "de": {
+    "wp3": "Aktivieren Sie das Plugin. Fügen Sie unter Einstellungen → Engellektuel den Einrichtungscode Ihrer Website aus dem Panel ein und speichern Sie die Verbindung. Für eine eigenständige Installation nutzen Sie die lokalen Einstellungen auf derselben Seite.",
+    "shareText": "Wenn Sie das Menü selbst hosten, können andere Websites dieselbe Datei verwenden. In den WordPress-Einstellungen des Plugins finden Sie den Code zum Weitergeben. Sie können ihn auch hier aus der öffentlichen Adresse Ihrer Datei erstellen.",
+    "artAlt": "Schriftgröße und Schriftart im Reiter „Einstellungen“ des Engellektuel-Menüs."
+  },
+  "fr": {
+    "wp3": "Activez l’extension. Dans Réglages → Engellektuel, collez le code du site fourni par le panneau et enregistrez la connexion. Pour une installation autonome, utilisez les réglages locaux sur le même écran.",
+    "shareText": "Si vous hébergez le menu, d’autres sites peuvent utiliser le même fichier. Dans WordPress, les réglages de l’extension vous fournissent le code à partager. Vous pouvez aussi le générer ci-dessous à partir de l’adresse publique de votre fichier.",
+    "artAlt": "Réglages de la taille du texte et de la police dans l’onglet Réglages du menu Engellektuel."
+  },
+  "ru": {
+    "wp3": "Активируйте плагин. В разделе Настройки → Engellektuel вставьте код сайта из панели и сохраните подключение. При автономной установке используйте локальные настройки на том же экране.",
+    "shareText": "Если вы размещаете меню у себя, другие сайты тоже могут подключить этот файл. В WordPress код для вставки доступен в настройках плагина. Его также можно создать ниже, указав общедоступный адрес файла.",
+    "artAlt": "Размер текста и шрифт на вкладке «Настройки» в меню Engellektuel."
+  },
+  "el": {
+    "wp3": "Ενεργοποιήστε το πρόσθετο. Στην ενότητα Ρυθμίσεις → Engellektuel επικολλήστε τον κώδικα του ιστοτόπου σας από τον πίνακα διαχείρισης και αποθηκεύστε τη σύνδεση. Για αυτόνομη εγκατάσταση χρησιμοποιήστε τις τοπικές ρυθμίσεις στην ίδια οθόνη.",
+    "shareText": "Αν φιλοξενείτε το μενού στον δικό σας διακομιστή, μπορούν να χρησιμοποιήσουν το ίδιο αρχείο και άλλοι ιστότοποι. Στο WordPress θα βρείτε τον κώδικα κοινοποίησης στις ρυθμίσεις του προσθέτου. Μπορείτε επίσης να τον δημιουργήσετε εδώ με τη δημόσια διεύθυνση του αρχείου σας.",
+    "artAlt": "Μέγεθος κειμένου και γραμματοσειρά στην καρτέλα ρυθμίσεων του μενού Engellektuel."
+  },
+  "az": {
+    "wp3": "Əlavəni aktivləşdirin. Parametrlər → Engellektuel bölməsində paneldən aldığınız sayt kodunu yapışdırıb bağlantını yadda saxlayın. Müstəqil quraşdırma üçün həmin ekrandakı yerli ayarlardan istifadə edə bilərsiniz.",
+    "shareText": "Menyu faylını öz serverinizdə yerləşdirsəniz, digər saytlar da ondan istifadə edə bilər. WordPress əlavəsinin ayarlarında paylaşmaq üçün hazır kod verilir. Faylın hamı üçün açıq ünvanını aşağıda daxil etməklə də kod yarada bilərsiniz.",
+    "artAlt": "Engellektuel menyusunun Ayarlar bölməsində mətn ölçüsü və şrift seçimləri."
+  },
+  "tk": {
+    "wp3": "Goşundyny işjeňleşdiriň. Sazlamalar → Engellektuel bölüminde panelden alan saýt koduňyzy goýuň we baglanyşygy ýatda saklaň. Özbaşdak gurnamak üçin şol sahypadaky ýerli sazlamalary ulanyp bilersiňiz.",
+    "shareText": "Menýuny öz serweriňizde ýerleşdirseňiz, beýleki saýtlar hem şol faýly ulanyp biler. WordPress goşundysynyň sazlamalarynda paýlaşmaga taýýar kod berilýär. Şeýle kody aşakda hem döredip bilersiňiz. Munuň üçin faýlyň hemmelere açyk salgysyny giriziň.",
+    "artAlt": "Engellektuel menýusynyň Sazlamalar bölüminde tekstiň ölçegini we şriftini saýlamak üçin gurallar."
+  },
+  "ar": {
+    "wp3": "فعّل الإضافة. في الإعدادات ← Engellektuel الصق رمز الموقع الذي حصلت عليه من اللوحة واحفظ الاتصال. للتثبيت المستقل، استخدم الإعدادات المحلية في الشاشة نفسها.",
+    "shareText": "إذا استضفت ملف القائمة على خادمك، فيمكن لمواقع أخرى استخدام الملف نفسه. ستجد في إعدادات إضافة ووردبريس كودًا جاهزًا للمشاركة. ويمكنك أيضًا إنشاؤه أدناه بإدخال رابط ملفك المتاح للعموم.",
+    "artAlt": "خيارات حجم النص ونوع الخط في تبويب الإعدادات بقائمة Engellektuel."
+  },
+  "fa": {
+    "wp3": "افزونه را فعال کنید. در تنظیمات ← Engellektuel کدی را که برای سایتتان از پنل گرفته‌اید وارد و اتصال را ذخیره کنید. برای نصب مستقل، از تنظیمات محلی همان صفحه استفاده کنید.",
+    "shareText": "اگر فایل منو را روی سرور خودتان میزبانی کنید، سایت‌های دیگر هم می‌توانند از همان فایل استفاده کنند. در تنظیمات افزونهٔ وردپرس یک قطعه‌کد آمادهٔ اشتراک‌گذاری در اختیارتان قرار می‌گیرد. همچنین می‌توانید با وارد کردن نشانی عمومی فایل در قسمت زیر، کد را بسازید.",
+    "artAlt": "گزینه‌های اندازهٔ متن و قلم در زبانهٔ تنظیمات منوی Engellektuel."
+  },
+  "zh": {
+    "wp3": "启用插件。在设置 → Engellektuel中粘贴从面板获取的本站安装代码，然后保存连接。也可以使用同一页面的本地设置独立安装。",
+    "shareText": "如果您自行托管菜单文件，其他网站也可以引用同一个文件。WordPress 插件会在设置页提供可分享的代码。您也可以在下方输入文件的公开网址来生成代码。",
+    "artAlt": "Engellektuel 菜单的“设置”选项卡显示文字大小和字体选项。"
+  }
+}

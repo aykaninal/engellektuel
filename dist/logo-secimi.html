@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f9f8f5">
+  <title>Logo seçimi · Engellektuel</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/logo-secimi.css">
+  <link rel="stylesheet" href="/engellektuel-site-prefs.css">
+<script src="/engellektuel-site-prefs.js"></script>
+<script defer src="/logo-secimi.js"></script>
+</head>
+<body>
+  <a class="skip" href="#secenekler">Seçeneklere geç</a>
+  <header class="page-head"><div class="wrap top-line">
+    <a href="/tr.html" class="back"><span aria-hidden="true">←</span> Ana sayfaya dön</a>
+    <img src="/engellektuel-simge.png" width="31" height="31" alt="Engellektuel">
+  </div></header>
+  <main class="wrap">
+    <h1>Engellektuel için üç yazı biçimi</h1>
+    <p class="intro">Birini seçin. Aynı “e” simgesi ve sloganla bilgisayar ve telefon başlığında nasıl göründüğüne bakın.</p>
+    <fieldset id="secenekler" tabindex="-1">
+      <legend>Yazı biçimini seçin</legend>
+      <div class="options">
+        <label class="choice">
+          <span class="choice-head"><input type="radio" name="wordmark" value="1" aria-labelledby="imza" aria-describedby="imza-bilgi" checked><strong id="imza">İmza</strong></span>
+          <span class="lockup comparison" aria-hidden="true"><span class="mark-line"><img class="mark" src="/engellektuel-simge.png" alt=""><img class="name" src="/logo-oneri-1.svg" alt=""></span><span class="tag">Kolay erişim, çerezlerde seçim.</span></span>
+          <span class="choice-note" id="imza-bilgi">Büyük E ile başlayan, yuvarlak hatlı harfler.</span>
+        </label>
+        <label class="choice">
+          <span class="choice-head"><input type="radio" name="wordmark" value="2" aria-labelledby="kucuk" aria-describedby="kucuk-bilgi"><strong id="kucuk">Küçük harf</strong></span>
+          <span class="lockup comparison" aria-hidden="true"><span class="mark-line"><img class="mark" src="/engellektuel-simge.png" alt=""><img class="name" src="/logo-oneri-2.svg" alt=""></span><span class="tag">Kolay erişim, çerezlerde seçim.</span></span>
+          <span class="choice-note" id="kucuk-bilgi">Tamamı küçük harfle yazılan, yumuşak çizgili isim.</span>
+        </label>
+        <label class="choice">
+          <span class="choice-head"><input type="radio" name="wordmark" value="3" aria-labelledby="yayin" aria-describedby="yayin-bilgi"><strong id="yayin">Yayın</strong></span>
+          <span class="lockup comparison" aria-hidden="true"><span class="mark-line"><img class="mark" src="/engellektuel-simge.png" alt=""><img class="name" src="/logo-oneri-3.svg" alt=""></span><span class="tag">Kolay erişim, çerezlerde seçim.</span></span>
+          <span class="choice-note" id="yayin-bilgi">Kitap başlıklarını andıran, uçları tırnaklı harfler.</span>
+        </label>
+      </div>
+    </fieldset>
+    <section class="previews" aria-labelledby="ornek-baslik">
+      <div class="preview-head"><h2 id="ornek-baslik">Site başlığında görünümü</h2>
+        <p id="active-choice" role="status" aria-live="polite" aria-atomic="true">Seçili biçim: İmza</p>
+      </div>
+      <div class="examples">
+        <section class="example" aria-labelledby="masaustu">
+          <h3 id="masaustu">Bilgisayar</h3>
+          <div class="screen desktop-screen" role="region" aria-labelledby="masaustu" tabindex="0">
+            <div class="desktop-navbar">
+              <a class="lockup" href="/tr.html" aria-label="Engellektuel ana sayfa"><span class="mark-line"><img class="mark" src="/engellektuel-simge.png" alt=""><img class="name selected-name" src="/logo-oneri-1.svg" alt=""></span><span class="tag">Kolay erişim, çerezlerde seçim.</span></a>
+              <nav aria-label="Bilgisayar başlığı örneği"><a href="/tr.html#erisilebilirlik">Erişilebilirlik</a><a href="/tr.html#cerez-izinleri">Çerez izinleri</a><a href="/iletisim.html">İletişim</a></nav>
+              <a class="owner" href="/panel?lang=tr">Site sahibi girişi</a>
+            </div>
+          </div>
+        </section>
+        <section class="example" aria-labelledby="telefon">
+          <h3 id="telefon">Telefon</h3>
+          <div class="screen phone-screen">
+            <div class="phone-navbar">
+              <a class="lockup" href="/tr.html" aria-label="Engellektuel ana sayfa"><span class="mark-line"><img class="mark" src="/engellektuel-simge.png" alt=""><img class="name selected-name" src="/logo-oneri-1.svg" alt=""></span><span class="tag">Kolay erişim, çerezlerde seçim.</span></a>
+              <details><summary>Menü</summary><nav aria-label="Telefon başlığı örneği"><a href="/tr.html#erisilebilirlik">Erişilebilirlik</a><a href="/tr.html#cerez-izinleri">Çerez izinleri</a><a href="/iletisim.html">İletişim</a><a href="/panel?lang=tr">Site sahibi girişi</a></nav></details>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

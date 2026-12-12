@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="{{htmlLang}}" dir="{{direction}}">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="{{platformStart}}">
+  <title>{{setupTitle}} · Engellektuel</title>
+  <meta property="og:type" content="website"><meta property="og:site_name" content="Engellektuel">
+  <meta property="og:title" content="{{setupTitle}} · Engellektuel"><meta property="og:description" content="{{platformStart}}">
+  <meta property="og:url" content="{{origin}}/kurulum-{{code}}.html"><meta property="og:image" content="{{origin}}/studio-logo.png">
+  <link rel="canonical" href="{{origin}}/kurulum-{{code}}.html">
+  {{alternateLinks}}
+  <link rel="icon" href="/studio-simge.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/site.css">
+  <link rel="stylesheet" href="/studio-mark.css">
+  <script defer src="/central-ui/header-height.js"></script>
+  <link rel="stylesheet" href="/engellektuel-flags.css">
+  <link rel="stylesheet" href="/kurulum.css">
+  <link rel="stylesheet" href="/studio-system.css"><script defer src="/studio-nav.js"></script>
+  <script type="application/json" id="page-copy">{{clientCopy}}</script>
+  <script defer src="/engellektuel-flags.js"></script>
+  <script defer src="/site.js"></script>
+  <script defer src="/erisim-dugmesi.js" data-language="{{htmlLang}}" data-position="right" data-statement="#erisim-bilgisi"></script>
+  <link rel="stylesheet" href="/site-navigation.css">
+  <link rel="stylesheet" href="/footer-social.css">
+</head>
+<body class="guide">
+  <a class="skip" href="#ana">{{skip}}</a>
+  <header data-sticky-mast class="studio-head site-mast"><div class="frame header-row mast-inner">
+    {{brandHeader}}
+    <nav class="main-nav" data-site-nav="primary" aria-label="{{nav}}">{{primaryLinks}}</nav>
+    <div class="head-actions"><div class="language"><select id="site-language" dir="auto" aria-label="{{language}}">{{languageOptions}}</select></div><a class="panel-link" href="/panel?lang={{code}}">{{ownerNav}}<span class="arrow" aria-hidden="true">↗</span></a></div>
+  </div></header>
+  <main id="ana" tabindex="-1">
+    <section class="guide-intro shell" id="izin-paneli" aria-labelledby="owner-heading">
+      <h1 id="owner-heading">{{setupHeading}}</h1><div class="guide-lead"><p>{{ownerLead}}</p>
+      <div class="guide-actions"><a class="button primary" href="/panel?lang={{code}}&amp;view=add">{{getSiteCode}}<span class="arrow" aria-hidden="true">→</span></a><a class="button outlined" href="/hizmetleri-dene.html?lang={{code}}">{{serviceModesDemo}}</a></div></div>
+    </section>
+    <section class="install-section" id="kurulum" aria-labelledby="install-heading"><div class="shell">
+      <div class="section-intro"><h2 id="install-heading">{{method}}</h2><p>{{choose}}</p></div>
+      <div class="install-grid"><div role="tablist" aria-label="{{method}}" aria-orientation="vertical" class="install-tabs">
+        <button role="tab" type="button" id="tab-platform" aria-controls="panel-platform" aria-selected="true"><span class="tab-icon" data-graphic="code" aria-hidden="true"></span><span>{{platformTab}}</span><span class="tab-indicator" aria-hidden="true"></span></button>
+        <button role="tab" type="button" id="tab-wp" aria-controls="panel-wp" aria-selected="false" tabindex="-1"><span class="tab-icon" data-graphic="wordpress" aria-hidden="true"></span><span>WordPress</span><span class="tab-indicator" aria-hidden="true"></span></button>
+        <button role="tab" type="button" id="tab-html" aria-controls="panel-html" aria-selected="false" tabindex="-1"><span class="tab-icon" data-graphic="code" aria-hidden="true"></span><span>{{menuOnly}}</span><span class="tab-indicator" aria-hidden="true"></span></button>
+        <button role="tab" type="button" id="tab-share" aria-controls="panel-share" aria-selected="false" tabindex="-1"><span class="tab-icon" data-graphic="share" aria-hidden="true"></span><span>{{share}}</span><span class="tab-indicator" aria-hidden="true"></span></button>
+      </div>
+      <div class="install-panel" role="tabpanel" id="panel-platform" aria-labelledby="tab-platform" tabindex="0">
+        <h3>{{platformTitle}}</h3><p>{{platformStart}}</p>
+        <dl class="platform-guide">
+          <div><dt>{{builderTitle}}</dt><dd>{{builderHelp}}<span class="platform-names" dir="ltr"><a href="https://support.wix.com/en/article/wix-editor-embedding-custom-code-on-your-site">Wix</a> · <a href="https://help.webflow.com/hc/en-us/articles/33961357265299-Custom-code-in-head-and-body-tags">Webflow</a> · <a href="https://support.squarespace.com/hc/en-us/articles/205815908-Customize-parts-of-your-site-with-code-injection">Squarespace</a></span></dd></div>
+          <div><dt>{{storeTitle}}</dt><dd>{{storeHelp}}<span class="platform-names" dir="ltr"><a href="https://shopify.dev/docs/storefronts/themes/architecture/layouts">Shopify</a> · <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/content-design/design/page-setup">Magento / Adobe Commerce</a> · WooCommerce · ikas · <a href="https://www.destekalani.com/Icerik/script-yonetimi-381">Ticimax</a></span></dd></div>
+          <div><dt>{{cmsTitle}}</dt><dd>{{cmsHelp}}<span class="platform-names" dir="ltr">Joomla · Drupal · WordPress</span></dd></div>
+          <div><dt>{{customTitle}}</dt><dd>{{customHelp}}<span class="platform-names" dir="ltr">HTML · ASP · ASP.NET · PHP / Laravel · Python / Django · React / Next.js · Vue</span></dd></div>
+        </dl>
+        <p class="platform-check">{{ownerInstall}}</p>
+        <p class="platform-check">{{platformCheck}}</p>
+        <a class="button main-action download" href="/panel?lang={{code}}&amp;view=add">{{getSiteCode}}</a>
+      </div>
+      <div class="install-panel" role="tabpanel" id="panel-wp" aria-labelledby="tab-wp" tabindex="0" hidden>
+        <h3>{{wpTitle}}</h3><ol><li>{{wp1}}</li><li>{{wp2}}</li><li>{{wp3}}</li></ol>
+        <a class="button main-action download" href="/indir/engellektuel-wordpress.zip" download><span data-graphic="download" aria-hidden="true"></span>{{wpDownload}}</a><span class="requires" dir="ltr">WordPress 6.2+ · PHP 7.4+</span>
+      </div>
+      <div class="install-panel" role="tabpanel" id="panel-html" aria-labelledby="tab-html" tabindex="0" hidden>
+        <h3>{{oneLine}}</h3><p>{{embedHelp}}</p>
+        <fieldset id="dugme-simgesi" class="launcher-picker" aria-describedby="launcher-hint">
+          <legend class="launcher-title">{{launcherTitle}}</legend>
+          <div class="launcher-choices">
+            <label><input type="radio" name="launcher-icon" value="brand" checked><span class="launcher-glyph" aria-hidden="true"><img src="/studio-simge.svg" alt="" width="24" height="24"></span><span>Engellektuel</span></label>
+            <label><input type="radio" name="launcher-icon" value="person"><span class="launcher-glyph" aria-hidden="true" data-graphic="person"></span><span>{{launcherPerson}}</span></label>
+            <label><input type="radio" name="launcher-icon" value="eye"><span class="launcher-glyph" aria-hidden="true" data-graphic="eye"></span><span>{{launcherEye}}</span></label>
+          </div>
+          <p id="launcher-hint">{{launcherHint}}</p>
+        </fieldset>
+        <div class="codeblock"><code id="html-code" dir="ltr" data-source="{{origin}}/erisim-dugmesi.js">&lt;script defer src="{{origin}}/erisim-dugmesi.js" data-icon="brand"&gt;&lt;/script&gt;</code><button type="button" data-copy="html-code">{{copyCode}}</button></div>
+        <p class="self-host">{{selfHost}}</p><a class="button main-action download" href="/indir/engellektuel-web.zip" download><span data-graphic="download" aria-hidden="true"></span>{{downloadWeb}}</a> <a class="sample-link" href="/ornek.html?lang={{code}}">{{plainDemo}}</a>
+      </div>
+      <div class="install-panel" role="tabpanel" id="panel-share" aria-labelledby="tab-share" tabindex="0" hidden>
+        <h3>{{shareTitle}}</h3><p>{{shareText}}</p>
+        <form id="embed-form"><label for="asset-url">{{fileUrl}}</label><div class="url-field"><input type="url" id="asset-url" dir="ltr" placeholder="{{scriptExample}}" required><button type="submit">{{generate}}</button></div></form>
+        <div id="share-code-box" class="codeblock" hidden><code id="share-code" dir="ltr"></code><button type="button" data-copy="share-code">{{copy}}</button></div>
+        <p class="small-status" id="share-status" role="status"></p>
+      </div></div><p id="copy-status" class="small-status" role="status"></p>
+      <details class="owner-card"><summary>{{ownerLocal}}</summary><div class="owner-local-content">
+        <p>{{ownerLocalHelp}}</p>
+        <div class="package-links"><a href="/indir/engellektuel-wordpress.zip" download>{{wpDownload}}</a><span><a href="/indir/engellektuel-izin-paneli.zip" download>{{ownerDownload}}</a> <small dir="ltr">(PHP 8.1+ · PDO SQLite)</small></span></div>
+      <form id="owner-form">
+        <fieldset><legend>{{ownerSystem}}</legend>
+          <label><input type="radio" name="platform" value="wp" checked>WordPress</label>
+          <label><input type="radio" name="platform" value="php">{{ownerPhp}}</label>
+        </fieldset>
+        <label for="owner-address"><span id="owner-site-label">{{ownerSite}}</span><span id="owner-directory-label" hidden>{{ownerDirectory}}</span></label>
+        <input type="url" id="owner-address" dir="ltr" placeholder="{{homepageExample}}" data-homepage-example="{{homepageExample}}" data-directory-example="{{directoryExample}}" required autocapitalize="none" spellcheck="false">
+        <p id="owner-help">{{ownerHelp}}</p>
+        <button class="button secondary" type="submit">{{ownerPrepare}}</button>
+        <div id="owner-result" hidden><a id="owner-link" target="_blank" rel="noopener noreferrer">{{ownerFollow}} <bdi dir="ltr"></bdi></a></div>
+      </form>
+      </div></details>
+    </div></section>
+    <section class="shell help" id="erisim-bilgisi" aria-labelledby="help-heading"><div><h2 id="help-heading">{{faqTitle}}</h2></div>
+      <div class="faqs">
+        <details><summary>{{langQ}}</summary><p>{{langA}}</p></details>
+        <details><summary>{{keyboardQ}}</summary><p>{{keyboardA}}</p></details>
+        <details><summary>{{prefsQ}}</summary><p>{{prefsA}}</p></details>
+        <details><summary>{{coverageQ}}</summary><p>{{coverageA}}</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="frame foot-row site-footer-inner">
+    {{brandHeader}}
+    <nav class="site-footer-nav" data-site-nav="primary" aria-label="{{footerNav}}">{{primaryLinks}}</nav>
+    {{footerSocial}}
+  </div></footer>
+</body></html>

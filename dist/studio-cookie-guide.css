@@ -1,0 +1,30 @@
+.guide-mast {background:#edf3ff;border-block-end:1px solid #d3dff3;}
+.guide-mast > .studio-shell {display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:end;gap:1.4rem 5vw;padding-block:clamp(2.25rem,6vw,5.15rem);}
+.guide-parent,.guide-index a,.guide-sources a {text-underline-offset:.23em;text-decoration-thickness:1px;}
+.guide-parent {display:inline-flex;align-items:center;min-block-size:44px;color:var(--violet);font-size:.95rem;font-weight:650;}
+.guide-mast h1 {font-size:clamp(2.35rem,4.6vw,4.4rem);line-height:1.035;letter-spacing:-.058em;max-inline-size:18ch;overflow-wrap:anywhere;}
+.guide-mast .guide-intro {max-inline-size:48ch;color:#45536b;font-size:clamp(1.05rem,1.45vw,1.3rem);line-height:1.61;}
+.guide-layout {display:grid;grid-template-columns:minmax(12rem,.53fr) minmax(0,1.3fr);align-items:start;gap:clamp(1.3rem,6vw,6rem);padding-block:clamp(2rem,5.3vw,4.75rem);}
+.guide-index {align-self:start;position:sticky;inset-block-start:1rem;border-inline-start:.22rem solid #e2eafe;padding-inline-start:1.1rem;}
+.guide-index ul,.guide-sources ul {margin:0;padding:0;list-style:none;}
+.guide-index a {display:inline-flex;align-items:center;min-block-size:44px;padding:.24rem 0;color:#425273;font-weight:540;}
+.guide-index a:hover,.guide-sources a:hover,.guide-parent:hover {color:var(--violet);text-decoration-thickness:2px;}
+.guide-body {max-inline-size:70ch;}
+.guide-body > * + * {margin-block-start:clamp(2rem,4vw,3.45rem);}
+.guide-body h2 {font-size:clamp(1.45rem,2.65vw,2.25rem);line-height:1.17;letter-spacing:-.034em;scroll-margin-block-start:1rem;}
+.guide-body section > p {margin-block-start:.75rem;color:#344257;line-height:1.72;}
+.guide-steps {padding:clamp(1.2rem,3vw,2rem);border-radius:1.2rem;background:#f1f5fd;}
+.guide-steps ol {padding-inline-start:1.55rem;margin:.9rem 0 0;}
+.guide-steps li {padding-inline-start:.3rem;}
+.guide-steps li + li {margin-block-start:.65rem;}
+.guide-steps li::marker {color:var(--violet);font-weight:700;}
+.guide-actions {display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;}
+.guide-sources {border-block-start:1px solid var(--rule);padding-block-start:1.4rem;}
+.guide-sources h2 {font-size:1.32rem;}
+.guide-sources li {margin-block-start:.55rem;}
+.guide-sources a {color:var(--violet);}
+@media(max-width:47rem){
+  .guide-mast > .studio-shell,.guide-layout{grid-template-columns:minmax(0,1fr);}
+  .guide-index{position:static;padding:.55rem 1rem;background:#f6f8fd;border:0;border-radius:1rem;}
+  .guide-index li+li{border-top:1px solid var(--rule);}
+}

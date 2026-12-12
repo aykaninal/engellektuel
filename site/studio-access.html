@@ -1,0 +1,50 @@
+<main id="main" tabindex="-1">
+  <section class="studio-hero" aria-labelledby="service-title">
+    <div class="studio-shell service-cover">
+      <div class="studio-intro">
+        <p class="studio-kicker">{{navAccessibility}}</p>
+        <h1 id="service-title">{{accessHeadline}}</h1>
+        <p class="studio-lede">{{description}}</p>
+        <div class="studio-actions">
+          <a class="studio-primary" data-widget-target="menu" aria-haspopup="dialog" href="{{demoUrl}}">{{openHere}}</a>
+          <a class="studio-secondary" href="{{accessScannerPath}}">{{accessScannerTitle}}</a>
+        </div>
+      </div>
+      <div class="cover-art reading-art"><img src="/studio-media/reading.webp" width="900" height="600" alt="" fetchpriority="high"></div>
+    </div>
+  </section>
+  <div class="studio-shell access-lab">
+    <section class="studio-proof" aria-labelledby="proof-title">
+      <div class="sample-heading"><span class="sample-letter" aria-hidden="true">Aa</span><h2 id="proof-title">{{proofTitle}}</h2></div>
+      {{proofBody}}
+      <button class="studio-contrast" type="button" id="sample-contrast" aria-pressed="false">{{contrastAction}}</button>
+    </section>
+    <section class="studio-use" aria-labelledby="use-title">
+      <h2 id="use-title">{{useHeading}}</h2>
+      <div class="studio-list">
+        <article><h3>{{useReadTitle}}</h3><p>{{useReadText}}</p></article>
+        <article><h3>{{useShopTitle}}</h3><p>{{useShopText}}</p></article>
+        <article id="klavye-ornegi"><h3>{{keyboardTitle}}</h3><p>{{keyboardDemo}}</p><a class="studio-link" href="#questions">{{jumpFaq}}</a></article>
+      </div>
+      <a class="studio-secondary" data-widget-target="color" aria-haspopup="dialog" href="{{colorDemoUrl}}">{{colorAction}}</a>
+    </section>
+  </div>
+  <section class="studio-shell service-references" id="standartlar" aria-labelledby="standards-title">
+    <h2 id="standards-title">{{accessibleStandardsTitle}}</h2>
+    <p>{{accessibleStandardsIntro}}</p>
+    <div class="service-reference-cards">{{standardCards}}</div>
+  </section>
+  <section class="studio-shell service-install" aria-labelledby="setup-title">
+    <div><h2 id="setup-title">{{setupHeading}}</h2><p>{{stepSiteText}}</p><p>{{stepInstallText}}</p></div>
+    <a class="studio-primary" href="/panel?lang={{code}}&amp;view=add">{{getSiteCode}}</a>
+  </section>
+  <section class="studio-shell studio-faq" aria-labelledby="questions">
+    <h2 id="questions" tabindex="-1">{{faqTitle}}</h2>
+    <p><a class="studio-link" href="{{menuGuidePath}}">{{menuGuideTitle}}</a></p>
+    <div class="faq-rows">
+      <details><summary>{{prefsQ}}</summary><p>{{prefsA}}</p></details>
+      <details><summary>{{langQ}}</summary><p>{{langA}}</p></details>
+      <details><summary>{{scopeQ}}</summary><p>{{scopeA}}</p></details>
+    </div>
+  </section>
+</main>

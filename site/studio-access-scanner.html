@@ -1,0 +1,85 @@
+<main id="main" class="scan-workspace" tabindex="-1">
+  <div class="studio-shell scanner-shell access-scanner">
+    <section id="access-failure" aria-labelledby="access-failure-title" hidden>
+      <h2 id="access-failure-title" tabindex="-1" aria-describedby="access-failure-site access-failure-detail">{{scanFailureTitle}}</h2>
+      <bdi id="access-failure-site" dir="ltr"></bdi>
+      <p id="access-failure-detail"></p>
+    </section>
+    <div class="scan-console">
+    <header class="scanner-mast">
+      <h1 id="scanner-title">{{title}}</h1><p>{{lead}}</p>
+    </header>
+    <form class="scan-entry" id="scanner-form" aria-labelledby="scanner-title" novalidate>
+      <label for="scanner-site">{{label}}</label>
+      <div class="scan-address">
+        <input id="scanner-site" aria-describedby="scanner-scope" type="text" inputmode="url" dir="auto" autocapitalize="none" spellcheck="false" autocomplete="off" placeholder="{{placeholder}}" required>
+      </div>
+      <p id="scanner-scope">{{homeScope}} {{scope}}</p>
+      <button id="scanner-submit" class="studio-primary" type="submit">{{scan}}</button>
+    </form>
+    </div>
+    <section class="access-pending" id="access-pending" aria-labelledby="access-progress-title" hidden>
+      <span class="radar-badge" id="access-progress-badge">{{scanBadge}}</span>
+      <h2 id="access-progress-title" tabindex="-1">{{scanHeading}}</h2>
+      <p class="radar-target">{{scanTarget}} <bdi id="access-target"></bdi></p>
+      <span class="radar-elapsed-label" id="access-elapsed-label">{{scanElapsed}}</span>
+      <span class="radar-elapsed" id="access-elapsed" dir="ltr" role="timer" aria-live="off" aria-labelledby="access-elapsed-label">00:00:00</span>
+      <div class="radar-disc" aria-hidden="true">
+        <i class="radar-sweep"></i><i class="radar-blips"></i>
+      </div>
+      <button type="button" id="access-pause" class="radar-control">{{scanPause}}</button>
+      <div class="radar-checklist">
+        <div class="radar-stage-label"><h3 id="access-steps-label">{{scanSteps}}</h3><span id="access-milestones" dir="ltr" aria-hidden="true"></span></div>
+        <progress id="access-meter" aria-labelledby="access-steps-label" max="3" value="0"></progress>
+        <ol id="access-stages">
+          <li>{{scanFetch}}</li>
+          <li>{{scanInspect}}</li>
+          <li>{{scanReport}}</li>
+        </ol>
+      </div>
+      <button type="button" id="access-start-over" class="radar-start-over">{{scanRestart}}</button>
+    </section>
+    <p id="scanner-status" role="status" aria-live="polite" aria-atomic="true" tabindex="-1"></p>
+    <div id="scanner-results" hidden>
+      <header class="access-report">
+        <div class="report-heading-group">
+          <h1 id="access-report-title" tabindex="-1"><span>{{resultHeading}}</span> <bdi id="scanner-origin" dir="ltr"></bdi></h1>
+          <p class="report-meta"><time id="access-date"></time><span>{{autoCheck}}</span></p>
+        </div>
+        <button type="button" id="access-restart">{{scanRestart}}</button>
+      </header>
+      <p id="access-partial" class="report-partial" hidden>{{partial}}</p>
+      <div class="report-overview">
+        <section class="report-card report-coverage">
+          <h2>{{evaluatedLabel}}</h2>
+          <p class="coverage-number" id="access-evaluated"></p>
+          <p>{{evaluatedHelp}}</p>
+          <a href="#access-rule-groups">{{detailsLink}}</a>
+        </section>
+        <section class="report-card report-priorities">
+          <h2>{{priorityTitle}}</h2>
+          <dl id="access-priorities"></dl>
+          <p>{{priorityHelp}}</p>
+        </section>
+      </div>
+      <section class="report-findings" id="access-key-issues" aria-labelledby="access-findings-title">
+        <h2 id="access-findings-title">{{issueList}}</h2>
+        <div id="access-findings-body"></div>
+      </section>
+      <aside class="report-install" id="access-install" aria-labelledby="access-install-title" hidden>
+        <div>
+          <h2 id="access-install-title">{{installHeading}}</h2>
+          <p>{{installHelp}}</p>
+        </div>
+        <a id="access-install-link">{{installAction}}</a>
+      </aside>
+      <div id="access-panels"></div>
+      <section class="access-next">
+        <h2>{{manual}}</h2><p>{{manualHelp}}</p>
+        <p><a class="studio-link" href="https://www.w3.org/WAI/WCAG22/Understanding/conformance">W3C · WCAG 2.2</a></p>
+      </section>
+      <div id="access-export"></div>
+    </div>
+  </div>
+  <script type="application/json" id="scanner-copy">{{copy}}</script>
+</main>

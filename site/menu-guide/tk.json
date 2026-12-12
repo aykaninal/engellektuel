@@ -1,0 +1,26 @@
+{
+  "title": "Elýeterlilik menýusyny ulanmak boýunça gollanma",
+  "intro": "Teksti ulaldyp, sahypanyň reňklerini üýtgedip ýa-da okaýan setiriňizi yzarlap bilersiňiz. Özüňize gerek bolan sazlamadan başlaň.",
+  "openLabel": "Menýuny şu ýerde synap görüň",
+  "startTitle": "Nädip başlamaly?",
+  "steps": [
+    "Menýuny açmak üçin sahypanyň gyrasyndaky «e» düwmesine ýa-da klawiaturada Alt + U düwmelerine basyň.",
+    "Menýu «{quick}» bölüminde açylýar. Sekiz profiliň birini saýlaň ýa-da gurallary aýratyn sazlamak üçin «{settings}» bölümine geçiň. Her goýmada «{guide}» baglanyşygy menýunyň ýokarsynda, Alt + U düwmeleriniň ýanynda görünýär.",
+    "Menýuny ýapyň we saýlan sazlamalaryňyz bilen sahypany ulanmagy dowam ediň."
+  ],
+  "tasksTitle": "Näme etmek isleýärsiňiz?",
+  "questions": [
+    "Teksti nädip ulaldyp ýa-da okamagy aňsatlaşdyryp bilerin?",
+    "Reňkleri nädip üýtgedip ýa-da kontrasty güýçlendirip bilerin?",
+    "Okaýan setirimi nädip yzarlap, ünsümi sowýan zatlary azaldyp bilerin?",
+    "Sözbaşylary, baglanyşyklary, düwmeleri we syçanjygyň görkezijisini nädip aňsat tapyp bilerin?",
+    "Teksti nädip diňläp ýa-da düwmeleriň we giriş meýdanlarynyň bellikleriniň bardygyny nädip barlap bilerin?"
+  ],
+  "profilesTitle": "Taýýar profiller",
+  "profilesIntro": "Profil birnäçe sazlamany bilelikde ulanýar. Bir wagtda bir profil işjeň bolup biler. Ony öçürmek üçin gaýtadan saýlaň. Öňki sazlamalaryňyz dikeldilýär we el bilen girizen üýtgeşmeleriňiz saklanýar.",
+  "navTitle": "Sahypanyň islän ýerine nädip geçip bilerin?",
+  "navText": "«{navigation}» goýmasyndan sözbaşy, sahypanyň bir bölegini, baglanyşygy ýa-da düşündirişli suraty saýlaň. Klawiaturanyň fokusy saýlan zadyňyza geçýär. Menýu ekranyň köp bölegini tutýan bolsa, awtomatik ýapylýar.",
+  "resetTitle": "Başlangyç sazlamalara nädip dolanyp bilerin?",
+  "resetText": "Başlangyç görnüşe dolanmak üçin menýuda «{reset}» düwmesini saýlaň.",
+  "contentsLabel": "Gollanmanyň mazmuny"
+}

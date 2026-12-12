@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="{{htmlLang}}" dir="{{direction}}" data-demo-language="{{edition}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{demoTitle}} · Engellektuel</title>
+  <meta name="description" content="{{demoDescription}}">
+  <link rel="canonical" href="{{canonical}}">
+  <meta property="og:type" content="website"><meta property="og:site_name" content="Engellektuel">
+  <meta property="og:title" content="{{demoTitle}} · Engellektuel"><meta property="og:description" content="{{demoDescription}}">
+  <meta property="og:url" content="{{canonical}}"><meta property="og:image" content="{{origin}}/studio-media/engellektuel-access-atelier.webp">
+  {{alternates}}
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/studio-mark.css">
+  <script defer src="/central-ui/header-height.js"></script>
+  <link rel="stylesheet" href="/engellektuel-flags.css">
+  <link rel="stylesheet" href="/studio-system.css">
+  <link rel="stylesheet" href="/site-navigation.css">
+  <link rel="stylesheet" href="/footer-social.css">
+  <script defer src="/studio-nav.js"></script>
+  <script defer src="/engellektuel-flags.js"></script>
+  <script src="/engellektuel-site-prefs.js"></script>
+  <script defer src="/demo-services.js"></script>
+  <style>
+    @font-face{font-family:Demo Rubik;src:url(/engellektuel-rubik-bold.woff) format("woff");font-style:normal;font-weight:700;font-display:swap}
+    :root{color-scheme:light;color:#101b31;background:#f3f6fd;font:400 16px/1.55 system-ui,sans-serif}
+    *,*::before,*::after{box-sizing:border-box}
+    body,h1,p{margin:0}
+    button,select,input{font:inherit}
+    .wrap{width:min(82rem,calc(100% - clamp(1.4rem,7vw,7rem)));margin-inline:auto}
+    header{background:#fff;border-block-end:1px solid #d8e1ee}
+    .lang{position:relative}.lang select{max-width:11rem}
+    main.wrap{display:grid;grid-template-columns:minmax(13rem,.66fr) minmax(0,2fr);align-items:start;gap:clamp(1.5rem,3.5vw,4rem);padding-block:clamp(1.7rem,4.5vw,4.6rem)}
+    .console-rail{min-width:0}
+    .demo-guide:not([hidden]){display:inline-flex;align-items:center;min-height:2.75rem;margin-block-start:.5rem;color:#263dac;text-underline-offset:.2em}
+    .demo-intro{margin-block-start:.8rem;color:#344762;max-width:42ch}
+    .demo-signup{display:inline-flex;align-items:center;min-height:2.75rem;color:#263dac;font-weight:650;text-underline-offset:.2em}
+    h1{font:700 clamp(2.35rem,3.9vw,4.1rem)/1.03 'Demo Rubik',system-ui,sans-serif;letter-spacing:-.053em;text-wrap:balance;overflow-wrap:break-word}
+    .controls{display:grid;gap:1rem;margin-block:clamp(1.35rem,3vw,2.3rem) .6rem}
+    fieldset{display:grid;gap:.35rem;min-inline-size:0;border:0;padding:0;margin:0}
+    legend{margin:0 0 .55rem;padding:0;color:#465774;font-weight:630;line-height:1.4}
+    .option{display:flex;min-width:0;position:relative;cursor:pointer}
+    .option input{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+    .option span{display:flex;gap:.65rem;align-items:center;width:100%;padding:.68rem .85rem;border-radius:.55rem;color:#344762;background:#fff;border:1px solid #b5c3d9;min-height:2.9rem;line-height:1.25;font-size:1rem;font-weight:590}
+    .option span::before{content:"";width:.85rem;height:.85rem;border:1.5px solid #718399;border-radius:50%;flex:none}
+    .option input:checked+span{color:#182b8c;border-color:#3449dc;background:#e6ecff}
+    .option input:checked+span::before{border-color:#3449dc;box-shadow:inset 0 0 0 2px #e6ecff;background:#3449dc}
+    .option span:hover{border-color:#3449dc}
+    :focus-visible,.option input:focus-visible+span{outline:3px solid #2856c7;outline-offset:3px}
+    .restart{display:inline-flex;justify-self:start;align-items:center;gap:.45rem;min-height:2.75rem;padding:.4rem .15rem;color:#253da5;background:transparent;border:0;cursor:pointer;font-weight:650}
+    .restart:hover{text-decoration:underline;text-underline-offset:.2em}.restart svg{width:1.13rem;height:1.13rem}
+    .hint{border-block-start:1px solid #c9d4e7;padding-block-start:.85rem;color:#435673;line-height:1.48}
+    #frame-slot{min-width:0;position:relative;padding:.4rem;border-radius:1.1rem;border:1px solid #233655;background:#192943;box-shadow:0 1.4rem 2.2rem -1.6rem #2b355e77}
+    iframe{display:block;width:100%;height:clamp(34rem,74vh,55rem);height:clamp(34rem,74svh,55rem);border:0;border-radius:.76rem;background:white}
+    [dir=rtl] h1{letter-spacing:normal;line-height:1.3}
+    @media(max-width:55rem){
+      main.wrap{grid-template-columns:1fr;gap:1.1rem;padding-block-start:1.4rem}
+      .console-rail{display:grid;gap:.55rem}
+      h1{font-size:clamp(2.15rem,6vw,3.6rem)}
+      .controls{display:flex;flex-wrap:wrap;align-items:end;gap:.35rem 1rem;margin:.4rem 0 0}
+      fieldset{display:flex;flex-wrap:wrap;gap:.3rem}
+      legend{margin-block-end:.4rem}
+      .option span{width:auto}
+      .hint{border:0;padding:0}
+    }
+    @media(max-width:36rem){
+      .wrap{width:calc(100% - 1.4rem)}
+      .option span{padding:.55rem .6rem;font-size:.93rem;min-height:2.75rem}
+      .option span::before{width:.7rem;height:.7rem}
+      .controls{display:block}.restart{margin-block:.35rem 0}
+      #frame-slot{padding:.2rem;border-radius:.8rem}iframe{height:clamp(30rem,76svh,43rem);border-radius:.55rem}
+    }
+  </style>
+</head>
+<body>
+  <header data-sticky-mast class="site-mast"><div class="mast-inner">
+    <a class="studio-brand" id="home" aria-label="{{homeLabel}}" href="{{homeUrl}}"><img id="demo-brand-image" src="{{logoUrl}}" alt="Engellektuel"></a>
+    <nav class="main-nav" data-site-nav="primary" aria-label="{{nav}}">{{demoNavigation}}</nav>
+    <div class="head-actions"><div class="language lang"><select id="language" aria-label="{{language}}">
+      {{options}}
+    </select></div><a class="panel-link" id="demo-nav-panel" href="/panel?lang={{code}}" data-word="ownerNav">{{ownerNav}}</a></div>
+  </div></header>
+  <main class="wrap">
+    <div class="console-rail">
+    <h1 data-word="title">{{title}}</h1>
+    <p class="demo-intro" data-word="signupHint">{{signupHint}}</p>
+    <a class="demo-signup" id="demo-signup" href="/panel?lang={{code}}&amp;account=register&amp;service=accessibility" data-word="signup">{{signup}}</a>
+    <div class="controls">
+      <fieldset id="modes"><legend data-word="modeLabel">{{modeLabel}}</legend>
+        <label class="option"><input type="radio" name="mode" value="accessibility" checked><span data-word="accessibility">{{accessibility}}</span></label>
+        <label class="option"><input type="radio" name="mode" value="both"><span data-word="both">{{both}}</span></label>
+        <label class="option"><input type="radio" name="mode" value="cookies"><span data-word="cookies">{{cookies}}</span></label>
+      </fieldset>
+      <button type="button" class="restart" id="restart"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10a9 9 0 1 1 1.6 7M3 4v6h6"/></svg><span data-word="restart">{{restart}}</span></button>
+    </div>
+    <p id="hint" class="hint" aria-live="polite">{{initialHint}}</p>
+    <a class="demo-guide" id="demo-guide" href="{{menuGuidePath}}" data-word="menuGuideTitle">{{menuGuideTitle}}</a>
+    </div>
+    <div id="frame-slot"></div>
+  </main>
+  <footer class="site-footer"><div class="site-footer-inner">
+    <a class="studio-brand" href="{{homeUrl}}" aria-label="{{homeLabel}}"><img src="{{logoUrl}}" alt="Engellektuel"></a>
+    <nav class="site-footer-nav" data-site-nav="primary" aria-label="{{footerNav}}">{{demoNavigation}}</nav>
+    {{demoSocial}}
+  </div></footer>
+  <template id="sample">
+    <style>
+      :root{color-scheme:light;background:#fffefa;color:#172f30;font:400 17px/1.56 system-ui,sans-serif}
+      *{box-sizing:border-box}body,h1,h2,p{margin:0}
+      .library{display:flex;gap:.65rem;align-items:center;padding:.85rem clamp(1rem,4.6vw,3rem);background:#183d40;color:#f9f8ef;font-weight:650}
+      .library svg{width:1.5rem;height:1.5rem}
+      article{max-width:60rem;margin:0 auto;padding:clamp(1.3rem,4vw,2.7rem) clamp(1.1rem,4.6vw,3rem) 6rem}
+      .library-reading{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(7.75rem,.66fr);gap:clamp(.9rem,2.8vw,2rem);align-items:start}
+      h1{font:500 clamp(2.1rem,6.2vw,4.4rem)/1.04 Georgia,serif;letter-spacing:-.045em;color:#173e3e;text-wrap:balance}
+      h2{font:650 clamp(1.24rem,2.7vw,1.65rem)/1.3 Georgia,serif}
+      .reading-text{margin-block:1.15rem;max-width:63ch}
+      .when{display:inline-block;border-inline-start:3px solid #b75c3f;padding-inline-start:.5rem;margin-block-start:1rem;color:#42544b;font-size:.95rem;font-weight:650}
+      .bridge-print{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:7/6;border-radius:.35rem;background:#f0ddbd;align-self:stretch;max-block-size:10rem}
+      .bridge-print::before{content:"";position:absolute;inset:15% 15% auto auto;width:19%;aspect-ratio:1;border-radius:50%;background:#c25337}
+      .bridge-print::after{content:"";position:absolute;z-index:1;inset:46% -8% 20%;border-block-start:.25rem solid #3b5053;background:radial-gradient(ellipse 39% 101% at 50% 100%,transparent 93%,#526065 98%) 0 18%/24% 92% repeat-x}
+      .river{position:absolute;inset:66% 0 0;background:repeating-linear-gradient(173deg,transparent 0 .62rem,#9dc9c3 .66rem .73rem,transparent .77rem 1.16rem),#397e85}
+      article nav{display:flex;gap:.25rem 1.15rem;flex-wrap:wrap;border-block:1px solid #c5d2c8;padding:.3rem 0}
+      article a{display:inline-flex;align-items:center;min-height:2.65rem;color:#14564f;text-underline-offset:.2em;font-weight:600}
+      article section{margin-block:1.4rem}article section p{margin-block:.4rem}
+      .program-groups{list-style:none;display:flex;flex-wrap:wrap;gap:.45rem;margin:.6rem 0 0;padding:0}
+      .program-groups li{display:flex;align-items:center;gap:.5rem;max-inline-size:100%;padding:.3rem .65rem;border:1px solid #b6c8bf;border-radius:.38rem;color:#203b36;background:#f2f7ef;font-size:.94rem;line-height:1.45;overflow-wrap:anywhere}
+      .group-shape{display:inline-block;flex:none;width:1rem;height:1rem}
+      .group-read{border-radius:50%;background:#b73343}
+      .group-talk{width:.77rem;height:.77rem;margin-inline:.12rem;transform:rotate(45deg);background:#247448}
+      .group-quiet{background:#315cbf}
+      details{max-width:53ch;border-block-start:1px solid #becfc3;margin-block-start:1.5rem;padding-block:.65rem}
+      summary{cursor:pointer;font-weight:650}details p{margin-block:.55rem}::selection{background:#d9e6b9}
+      :focus-visible{outline:3px solid #125ba6;outline-offset:3px}
+      [dir=rtl] h1{letter-spacing:normal;line-height:1.32}
+      @media(max-width:32rem){.library-reading{grid-template-columns:minmax(0,1fr) minmax(4rem,.42fr);gap:.65rem}.bridge-print{max-block-size:6.7rem}.when{margin-block-start:.7rem}}
+      @media(max-width:21rem){.library-reading{grid-template-columns:1fr}.bridge-print{display:none}}
+    </style>
+    <header class="library"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 5c-3-2-6-2-10-1v15c4-1 7-1 10 1 3-2 6-2 10-1V4c-4-1-7-1-10 1Zm0 0v15"/></svg><span data-sample="library"></span></header>
+    <main><article>
+      <div class="library-reading">
+        <div><h1 data-sample="story"></h1><p class="when" data-sample="date"></p></div>
+        <div class="bridge-print" aria-hidden="true"><i class="river"></i></div>
+      </div>
+      <p class="reading-text" data-sample="text"></p>
+      <nav><a href="#program" data-sample="program"></a><a href="#place" data-sample="place"></a></nav>
+      <section><h2 id="program" tabindex="-1" data-sample="program"></h2><p data-sample="programText"></p>
+        <ul class="program-groups" role="list">
+          <li><span class="group-shape group-read" aria-hidden="true"></span><span data-sample="groupReadAloud"></span></li>
+          <li><span class="group-shape group-talk" aria-hidden="true"></span><span data-sample="groupDiscuss"></span></li>
+          <li><span class="group-shape group-quiet" aria-hidden="true"></span><span data-sample="groupQuiet"></span></li>
+        </ul>
+      </section>
+      <section><h2 id="place" tabindex="-1" data-sample="place"></h2><p data-sample="placeText"></p></section>
+      <details id="demo-notice" tabindex="-1"><summary data-sample="privacy"></summary><p data-sample="privacyText"></p></details>
+    </article></main>
+  </template>
+</body></html>

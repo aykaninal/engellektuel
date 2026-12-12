@@ -1,0 +1,307 @@
+{
+  "choices": {
+    "size": [
+      "Schriftgröße",
+      "Standard",
+      "125 %",
+      "150 %",
+      "200 %"
+    ],
+    "line": [
+      "Zeilenabstand",
+      "Standard",
+      "1,7-fach",
+      "2-fach",
+      "2,4-fach"
+    ],
+    "spacing": [
+      "Buchstabenabstand",
+      "Standard",
+      "Leicht erhöht",
+      "Mittel",
+      "Weit"
+    ],
+    "font": [
+      "Schriftart",
+      "Wie auf der Website",
+      "Serifenlos",
+      "Mit Serifen",
+      "Nichtproportional"
+    ],
+    "align": [
+      "Textausrichtung",
+      "Wie auf der Website",
+      "Linksbündig",
+      "Zentriert",
+      "Rechtsbündig"
+    ],
+    "contrast": [
+      "Kontrast",
+      "Website-Farben",
+      "Heller Hintergrund",
+      "Dunkler Hintergrund"
+    ],
+    "cursor": [
+      "Mauszeiger",
+      "Zeiger der Website",
+      "Großer dunkler Zeiger",
+      "Großer weißer Zeiger"
+    ],
+    "images": [
+      "Bilder ausblenden"
+    ],
+    "motion": [
+      "Animationen anhalten"
+    ],
+    "tooltip": [
+      "Hinweistexte"
+    ],
+    "magnify": [
+      "Textlupe"
+    ],
+    "guide": [
+      "Lesehilfe mit Linie"
+    ],
+    "mask": [
+      "Lesemaske"
+    ],
+    "links": [
+      "Links hervorheben"
+    ],
+    "focus": [
+      "Tastaturfokus hervorheben"
+    ],
+    "mute": [
+      "Medien stummschalten"
+    ],
+    "targets": [
+      "Größere Klickflächen"
+    ],
+    "reader": [
+      "Leseansicht"
+    ],
+    "colorFilter": [
+      "Filter für Farbsehschwächen",
+      "Aus",
+      "Protanopie (Rot)",
+      "Deuteranopie (Grün)",
+      "Tritanopie (Blau und Gelb)"
+    ],
+    "mono": [
+      "Graustufen"
+    ],
+    "saturation": [
+      "Farbsättigung",
+      "Standard",
+      "Gering",
+      "Kräftig"
+    ],
+    "brightness": [
+      "Helligkeit",
+      "Standard",
+      "Gedimmt",
+      "Hell"
+    ],
+    "strength": [
+      "Kontraststärke",
+      "Standard",
+      "Mittel",
+      "Stark"
+    ],
+    "autoNight": [
+      "Automatischer Dunkelmodus"
+    ],
+    "headingHighlight": [
+      "Überschriften hervorheben"
+    ],
+    "hoverHighlight": [
+      "Element unter dem Zeiger hervorheben"
+    ],
+    "textColor": [
+      "Textfarbe",
+      "Website-Farbe",
+      "Dunkle Tinte",
+      "Weiß",
+      "Blau",
+      "Violett",
+      "Dunkelgrün",
+      "Creme"
+    ],
+    "headingColor": [
+      "Farbe der Überschriften",
+      "Website-Farbe",
+      "Dunkle Tinte",
+      "Weiß",
+      "Blau",
+      "Violett",
+      "Dunkelgrün",
+      "Creme"
+    ],
+    "backgroundColor": [
+      "Hintergrundfarbe",
+      "Website-Farbe",
+      "Dunkle Tinte",
+      "Weiß",
+      "Blau",
+      "Violett",
+      "Dunkelgrün",
+      "Creme"
+    ]
+  },
+  "profiles": [
+    "Lesemodus",
+    "Hilfe bei Sehschwäche",
+    "Fokusmodus",
+    "Hohe Sichtbarkeit",
+    "Bewegung reduzieren",
+    "Tastaturnavigation",
+    "Leichter klicken",
+    "Lesehilfe bei Legasthenie",
+    "Farbsehschwäche"
+  ],
+  "profileHelp": [
+    "Verwendet eine schlichte Schrift, vergrößert den Zeilenabstand und verkürzt lange Textzeilen. Zeigt beim Überfahren vorhandene Beschreibungen an. Animationen werden ebenfalls angehalten.",
+    "Zeigt Schrift mit 150 % Größe auf dunklem Hintergrund. Der größere Mauszeiger lässt sich auf dem Bildschirm leichter finden.",
+    "Dunkelt den Bereich oberhalb und unterhalb der Lesezeile ab, reduziert Bewegung und schaltet Medien stumm. Tippen Sie zum Verschieben auf eine andere Zeile.",
+    "Verwendet einen hellen, kontrastreichen Hintergrund und hebt Überschriften und Links hervor.",
+    "Pausiert Animationen und laufende Videos auf der Seite und schaltet Übergangseffekte aus.",
+    "Unterstreicht Links. Beim Navigieren mit der Tabulatortaste zeigt ein Rahmen das fokussierte Element.",
+    "Vergrößert den Mauszeiger und die Klickfläche von Schaltflächen. Beim Navigieren mit der Tabulatortaste zeigt ein Rahmen Ihre Position.",
+    "Verwendet eine schlichte Schrift und vergrößert den Buchstaben- und Zeilenabstand. Die ursprüngliche Schreibrichtung bleibt erhalten.",
+    "Umrandet Links und den Tastaturfokus. Probieren Sie die drei Filter aus und wählen Sie den, mit dem Sie die Farben am besten unterscheiden."
+  ],
+  "copy": {
+    "quickProfilesHint": "Wählen Sie ein Profil. Unter Einstellungen können Sie jede Einstellung einzeln ändern.",
+    "quickProfilesTitle": "Schnellprofile",
+    "tabHelp": "Hilfe",
+    "tabQuickProfiles": "Schnelleinstellungen",
+    "quick": "Schnelleinstellungen",
+    "contrastSettings": "Kontrast",
+    "contrastTheme": "Hintergrund",
+    "helpSections": "Abschnitt öffnen oder schließen",
+    "panelHeading": "Einstellungen zur Barrierefreiheit",
+    "colorFilterHint": "Wählen Sie einen Filter. Die Seitenfarben ändern sich sofort.",
+    "languageTitle": "Menüsprache auswählen",
+    "languageHint": "Das Menü öffnet sich in der Sprache Ihres Browsers. Hier können Sie eine andere Sprache wählen.",
+    "languageBack": "Sprachauswahl schließen",
+    "tabProfiles": "Profile",
+    "tabSettings": "Einstellungen",
+    "tabNavigate": "Seitennavigator",
+    "profileIntro": "Wählen Sie ein Profil und passen Sie einzelne Einstellungen an.",
+    "keyboardHelp": "Tastenkürzel",
+    "helpToggle": "Menü öffnen oder schließen",
+    "helpClose": "Menü schließen",
+    "helpNext": "Vorwärts oder rückwärts durch die Optionen wechseln",
+    "helpTabs": "Wechseln Sie mit der linken und rechten Pfeiltaste die Registerkarte. Pos1 führt zur ersten, Ende zur letzten.",
+    "navHeadings": "Überschriften",
+    "navRegions": "Seitenbereiche",
+    "navLinks": "Links",
+    "navLevel": "Überschrift der Ebene {level}",
+    "navNoRegions": "Keine Seitenbereiche gefunden.",
+    "navNoLinks": "Auf dieser Seite wurden keine benannten Links gefunden.",
+    "navMore": "Mehr anzeigen",
+    "navMain": "Hauptinhalt",
+    "navHeader": "Kopfbereich",
+    "navFooter": "Fußbereich",
+    "navNavigation": "Navigationsmenü",
+    "navAside": "Ergänzende Inhalte",
+    "navSearch": "Suche",
+    "decrease": "Verringern",
+    "increase": "Erhöhen",
+    "title": "Menü für Barrierefreiheit",
+    "launch": "Menü für Barrierefreiheit öffnen",
+    "close": "Menü schließen",
+    "profiles": "Voreingestellte Profile",
+    "type": "Text und Inhalt",
+    "read": "Lesen und Navigation",
+    "tools": "Seitenwerkzeuge",
+    "colors": "Farben",
+    "nightHint": "Wechselt zum dunklen Hintergrund, wenn Ihr Gerät den Dunkelmodus aktiviert. Ein von Ihnen gewähltes helles oder dunkles Farbschema hat Vorrang.",
+    "reset": "Einstellungen zurücksetzen",
+    "refreshed": "Die Standardeinstellungen wurden wiederhergestellt.",
+    "off": "Aus",
+    "on": "Ein",
+    "default": "Standardansicht",
+    "active": "Aktive Einstellungen: {count}",
+    "language": "Menüsprache",
+    "headings": "Zu einer Überschrift springen",
+    "scan": "Beschriftungen prüfen",
+    "speech": "Text vorlesen",
+    "stop": "Vorlesen beenden",
+    "empty": "Auf dieser Seite wurde kein Text zum Vorlesen gefunden.",
+    "nosound": "Zum Vorlesen wird eine im Browser verfügbare Stimme benötigt.",
+    "speaking": "Das Vorlesen hat begonnen.",
+    "finished": "Der Text wurde bis zum Ende vorgelesen.",
+    "stopped": "Das Vorlesen wurde gestoppt.",
+    "zeroHeadings": "Auf dieser Seite wurden keine sichtbaren Überschriften gefunden.",
+    "scanIntro": "Namen und Beschriftungen auf dieser Seite",
+    "altIssue": "Bilder ohne alt-Attribut",
+    "controlIssue": "Formularfelder ohne erkennbaren Namen",
+    "buttonIssue": "Schaltflächen oder Links ohne erkennbaren Namen",
+    "scanHint": "Die Ergebnisse helfen bei der manuellen Prüfung.",
+    "closeResult": "Ergebnis schließen",
+    "statement": "Informationen zur Barrierefreiheit",
+    "feedback": "Rückmeldung geben",
+    "guideLink": "Menüanleitung",
+    "opensInNewTab": "Öffnet in einem neuen Tab",
+    "poweredBy": "Bereitgestellt von Engellektuel.com",
+    "presetOff": "Das Profil wurde deaktiviert.",
+    "readHint": "Um die Leselinie oder Lesemaske zu verschieben, tippen Sie auf eine Zeile, bewegen Sie den Zeiger oder drücken Sie Alt und die Pfeiltaste nach oben oder unten.",
+    "bubbleHint": "Für die Lupe oder einen Hinweis tippen Sie auf einen Text, zeigen Sie mit der Maus darauf oder steuern Sie das Element mit der Tastatur an.",
+    "automatic": "Automatisch · Browsersprache verwenden",
+    "aiLabel": "KI-Vorschläge für Beschriftungen auf diesem Gerät",
+    "aiBusy": "Vorschläge werden erstellt…",
+    "aiError": "Die KI auf diesem Gerät konnte keinen Vorschlag erstellen.",
+    "toolsGuide": "Was bewirken diese Einstellungen?",
+    "nightPurpose": "Gerätedesign übernehmen",
+    "customColors": "Eigene Farben",
+    "customColorHint": "Die Text- oder Überschriftenfarbe hebt sich kaum vom Hintergrund ab. Versuchen Sie eine hellere oder dunklere Farbe, damit der Text besser lesbar wird.",
+    "navImages": "Bilder mit Beschreibung",
+    "navNoImages": "Auf dieser Seite wurden keine Bilder mit Beschreibung gefunden.",
+    "navigationCategory": "Was möchten Sie finden?",
+    "navigationHint": "Wählen Sie einen Eintrag, um zu dieser Stelle auf der Seite zu springen."
+  },
+  "toolHelp": {
+    "size": "Mit Plus und Minus stellen Sie die Schriftgröße zwischen 100 % und 200 % der ursprünglichen Größe ein. Die gesamte Seite einschließlich der Bilder vergrößern Sie mit der Zoomfunktion Ihres Browsers.",
+    "font": "Schaltet zwischen einer schlichten Schrift, einer Serifenschrift, einer Festbreitenschrift und der Schrift der Website um.",
+    "line": "Plus vergrößert den Abstand zwischen den Zeilen. Mit Minus rücken sie wieder näher zusammen.",
+    "align": "Richtet Text linksbündig, mittig oder rechtsbündig aus. Durch weiteres Drücken gelangen Sie zur ursprünglichen Ausrichtung zurück.",
+    "spacing": "Mit Plus und Minus ändern Sie den Abstand zwischen Buchstaben. Sie sehen die Wirkung sofort im Text.",
+    "magnify": "Tippen Sie auf einen Text oder zeigen Sie mit der Maus darauf. Ein kurzer Ausschnitt erscheint in größerer Schrift.",
+    "contrast": "Wählen Sie einen hellen oder dunklen Hintergrund. Mit den Website-Farben stellen Sie das ursprüngliche Aussehen wieder her.",
+    "strength": "Wählen Sie eine Kontraststufe aus der Liste, um helle und dunkle Töne stärker voneinander abzuheben.",
+    "mono": "Zeigt die Seite in Graustufen an. Erneutes Drücken bringt die Farben zurück.",
+    "saturation": "Lässt Farben gedämpfter oder kräftiger erscheinen. Durch Drücken können Sie die Stufen vergleichen.",
+    "brightness": "Verdunkelt den Seiteninhalt oder hellt ihn auf. Die Helligkeitseinstellung des Bildschirms bleibt erhalten.",
+    "colorFilter": "Aktivieren Sie den Farbfilter unter Einstellungen und wählen Sie einen der drei Filter.",
+    "reader": "Begrenzt die Breite langer Absätze im Haupttext und vergrößert den Zeilenabstand. So ist der Weg zum Anfang der nächsten Zeile kürzer.",
+    "guide": "Eine waagerechte Linie markiert Ihre Lesestelle. Verschieben Sie sie durch Antippen einer Zeile oder mit Alt und der Pfeiltaste nach oben oder unten.",
+    "mask": "Dunkelt die Seite oberhalb und unterhalb eines Lesestreifens ab. Tippen Sie auf eine Zeile oder bewegen Sie den Zeiger, um den Streifen zu verschieben.",
+    "speech": "Markieren Sie Text und lassen Sie ihn vorlesen. Ohne Auswahl liest der Browser den Hauptinhalt der Seite vor.",
+    "mute": "Schaltet Audio- und Videoplayer auf der Seite stumm. Beim Ausschalten gilt wieder die vorherige Toneinstellung jedes Players.",
+    "motion": "Pausiert Seitenanimationen und die eigenen Videoplayer der Seite. Weiches Scrollen und Übergangseffekte werden ausgeschaltet.",
+    "images": "Blendet Bilder aus und erhält ihren Platz im Layout. Erneutes Drücken zeigt sie an derselben Stelle wieder an.",
+    "focus": "Umrandet den Link, die Schaltfläche oder das Feld, das Sie mit der Tabulatortaste erreichen.",
+    "links": "Unterstreicht und umrandet Links, damit sie sich im Text leichter finden lassen.",
+    "cursor": "Wählen Sie einen großen dunklen oder weißen Zeiger. Ein kontrastierender Rand hilft, den Zeiger auf der Seite zu erkennen.",
+    "targets": "Vergrößert die Klickflächen von Schaltflächen, Navigationslinks und den meisten Formularfeldern.",
+    "tooltip": "Tippen Sie ein Element an, zeigen Sie darauf oder wählen Sie es mit der Tastatur aus. Die hinterlegte Beschreibung erscheint, sofern eine vorhanden ist.",
+    "scan": "Zählt Bilder mit fehlendem Alternativtext sowie Felder, Schaltflächen und Links ohne erkennbaren Namen. Die Ergebnisse für diese Seite erscheinen im Menü.",
+    "headingHighlight": "Umrandet Überschriften, damit Sie beim Überfliegen der Seite den Beginn jedes Abschnitts erkennen.",
+    "hoverHighlight": "Zeigen Sie auf einen Link, eine Schaltfläche oder ein Formularfeld. Ein Rahmen hebt das Element hervor.",
+    "textColor": "Wählen Sie die Farbe des Fließtexts. Die Farben für Überschriften und Hintergrund können Sie getrennt einstellen.",
+    "headingColor": "Wählen Sie eine Farbe für die Überschriften. Der Fließtext behält seine eigene Farbe.",
+    "backgroundColor": "Wählen Sie eine Hintergrundfarbe für die Seite. Für eine gut lesbare Kombination können Sie auch die Textfarbe ändern."
+  },
+  "profilePurpose": [
+    "Längeren Texten leichter folgen",
+    "Größere Schrift auf dunklem Grund",
+    "Die aktuelle Zeile hervorheben",
+    "Überschriften und Links hervorheben",
+    "Animationen und Videos pausieren",
+    "Den Tastaturfokus erkennen",
+    "Mauszeiger und Klickflächen vergrößern",
+    "Mehr Abstand zwischen Buchstaben und Zeilen",
+    "Farben leichter unterscheiden"
+  ]
+}

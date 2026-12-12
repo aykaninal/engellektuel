@@ -1,0 +1,307 @@
+{
+  "choices": {
+    "size": [
+      "Text size",
+      "Default",
+      "125%",
+      "150%",
+      "200%"
+    ],
+    "line": [
+      "Line height",
+      "Default",
+      "1.7×",
+      "2×",
+      "2.4×"
+    ],
+    "spacing": [
+      "Letter spacing",
+      "Default",
+      "Slight",
+      "Medium",
+      "Wide"
+    ],
+    "font": [
+      "Typeface",
+      "Site default",
+      "Sans serif",
+      "Serif",
+      "Monospace"
+    ],
+    "align": [
+      "Text alignment",
+      "Site default",
+      "Left",
+      "Center",
+      "Right"
+    ],
+    "contrast": [
+      "Contrast",
+      "Site colors",
+      "Light",
+      "Dark"
+    ],
+    "cursor": [
+      "Mouse pointer",
+      "Site pointer",
+      "Large dark pointer",
+      "Large white pointer"
+    ],
+    "images": [
+      "Hide images"
+    ],
+    "motion": [
+      "Pause motion"
+    ],
+    "tooltip": [
+      "Tooltips"
+    ],
+    "magnify": [
+      "Text magnifier"
+    ],
+    "guide": [
+      "Reading guide"
+    ],
+    "mask": [
+      "Reading mask"
+    ],
+    "links": [
+      "Highlight links"
+    ],
+    "focus": [
+      "Keyboard focus"
+    ],
+    "mute": [
+      "Mute media"
+    ],
+    "targets": [
+      "Larger targets"
+    ],
+    "reader": [
+      "Reading layout"
+    ],
+    "colorFilter": [
+      "Color blindness filter",
+      "Off",
+      "Protanopia (red)",
+      "Deuteranopia (green)",
+      "Tritanopia (blue–yellow)"
+    ],
+    "mono": [
+      "Grayscale"
+    ],
+    "saturation": [
+      "Saturation",
+      "Default",
+      "Low",
+      "Vivid"
+    ],
+    "brightness": [
+      "Brightness",
+      "Default",
+      "Dim",
+      "Bright"
+    ],
+    "strength": [
+      "Contrast level",
+      "Default",
+      "Moderate",
+      "Strong"
+    ],
+    "autoNight": [
+      "Automatic night mode"
+    ],
+    "headingHighlight": [
+      "Highlight headings"
+    ],
+    "hoverHighlight": [
+      "Highlight the item under the pointer"
+    ],
+    "textColor": [
+      "Text color",
+      "Site color",
+      "Dark ink",
+      "White",
+      "Blue",
+      "Purple",
+      "Dark green",
+      "Cream"
+    ],
+    "headingColor": [
+      "Heading color",
+      "Site color",
+      "Dark ink",
+      "White",
+      "Blue",
+      "Purple",
+      "Dark green",
+      "Cream"
+    ],
+    "backgroundColor": [
+      "Background color",
+      "Site color",
+      "Dark ink",
+      "White",
+      "Blue",
+      "Purple",
+      "Dark green",
+      "Cream"
+    ]
+  },
+  "profiles": [
+    "Reading mode",
+    "Low vision support",
+    "Focus mode",
+    "High visibility",
+    "Reduce motion",
+    "Keyboard navigation",
+    "Easier clicking",
+    "Reading with dyslexia",
+    "Color vision support"
+  ],
+  "profileHelp": [
+    "Uses a plain font, adds space between lines and narrows long paragraphs. Point to an item to see its description when the site provides one. It also pauses animations.",
+    "Shows text at 150% on a dark background. A larger pointer makes it easier to find your place on the screen.",
+    "Dims the area above and below the line you are reading, reduces motion and mutes page media. Tap another line to move the reading window.",
+    "Uses a light, high-contrast background and highlights headings and links.",
+    "Pauses page animations and playing videos and turns off transition effects.",
+    "Underlines links. An outline shows which item has focus as you move with Tab.",
+    "Enlarges the pointer and the area you can press on buttons. An outline follows your position as you move with Tab.",
+    "Uses a plain font and increases letter and line spacing. The page keeps its original text direction.",
+    "Outlines links and keyboard focus. Try the three filters below to find one that makes colors easier for you to tell apart."
+  ],
+  "copy": {
+    "quickProfilesHint": "Choose a profile to apply its settings. You can adjust each one in Settings.",
+    "quickProfilesTitle": "Quick profiles",
+    "tabHelp": "Help",
+    "tabQuickProfiles": "Quick settings",
+    "quick": "Quick settings",
+    "contrastSettings": "Contrast",
+    "contrastTheme": "Background theme",
+    "helpSections": "Expand or collapse a section",
+    "panelHeading": "Accessibility settings",
+    "colorFilterHint": "Choose a filter. The page colors change immediately.",
+    "languageTitle": "Choose the menu language",
+    "languageHint": "The menu opens in your browser language. You can choose another language here.",
+    "languageBack": "Close language selection",
+    "tabProfiles": "Profiles",
+    "tabSettings": "Settings",
+    "tabNavigate": "Page navigator",
+    "profileIntro": "Choose a profile, then adjust individual settings.",
+    "keyboardHelp": "Keyboard shortcuts",
+    "helpToggle": "Open or close the menu",
+    "helpClose": "Close the menu",
+    "helpNext": "Move forward or backward through options",
+    "helpTabs": "Use the left and right arrows to switch tabs. Home moves to the first tab and End to the last.",
+    "navHeadings": "Headings",
+    "navRegions": "Page regions",
+    "navLinks": "Links",
+    "navLevel": "Heading level {level}",
+    "navNoRegions": "No page regions were found.",
+    "navNoLinks": "No named links were found on this page.",
+    "navMore": "Show more",
+    "navMain": "Main content",
+    "navHeader": "Page header",
+    "navFooter": "Page footer",
+    "navNavigation": "Navigation menu",
+    "navAside": "Related content",
+    "navSearch": "Search",
+    "decrease": "Decrease",
+    "increase": "Increase",
+    "title": "Accessibility menu",
+    "launch": "Open accessibility menu",
+    "close": "Close menu",
+    "profiles": "Preset profiles",
+    "type": "Text and content",
+    "read": "Reading and navigation",
+    "tools": "Page tools",
+    "colors": "Colors",
+    "nightHint": "Applies a dark background when your device switches to dark mode. A light or dark theme you select yourself takes priority.",
+    "reset": "Reset preferences",
+    "refreshed": "Default settings restored.",
+    "off": "Off",
+    "on": "On",
+    "default": "Default view",
+    "active": "Active settings: {count}",
+    "language": "Menu language",
+    "headings": "Jump to a heading",
+    "scan": "Check labels",
+    "speech": "Read text aloud",
+    "stop": "Stop reading",
+    "empty": "No readable text was found on this page.",
+    "nosound": "Reading aloud requires an available browser voice.",
+    "speaking": "Reading started.",
+    "finished": "Reading finished.",
+    "stopped": "Reading stopped.",
+    "zeroHeadings": "No visible headings were found.",
+    "scanIntro": "Basic name and label check on this page",
+    "altIssue": "Images missing an alt attribute",
+    "controlIssue": "Fields without a detected name",
+    "buttonIssue": "Buttons or links without a detected name",
+    "scanHint": "Results support manual review.",
+    "closeResult": "Dismiss result",
+    "statement": "Accessibility information",
+    "feedback": "Send feedback",
+    "guideLink": "Menu guide",
+    "opensInNewTab": "Opens in a new tab",
+    "poweredBy": "Powered by Engellektuel.com",
+    "presetOff": "Profile cleared.",
+    "readHint": "To move the reading guide or mask, tap a line, move the pointer, or hold Alt and press the Up or Down arrow.",
+    "bubbleHint": "To use the magnifier or a tooltip, tap or hover over text on the page, or use the keyboard to focus an item.",
+    "automatic": "Automatic · Use browser language",
+    "aiLabel": "On-device AI label suggestions",
+    "aiBusy": "Generating suggestions…",
+    "aiError": "The on-device model could not produce a suggestion.",
+    "toolsGuide": "What do these settings do?",
+    "nightPurpose": "Follow your device theme",
+    "customColors": "Custom colors",
+    "customColorHint": "Your text or heading color is too close to the background. Try a lighter or darker color to make it easier to read.",
+    "navImages": "Images with descriptions",
+    "navNoImages": "No images with descriptions were found on this page.",
+    "navigationCategory": "What would you like to find?",
+    "navigationHint": "Choose an item to move to it on this page."
+  },
+  "toolHelp": {
+    "size": "Use plus or minus to set text between 100% and 200% of its original size. To enlarge the whole page, including images, use your browser’s zoom setting.",
+    "font": "Press to cycle through plain, serif and monospaced fonts and compare them with the site’s own font.",
+    "line": "Increase the gap between lines with plus. Use minus to bring them closer together.",
+    "align": "Aligns text to the left, center or right. Keep pressing to return to the site’s original layout.",
+    "spacing": "Use plus and minus to adjust the distance between letters. The new spacing appears on the page immediately.",
+    "magnify": "Tap or point to text on the page to see a short excerpt in a larger type size.",
+    "contrast": "Choose a light or dark background theme. Select the site colors to restore the original appearance.",
+    "strength": "Choose a contrast level from the list to increase the difference between light and dark tones.",
+    "mono": "Displays the page in shades of gray. Press again to bring the colors back.",
+    "saturation": "Makes colors look more muted or more vivid. Press to compare the two effects.",
+    "brightness": "Dims or brightens the page content. Your screen’s brightness setting stays the same.",
+    "colorFilter": "In Settings, turn on color vision support and choose one of the three filters.",
+    "reader": "Narrows long paragraphs in the main text and spaces out the lines so your eyes travel a shorter distance.",
+    "guide": "Adds a horizontal guide to mark the line you are reading. Tap a line or hold Alt and press Up or Down to move it.",
+    "mask": "Dims the page above and below a horizontal reading window. Tap a line or move your pointer to shift the window.",
+    "speech": "Select text and press the button to hear it read aloud. With no selection, the browser reads the page’s main content.",
+    "mute": "Mutes audio and video players on the page. Turning it off restores each player’s previous mute setting.",
+    "motion": "Pauses the page’s style animations and its own video players. It also turns off smooth scrolling and transition effects.",
+    "images": "Hides images while keeping their space in the layout. Press again to show them in the same place.",
+    "focus": "Draws a prominent outline around the link, button or field you reach with Tab.",
+    "links": "Underlines and outlines links so you can spot them in a paragraph.",
+    "cursor": "Choose a large dark or white pointer. Each has a contrasting outline to help you spot it against the page.",
+    "targets": "Enlarges the area you can press on buttons, navigation links and most form fields.",
+    "tooltip": "Tap, point to or focus an item with the keyboard to see the description the site provides, if available.",
+    "scan": "Counts images with missing text alternatives and fields, buttons and links for which it cannot find a name. View the totals for this page in the menu.",
+    "headingHighlight": "Outlines headings so you can spot where each section starts as you scan the page.",
+    "hoverHighlight": "Point to a link, button or form field to see an outline around it.",
+    "textColor": "Choose a color for the body text. You can set the heading and background colors separately.",
+    "headingColor": "Choose a color for headings while keeping the body text in its own color.",
+    "backgroundColor": "Choose a background for the page. You can also change the text color to make it easier to read."
+  },
+  "profilePurpose": [
+    "Follow long passages more easily",
+    "Read larger text on a dark background",
+    "Keep the current line in view",
+    "Make headings and links stand out",
+    "Pause animations and videos",
+    "See where keyboard focus is",
+    "Enlarge the pointer and click targets",
+    "Add space between letters and lines",
+    "Tell colors apart more easily"
+  ]
+}

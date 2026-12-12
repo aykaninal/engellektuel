@@ -1,0 +1,107 @@
+Engellektuel · Site kurulum rehberi
+Kolay erişim, çerezlerde seçim.
+
+Engellektuel’i sitenize eklediğinizde ziyaretçileriniz yazı boyutunu, renkleri ve okuma araçlarını kendileri için ayarlayabilir. Örneğin bir duyuruyu küçük yazıyla okumakta zorlanan biri metni büyütebilir. Uzun bir yazıda satırları takip etmekte zorlanan biri okuma rehberini açabilir. Her ziyaretçinin seçimleri kendi tarayıcısında, o siteye özel olarak saklanır.
+
+Menü “Profiller” sekmesinde açılır. Sekiz profilden birini seçtiğinizde o profilin ayarları birlikte uygulanır. Örneğin “Okuma modu” yazıyı ve satır aralığını düzenler, hareketli efektleri azaltır. İkinci sekme olan “Ayarlar”dan istediğiniz ayarı değiştirebilirsiniz. Üçüncü sekme olan “Sayfa gezgini” ile başlık, sayfa bölgesi, bağlantı veya açıklamalı görsele geçebilirsiniz. Alt + U menüyü açar ve kapatır. Dil tercihini menünün üstünden değiştirebilirsiniz. Her sekmede, menünün üstünde Alt + U kısayolunun yanında “Kullanım kılavuzu” bağlantısı bulunur. Bağlantı, seçtiğiniz dildeki kılavuzu açar.
+
+Ortak panelden sitenizi bağlayın
+
+Önce ziyaretçinin ne göreceğini deneyebilirsiniz. https://www.engellektuel.com/?eng_page=demo&lang=tr
+
+1. https://www.engellektuel.com/?eng_page=account&lang=tr adresinde e-posta ve parolanızla giriş yapın. İlk kez kullanıyorsanız Üye ol seçeneğini açıp sitenizin adresini girin. Örneğin aykaninal.com.tr yazabilirsiniz. Siteniz HTTP kullanıyorsa http:// ile başlayan adresi girin.
+2. Sitenizde hangi hizmetin çalışacağını seçin. “Yalnızca erişilebilirlik” ile ziyaretçi bir düğmeye basıp yazıyı büyütebilir. “Yalnızca çerezler” ile çerezlere izin verebilir veya onları reddedebilir. “İkisi birlikte” her iki hizmeti de açar. Çerez hizmeti seçtiyseniz sitenizin çerez aydınlatma metninin bağlantısını girin.
+3. WordPress için panelden sitenize özel eklentiyi indirin, WordPress eklenti yükleyicisinden kurup etkinleştirin. Elle kurulum için panelde “Kodu kopyala” düğmesine basın. Kodu sitenizin tüm sayfalarında kullanılan <head> bölümüne, analiz ve reklam kodlarından önce ekleyin. Sitenizi başkası yönetiyorsa kodu o kişiye gönderin.
+4. Sitenizi açın. Erişilebilirliği seçtiyseniz sağ alttaki simgeye basıp yazıyı büyütmeyi deneyin. Çerezleri seçtiyseniz ilk ziyarette çerez tercih ekranını görebilirsiniz.
+
+Çerez aydınlatma metniniz değiştiğinde merkezi panelde sitenizi seçin ve “Güncel metni kaydet” düğmesini kullanın. Sayfanın adresi aynı kalabilir. Sistem yeni sürümü oluşturur ve önceki kararları alındıkları sürümle birlikte saklar.
+
+Her site için panelde o siteye ait kodu kopyalayın. Ziyaretçi sayısı artsa da aynı sitedeki herkes aynı kodu kullanır. Hizmet seçiminizi veya düğmenin simgesini panelden değiştirip kaydettiğinizde yeni ayarlar sayfa yeniden açıldığında uygulanır.
+
+İsteğe bağlı araçlarınızın ziyaretçinin seçimine göre çalışması için bunları paneldeki örneklere göre ilgili kategoriyle işaretleyin ve aynı kodu doğrudan çalıştıran eski etiketi kaldırın. Ziyaretçi hesap açmadan karar verir. Ortak panelden sitenizi seçerek kayıtları tarihe ve karara göre inceleyebilir veya CSV olarak indirebilirsiniz.
+
+Üye adı panelde ne zaman görünür?
+
+Misafirlerin tercihleri izin numarasıyla kaydedilir. Bir üyelik sisteminiz varsa üye eşleştirmesini siteniz için açabilir ve kendi sunucunuzdan bağlayabilirsiniz. Bu bağlantı, üyenin seçim yaptığı sıradaki oturumunu doğrular. Panelde bu yeni kaydın yanında üye adı görünür. Eski kayıtlar sonradan isimlendirilmez. Ziyaretçiye üye adının kayda eklenebileceği seçim ekranında bildirilir. Bu ayarı açmadan önce üye adını neden kaydettiğinizi, hukuki dayanağını, kimlerin eriştiğini ve saklama süresini kendi aydınlatma metninizde açıklayın.
+
+Kurulum örnekleri: https://www.engellektuel.com/?eng_page=members&lang=tr
+
+Kodu nereye ekleyeceksiniz?
+
+WordPress — Üyelik panelinden indirdiğiniz siteye özel eklentiyi kurup etkinleştirin. Paket, seçtiğiniz hizmetleri otomatik açar. Düğmenin rengini ve konumunu Ayarlar → Engellektuel bölümünde seçebilirsiniz. Aynı sitede daha önce tema veya WPCode üzerinden aynı kurulum kodunu eklediyseniz tek kurulum yöntemini kullanın.
+
+Düz HTML veya özel yazılım (klasik ASP, ASP.NET, PHP, Python, JavaScript) — Kodu tüm sayfalarda kullanılan ortak şablonun <head> bölümüne bir kez ekleyin. Ortak şablonu olmayan HTML sitelerinde her sayfaya ekleyin.
+
+Joomla ve Drupal — Kullanılan şablonun site genelindeki kod alanını veya sayfa başlığını düzenleyin.
+
+Magento / Adobe Commerce — Etkin mağaza görünümünün HTML Head ayarlarındaki “Scripts and Style Sheets” alanını kullanabilirsiniz. Shopify — Çevrimiçi mağaza temasının layout/theme.liquid dosyasında <head> bölümünü kullanabilirsiniz. Hazır mağazalarda ödeme sayfalarını ve platformun kendi analiz etiketlerini ayrıca kontrol edin.
+
+Wix, Webflow, Squarespace, ikas ve Ticimax gibi hazır platformlar — Paketiniz site genelinde özel JavaScript eklemeye izin veriyorsa ilgili özel kod alanını kullanın. Kodu tüm sayfalara uygulayın ve siteyi yayımlayın. Yalnızca belirli bir sayfada ayrı bir çerçeve açan HTML kutusu ana sayfayı yönetmek için yeterli olmaz.
+
+Yayımlanan sitede erişilebilirlik düğmesini ve çerez tercih ekranını açarak kontrol edin.
+
+Yalnızca erişilebilirlik menüsünü ekleyin
+
+Web paketindeki erisim-dugmesi.js dosyasını sitenizin ana dizinine yükleyin. Aşağıdaki satırı ortak sayfa şablonunda </body> etiketinden önce ekleyin.
+
+<script defer src="/erisim-dugmesi.js"></script>
+
+Dosyayı kendiniz barındırmak isterseniz web paketindeki erisim-dugmesi.js dosyasını sitenize yükleyin. Dosyayı ana dizine yerleştirdiyseniz aşağıdaki kodu kullanabilirsiniz. Farklı bir dizin seçtiyseniz src adresini buna göre güncelleyin.
+
+<script defer src="/erisim-dugmesi.js" data-language="auto" data-position="right" data-color="iris"></script>
+
+Wix veya Shopify gibi bir platform kullanıyorsanız tema veya planınızın özel JavaScript eklemeye izin verdiğini kontrol edin. Web paketindeki ornek.html dosyasını tarayıcıda açarak menüyü bir örnek metin üzerinde deneyebilirsiniz.
+
+WordPress ile kurulum
+
+WordPress yönetiminde Eklentiler → Yeni Eklenti Ekle → Eklenti Yükle yolunu izleyin. engellektuel-wordpress.zip dosyasını yükleyip etkinleştirin. Ayarlar → Engellektuel sayfasından düğmenin konumunu, rengini ve başlangıç dilini seçebilirsiniz. Eklenti WordPress 6.2 ve üzeri ile PHP 7.4 ve üzerini hedefler.
+
+İzin kayıtlarını kendi sunucunuzda tutmak isterseniz
+
+WordPress’te yönetici kullanıcı adınız ve parolanızla kendi sitenizde oturum açın. Engellektuel izin panelinin adresi, WordPress yönetim adresinizin sonuna admin.php?page=engellektuel-consent eklenerek bulunur. Panelden çerez tercihleri modülünü açın ve aydınlatma metninizin adresini girin. Metin sürümünü sistem yönetir. Yönetim ekranında kayıtlar ve CSV indirme bağlantısı yer alır.
+
+Alternatif olarak Engellektuel sitesindeki bağımsız PHP izin paneli paketini indirebilirsiniz. Paketin README.md belgesi, site sahibinin hesabını oluşturmayı ve paneli kendi sunucunuza kurmayı anlatır. Bu kurulumda giriş ve kayıt işlemleri kendi sitenizde yapılır.
+
+Her iki kurulumda da isteğe bağlı araçlarınızı ilgili çerez kategorisine bağlayın. Örneğin analiz dosyanızı yükleyen eski etiketi aşağıdakiyle değiştirin ve data-src değerine gerçek dosya adresini yazın. Aynı kodun tema veya etiket yöneticisinde bir başka yoldan da başlatılmadığını kontrol edin. Kategori değerleri işlevsel özellikler için functional, ziyaret istatistikleri için analytics, site performans ölçümleri için performance ve kişiselleştirilmiş reklamlar için marketing olarak tanımlanır.
+
+<script type="text/plain" data-eng-consent="analytics" data-src="/analytics.js"></script>
+
+Ziyaretçi hesap açmadan karar verir. İzin panelinde yalnızca çerez tercihleri izlenir. Erişilebilirlik profilleri bu kayıtlara gönderilmez.
+
+Menü hangi dilde açılır?
+
+Varsayılan ayarda menü, ziyaretçinin tarayıcısındaki dil sırasını izler ve desteklediği ilk dilde açılır. Örneğin ilk tercih fr-CA ise menü Fransızca açılır. Tarayıcıdaki diller desteklenmiyorsa menü sayfanın dilini dener. Bu dil de desteklenmiyorsa İngilizce kullanılır.
+
+Ziyaretçi menüdeki bayraktan dilediği dili seçebilir. Tekrar tarayıcısının dilini kullanmak için otomatik seçeneğine dönebilir. Arapça ve Farsçada menü sağdan sola açılır. Bu seçim, Engellektuel araçlarının dilini değiştirir.
+
+Desteklenen diller
+
+Türkçe (tr), İngilizce (en), Rusça (ru), Almanca (de), Fransızca (fr), Yunanca (el), Azerbaycan Türkçesi (az), Türkmence (tk), Arapça (ar), Farsça (fa) ve Basitleştirilmiş Çince (zh).
+
+Kurulum kodundaki seçenekler
+
+data-language için auto veya yukarıdaki dil kodlarından birini kullanabilirsiniz. Belirli bir dil seçerseniz bu değer ilk açılış dili olur. Ziyaretçi yine kendi tercihini seçebilir.
+Menüyü açan düğmenin simgesini seçme
+
+Merkezi panelde sitenizi seçip erişilebilirlik düğmesinin görünüm ayarından üç simgeden birini kaydedin. Mevcut merkezi kurulum kodunu kullanan sitelerde yeni seçim sayfa yeniden açıldığında görünür.
+Bağımsız WordPress eklentisinde Ayarlar → Engellektuel bölümünden simgeyi seçip kaydedin. Siteye özel pakette simgeyi üyelik panelinden seçebilirsiniz.
+Yalnızca erişilebilirlik menüsünü tek satır kodla eklediğinizde düğmede Engellektuel’in “e” logosu görünür. Bu logoyu seçmek için data-icon="brand" kullanabilir veya data-icon alanını boş bırakabilirsiniz. Kollarını açan insan için data-icon="person", göz simgesi için data-icon="eye" yazın.
+Düğmenin varsayılan konumu sağ alttır. data-position seçenekleri right (sağ alt), left (sol alt), top-right (sağ üst), top-left (sol üst), middle-right (sağ orta) ve middle-left (sol orta).
+data-color için iris (mor), teal (petrol yeşili), ink (gece mavisi) veya berry (vişne) kullanılabilir.
+data-statement ve data-feedback ile erişilebilirlik ve geri bildirim sayfalarınızın HTTP veya HTTPS adreslerini ekleyebilirsiniz. Bu bağlantılar menünün altında görünür.
+
+Diğer siteler için kurulum kodu
+
+Üyelik panelinde kurmak istediğiniz siteyi açıp o siteye ait paketi veya kurulum kodunu seçin. Dosyayı kendiniz barındırıyorsanız kurulum sayfasındaki kod oluşturucuda herkese açık HTTPS dosya adresini kullanabilirsiniz.
+
+Menüyü kullanma
+
+Erişilebilirlik düğmesi veya Alt + U menüyü açar. Menü açıkken sayfada gezebilir ve seçtiğiniz ayarları hemen deneyebilirsiniz. Menünün içindeyken Escape menüyü kapatır. Tab ve Shift + Tab ile araçlar arasında ilerleyebilir, Enter veya boşluk tuşuyla seçim yapabilirsiniz. Sekmeler odaktayken sağ ve sol oklarla aralarında geçiş yapabilir, Home ve End ile ilk veya son sekmeyi açabilirsiniz.
+
+Hazır profiller birkaç ayarı birlikte uygular. Örneğin “Klavyeyle gezinme” profilinde Tab ile ulaştığınız öğenin çevresinde bir çerçeve görürsünüz. Aynı anda bir profil kullanabilirsiniz. Etkin profili yeniden seçtiğinizde önceki ayarlarınız geri gelir. Elle yaptığınız değişiklikler korunur. Okuma rehberi ve maske, işaretçiyi ve klavye odağını izler. Alt + yukarı veya Alt + aşağı ile konumlarını ayarlayabilirsiniz. “Seçimleri temizle” görünüm ve okuma ayarlarını sıfırlar.
+
+“Metni seslendir” seçili metni veya ana içeriği okumak için tarayıcıdaki sesleri kullanır. Kullanılabilir sesler cihaza ve dile göre değişir. “Animasyonları durdur” aracı CSS animasyonları, geçişler ve sayfadaki HTML videoları üzerinde çalışır. Harici iframe içerikleri, hareketli GIF’ler ve ayrı gölge DOM bileşenleri kendi ayarlarını kullanabilir.
+
+Temel etiket kontrolü sayfadaki görünür öğeleri tarayıcıda inceler. Etiket eksikliği saptanırsa ve cihazda desteklenen bir dil modeli hazırsa isteğe bağlı yapay zekâ önerileri sunulabilir. Öneriler kullanıcı düğmeye bastığında oluşturulur. Önce menü dili, desteklenmiyorsa İngilizce denenir. Model, en fazla altı öğenin türü ve adlandırma ipuçlarıyla çalışır. Editör önerileri inceleyerek gerekli değişiklikleri yapabilir.
+
+Menü, ziyaretçinin sayfayı kullanma biçimini kişiselleştirir. Kapsamlı erişilebilirlik değerlendirmesi sitenin içeriklerinin ve kullanıcı işlemlerinin ayrıca incelenmesini gerektirir. Sıkı içerik güvenliği politikası uyguluyorsanız Engellektuel betiklerine ve oluşturulan stillere izin verin. Merkezi panel bağlantısı kullanıldığında panel alan adına bağlantı (connect-src), gömülü simge ve bayraklar için veri görselleri (img-src data:) gerekir. Script etiketi üzerindeki CSP nonce değeri oluşturulan stil etiketlerine de aktarılır.

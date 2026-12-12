@@ -1,0 +1,46 @@
+{
+  "tr": {
+    "stepSiteText": "İlk kez üye olurken sitenizin adını ve HTTPS adresini girin. Diğer sitelerinizi daha sonra panelden ekleyebilirsiniz.",
+    "stepInstallText": "Paneldeki site kodunu WordPress eklentisine veya sitenizin ortak sayfa şablonuna ekleyin. Ardından sitenizi açıp seçtiğiniz araçları deneyin."
+  },
+  "en": {
+    "stepSiteText": "Enter the name and HTTPS address of your first website when you sign up. You can add more websites later in your dashboard.",
+    "stepInstallText": "Paste your site’s code from the dashboard into the WordPress plugin or your shared page template. Then open your site and try the tools you selected."
+  },
+  "de": {
+    "stepSiteText": "Geben Sie bei der Registrierung den Namen und die HTTPS-Adresse Ihrer ersten Website an. Weitere Websites können Sie später in Ihrem Konto hinzufügen.",
+    "stepInstallText": "Fügen Sie den Code aus dem Dashboard im WordPress-Plugin oder in der gemeinsamen Seitenvorlage ein. Öffnen Sie anschließend Ihre Website und probieren Sie die gewählten Werkzeuge aus."
+  },
+  "fr": {
+    "stepSiteText": "Lors de votre inscription, indiquez le nom et l’adresse HTTPS de votre premier site. Vous pourrez en ajouter d’autres depuis votre tableau de bord.",
+    "stepInstallText": "Copiez le code du tableau de bord dans l’extension WordPress ou dans le modèle commun de vos pages. Ouvrez ensuite votre site pour essayer vos outils."
+  },
+  "ru": {
+    "stepSiteText": "При регистрации введите название и HTTPS-адрес первого сайта. Другие сайты можно добавить позже в личном кабинете.",
+    "stepInstallText": "Вставьте код сайта из панели в плагин WordPress или в общий шаблон страниц. Затем откройте сайт и попробуйте выбранные инструменты."
+  },
+  "az": {
+    "stepSiteText": "Qeydiyyat zamanı ilk saytınızın adını və HTTPS ünvanını yazın. Digər saytlarınızı sonra idarəetmə panelindən əlavə edə bilərsiniz.",
+    "stepInstallText": "Paneldəki sayt kodunu WordPress əlavəsinə və ya səhifələrin ortaq şablonuna daxil edin. Sonra saytınızı açıb seçdiyiniz alətləri sınayın."
+  },
+  "tk": {
+    "stepSiteText": "Hasap açanyňyzda ilkinji saýtyňyzyň adyny we HTTPS salgysyny giriziň. Başga saýtlary soňra dolandyryş panelinden goşup bilersiňiz.",
+    "stepInstallText": "Panelden alan koduňyzy WordPress goşundysyna ýa-da sahypalaryň umumy şablonyna giriziň. Soň saýtyňyzy açyp, saýlan gurallaryňyzy synap görüň."
+  },
+  "ar": {
+    "stepSiteText": "أدخل اسم موقعك الأول وعنوانه الذي يبدأ بـ HTTPS عند التسجيل. يمكنك إضافة مواقع أخرى لاحقًا من لوحة التحكم.",
+    "stepInstallText": "انسخ رمز موقعك من اللوحة وألصقه في إضافة WordPress أو في القالب المشترك لصفحات موقعك. ثم افتح الموقع وجرّب الأدوات التي اخترتها."
+  },
+  "fa": {
+    "stepSiteText": "هنگام ثبت‌نام، نام و نشانی HTTPS اولین سایتتان را وارد کنید. می‌توانید بعداً از پنل کاربری سایت‌های دیگری اضافه کنید.",
+    "stepInstallText": "کد سایت را از پنل کپی کنید و در افزونهٔ وردپرس یا قالب مشترک صفحه‌ها قرار دهید. سپس سایتتان را باز کنید و ابزارهای انتخاب‌شده را امتحان کنید."
+  },
+  "el": {
+    "stepSiteText": "Κατά την εγγραφή σας, δώστε το όνομα και τη διεύθυνση HTTPS του πρώτου σας ιστοτόπου. Μπορείτε να προσθέσετε κι άλλους αργότερα από τον πίνακα ελέγχου.",
+    "stepInstallText": "Επικολλήστε τον κώδικα από τον πίνακα στο πρόσθετο WordPress ή στο κοινό πρότυπο σελίδων. Έπειτα ανοίξτε τον ιστότοπο και δοκιμάστε τα εργαλεία σας."
+  },
+  "zh": {
+    "stepSiteText": "注册时，请填写第一个网站的名称和 HTTPS 地址。您之后还可以在控制面板中添加其他网站。",
+    "stepInstallText": "从面板复制网站专属代码，粘贴到 WordPress 插件或网站的公共页面模板中。打开网站，试用你选择的工具。"
+  }
+}

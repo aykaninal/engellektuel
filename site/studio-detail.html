@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="{{htmlLang}}" dir="{{direction}}">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff"><meta name="description" content="{{description}}">
+  <title>{{title}} · Engellektuel</title>
+  <link rel="canonical" href="{{canonical}}">
+  <meta property="og:type" content="{{ogType}}"><meta property="og:site_name" content="Engellektuel">
+  <meta property="og:title" content="{{title}} · Engellektuel"><meta property="og:description" content="{{description}}">
+  <meta property="og:url" content="{{canonical}}"><meta property="og:image" content="{{shareImage}}"><meta property="og:image:alt" content="{{shareImageAlt}}">
+  {{alternates}}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/studio-mark.css">
+  <script defer src="/central-ui/header-height.js"></script><link rel="stylesheet" href="/studio-details.css">
+{{sectionAssets}}
+  <link rel="stylesheet" href="/engellektuel-flags.css">
+  <link rel="stylesheet" href="/studio-system.css"><script defer src="/studio-nav.js"></script>
+  <script defer src="/engellektuel-flags.js"></script><script defer src="/erisim-dugmesi.js" data-language="{{htmlLang}}"></script>
+  <link rel="stylesheet" href="/site-navigation.css">
+  <link rel="stylesheet" href="/footer-social.css">
+</head>
+<body class="studio-detail {{section}}">
+  <a class="studio-skip" href="#main">{{skip}}</a>
+  <header data-sticky-mast class="studio-bar site-mast"><div class="studio-shell studio-nav mast-inner">
+    {{studioBrand}}
+    <nav class="main-nav" data-site-nav="primary" aria-label="{{nav}}">{{primaryLinks}}</nav>
+    <div class="studio-controls head-actions">
+      <a href="/panel?lang={{code}}" class="studio-owner panel-link">{{ownerNav}}</a>
+      <select id="preview-language" dir="auto" aria-label="{{language}}">{{languageOptions}}</select>
+    </div>
+  </div></header>
+  {{main}}
+  <footer class="studio-footer site-footer"><div class="studio-shell site-footer-inner">
+    {{studioBrand}}
+    <nav class="site-footer-nav" data-site-nav="primary" aria-label="{{footerNav}}">{{primaryLinks}}</nav>
+    {{footerSocial}}
+  </div></footer>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const select = document.getElementById('preview-language');
+      window.EngellektuelSitePrefs.bindLanguagePicker(select, option => {
+        location.assign(option.dataset.path + location.hash);
+      });
+      for (const link of document.querySelectorAll('[data-widget-target]')) {
+        link.addEventListener('click', event => {
+          if (event.ctrlKey || event.shiftKey || event.altKey || event.metaKey || !window.ErisimDugmesi) return;
+          event.preventDefault();
+          if (link.dataset.widgetTarget === 'color') window.ErisimDugmesi.open('color');
+          else window.ErisimDugmesi.open();
+        });
+      }
+      const sample = document.getElementById('type-sample');
+      if (sample) {
+        const steps = [1, 1.25, 1.5, 2];
+        const smaller = document.getElementById('sample-smaller');
+        const larger = document.getElementById('sample-larger');
+        const scale = document.getElementById('sample-scale');
+        const percent = new Intl.NumberFormat(document.documentElement.lang, {style:'percent'});
+        let index = 0;
+        function adjust(change) {
+          index = Math.min(steps.length - 1, Math.max(0, index + change));
+          sample.style.fontSize = steps[index] + 'em';
+          scale.textContent = percent.format(steps[index]);
+          smaller.disabled = index === 0;
+          larger.disabled = index === steps.length - 1;
+        }
+        smaller.addEventListener('click', () => adjust(-1));
+        larger.addEventListener('click', () => adjust(1));
+        const contrast = document.getElementById('sample-contrast');
+        contrast.addEventListener('click', () => {
+          const dark = contrast.getAttribute('aria-pressed') !== 'true';
+          contrast.setAttribute('aria-pressed', String(dark));
+          sample.classList.toggle('sample-dark', dark);
+        });
+        adjust(0);
+      }
+      const cookieButton = document.getElementById('cookie-preview');
+      if (cookieButton) {
+        let loading = false;
+        cookieButton.addEventListener('click', event => {
+          if (event.ctrlKey || event.shiftKey || event.altKey || event.metaKey) return;
+          event.preventDefault();
+          if (window.EngellektuelConsent) { window.EngellektuelConsent.open(); return; }
+          if (loading) return;
+          loading = true;
+          const script = document.createElement('script');
+          script.src = '/engellektuel-consent.js';
+          script.dataset.preview = 'true';
+          script.dataset.language = document.documentElement.lang;
+          script.dataset.inlineDemo = 'true';
+          script.onload = () => {
+            loading = false;
+            if (window.EngellektuelConsent) window.EngellektuelConsent.open();
+            else location.assign(cookieButton.href);
+          };
+          script.onerror = () => { location.assign(cookieButton.href); };
+          document.body.appendChild(script);
+        });
+      }
+    });
+  </script>
+</body>
+</html>

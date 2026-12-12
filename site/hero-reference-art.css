@@ -1,0 +1,188 @@
+.eng-reference-art {
+  --eref-ink: #172241;
+  --eref-type: var(--home-face, system-ui, sans-serif);
+  container: engref / inline-size;
+  scroll-margin-block-start: 6rem;
+  inline-size: 100%;
+  min-inline-size: 0;
+  font-family: var(--eref-type);
+}
+.eng-reference-art *, .eng-reference-art *::before, .eng-reference-art *::after {
+  box-sizing: border-box;
+}
+.eng-reference-art .eng-ref-composition {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  justify-items: center;
+  gap: clamp(.8rem, 3.2cqi, 1.5rem);
+  overflow: hidden;
+  padding: clamp(.88rem, 3.5cqi, 1.75rem) clamp(.68rem, 2.7cqi, 1.5rem) clamp(1rem, 3.4cqi, 1.65rem);
+  border: 1px solid #c6caf0;
+  border-radius: clamp(1.15rem, 3.6cqi, 1.8rem);
+  background:
+    radial-gradient(ellipse at 106% 100%, #2e3692 1%, #5e63ca 23%, transparent 54%),
+    linear-gradient(140deg, #f1efff 1%, #c4c4fc 40%, #a3a6f2 74%, #9196e6);
+  box-shadow: 0 .6rem 2.2rem -1.5rem #292452;
+}
+.eng-reference-art .eng-ref-composition::before,
+.eng-reference-art .eng-ref-composition::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+}
+.eng-reference-art .eng-ref-composition::before {
+  inline-size: 143%;
+  aspect-ratio: 1;
+  inset: 18% auto auto -33%;
+  border: 1px solid #7678b9;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1.9rem #c9c8ff80, 0 0 0 calc(1.9rem + 1px) #7479b2, 0 0 0 4.8rem #d9d9ff61;
+  transform: scaleY(.68) rotate(-17deg);
+}
+.eng-reference-art .eng-ref-composition::after {
+  inset: auto auto -11% -12%;
+  inline-size: 50%;
+  aspect-ratio: 1.8;
+  border-radius: 50%;
+  background: linear-gradient(155deg, #ffbdae, #fa9d89 75%);
+  box-shadow: .4rem .65rem 0 #363a8b;
+  transform: rotate(-32deg);
+}
+/* The two label groups float together on the same canvas as the product. */
+.eng-reference-art .eng-ref-index {
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.14fr) minmax(0, .86fr);
+  align-items: start;
+  gap: clamp(.5rem, 1.7cqi, .85rem);
+  inline-size: 100%;
+}
+.eng-reference-art .eng-ref-family {
+  min-inline-size: 0;
+  padding: .64rem .62rem .45rem;
+  border: 1px solid #b3b2d8;
+  border-radius: .92rem;
+  background: #fcfbff;
+  box-shadow: 0 .27rem 0 -.07rem #483e891a, 0 .5rem 1rem -.85rem #241748;
+}
+.eng-reference-art .eng-ref-laws {
+  margin-block-start: .72rem;
+  border-color: #c9b6b1;
+  background: #fff9f4;
+}
+.eng-reference-art p.eng-ref-caption {
+  margin: 0;
+  padding-inline: .22rem;
+  color: #3c3e70;
+  font: 710 clamp(.875rem, 2.16cqi, 1rem)/1.22 var(--eref-type);
+  text-wrap: pretty;
+}
+.eng-reference-art .eng-ref-laws .eng-ref-caption { color: #764230; }
+.eng-reference-art ul.eng-ref-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: .12rem;
+  list-style: none;
+  margin: .43rem 0 0;
+  padding: 0;
+}
+.eng-reference-art .eng-ref-standards ul.eng-ref-links { grid-template-columns: 1fr 1fr 1.14fr; }
+.eng-reference-art .eng-ref-links li {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  min-inline-size: 0;
+}
+.eng-reference-art .eng-ref-links li::marker { content: ""; }
+.eng-reference-art .eng-ref-links a {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: .28rem;
+  min-block-size: 2.75rem;
+  padding: .22rem .05rem .3rem;
+  border-radius: .45rem;
+  color: var(--eref-ink);
+  font: 720 clamp(.875rem, 2.22cqi, 1rem)/1.15 var(--eref-type);
+  font-variant-numeric: lining-nums;
+  text-align: center;
+  text-decoration: none;
+}
+.eng-reference-art .eng-ref-links bdi { white-space: nowrap; }
+.eng-reference-art .eng-ref-links svg {
+  display: block;
+  flex: none;
+  inline-size: 1.8rem;
+  block-size: 1.8rem;
+}
+.eng-reference-art .eng-ref-links a:is(:hover, :focus-visible) {
+  color: #25297c;
+  background: #e9e9fa;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.eng-reference-art .eng-ref-laws .eng-ref-links a:is(:hover, :focus-visible) {
+  color: #71351e;
+  background: #f7e6db;
+}
+.eng-reference-art .eng-ref-links a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 1px;
+}
+/* The image is kept level and unobstructed so the controls can be read. */
+.eng-reference-art .eng-ref-screen {
+  position: relative;
+  inline-size: min(87%, 31rem);
+  min-inline-size: 0;
+  padding: clamp(.2rem, .75cqi, .4rem);
+  border: 1px solid #52538b;
+  border-radius: clamp(.8rem, 2.15cqi, 1.18rem);
+  background: #eaeaff;
+  box-shadow: .3rem .32rem 0 #494986, .6rem .7rem 0 #4748a1, .7rem 1.1rem 2.1rem -.8rem #241c62a8;
+}
+.eng-reference-art img.eng-ref-picture {
+  display: block;
+  inline-size: 100%;
+  max-inline-size: none;
+  block-size: auto;
+  margin: 0;
+  border-radius: clamp(.55rem, 1.5cqi, .8rem);
+}
+@container engref (max-width: 32rem) {
+  .eng-reference-art .eng-ref-index {
+    grid-template-columns: 1fr;
+    gap: .4rem;
+  }
+  .eng-reference-art .eng-ref-family {
+    padding: .45rem .55rem .26rem;
+    border-radius: .72rem;
+  }
+  .eng-reference-art .eng-ref-laws { margin-block-start: 0; }
+  .eng-reference-art ul.eng-ref-links { margin-block-start: .08rem; }
+  .eng-reference-art .eng-ref-links a { flex-direction: row; justify-content: flex-start; gap: .24rem; }
+  .eng-reference-art .eng-ref-links svg { inline-size: 1.45rem; block-size: 1.45rem; }
+  .eng-reference-art .eng-ref-screen { inline-size: 95%; }
+}
+@container engref (max-width: 23rem) {
+  .eng-reference-art .eng-ref-composition { padding-inline: .48rem; }
+  .eng-reference-art .eng-ref-links a { flex-direction: column; justify-content: center; gap: .16rem; }
+  .eng-reference-art .eng-ref-screen { inline-size: 98%; }
+}
+@container engref (max-width: 15rem) {
+  .eng-reference-art .eng-ref-index ul.eng-ref-links { grid-template-columns: repeat(auto-fit, minmax(min(100%, 5.7rem), 1fr)); }
+}
+.eng-reference-art .eng-ref-links .eng-tr-flag {
+  inline-size: clamp(1.75rem, 6cqi, 2.35rem);
+  block-size: auto;
+  aspect-ratio: 3 / 2;
+}
+@media (forced-colors: active) {
+  .eng-reference-art .eng-ref-family, .eng-reference-art .eng-ref-screen { border-color: CanvasText; }
+  .eng-reference-art .eng-ref-links a { color: LinkText; }
+  .eng-reference-art .eng-ref-links a:focus-visible { outline-color: Highlight; }
+  .eng-reference-art .eng-ref-composition::before, .eng-reference-art .eng-ref-composition::after { display: none; }
+}

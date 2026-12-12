@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Çerez düğmeleri · tarayıcı testi</title>
+<h1>Çerez düğmeleri</h1>
+<output id="result" aria-live="polite">Test çalışıyor…</output>
+<script>
+  // Serve this fixture beside the built engellektuel-consent.js. Only the local test endpoint is intercepted.
+  const endpoint = '/__consent_controls_test';
+  const key = 'engellektuel.consent.v1:' + endpoint;
+  const events = [];
+  const executed = [];
+  function clean() {
+    for (const storage of [sessionStorage,localStorage]) {
+      for (const name of Object.keys(storage)) {
+        if (name === key || name.startsWith(key + ':')) storage.removeItem(name);
+      }
+    }
+  }
+  clean();
+  const originalFetch = window.fetch;
+  window.fetch = (url,options) => {
+    if (new URL(url,location.href).pathname !== endpoint) return originalFetch(url,options);
+    events.push(JSON.parse(options.body));
+    return Promise.resolve(new Response(null,{status:204}));
+  };
+</script>
+<script type="text/plain" data-eng-consent="analytics">executed.push('analytics')</script>
+<script type="text/plain" data-eng-consent="marketing">executed.push('marketing')</script>
+<script src="./engellektuel-consent.js" data-endpoint="/__consent_controls_test" data-policy="test"></script>
+<script>
+window.addEventListener('load', async () => {
+  const result = document.getElementById('result');
+  const checked = [];
+  function verify(condition,message) {
+    if (!condition) throw new Error(message);
+    checked.push(message);
+  }
+  try {
+    const root = document.querySelector('[data-eng-consent-ui]').shadowRoot;
+    const launcher = root.querySelector('.toggle');
+    const modal = root.querySelector('.modal');
+    const expanded = () => launcher.getAttribute('aria-expanded') === 'true';
+    const ring = () => getComputedStyle(launcher).borderTopStyle === 'double';
+    verify(expanded() && ring(), 'Açık bildirim düğmesinde çift halka var.');
+    launcher.click();
+    verify(!expanded() && !ring() && root.activeElement === launcher, 'Kapatınca halka kalkıyor, odak düğmeye dönüyor.');
+    launcher.click();
+    verify(expanded() && ring() && modal.open && root.activeElement === root.querySelector('#consent-dialog-title'),
+      'Düğme tercihleri açıyor ve başlığa odaklanıyor.');
+    const switches = [...modal.querySelectorAll('[role="switch"]')];
+    verify(switches.length === 4 && switches.every(input => !input.checked), 'Dört isteğe bağlı seçeneğin hepsi kapalı.');
+    verify(!modal.querySelector('#consent-title-essential').closest('label'), 'Gerekli çerezlerde değiştirilebilecek anahtar yok.');
+    const analytics = modal.querySelector('#consent-title-analytics');
+    const choice = analytics.closest('label');
+    const track = choice.querySelector('.track');
+    const thumb = choice.querySelector('.switch-thumb');
+    const offX = thumb.getBoundingClientRect().x;
+    verify(choice.getBoundingClientRect().height >= 44 && track.getBoundingClientRect().width === 54,
+      'Kategori satırı en az 44 piksel ve güç anahtarı 54 piksel.');
+    analytics.click();
+    verify(choice.querySelector('input').checked && thumb.getBoundingClientRect().x > offX &&
+      getComputedStyle(choice.querySelector('.state-on')).display !== 'none', 'Başlığa dokununca anahtar ve Açık yazısı birlikte değişiyor.');
+    verify(events.length === 0 && executed.length === 0, 'Kaydetmeden hiçbir çerez kararı gönderilmedi ve hiçbir betik çalışmadı.');
+    const example = choice.parentElement.querySelector('details');
+    example.querySelector('summary').click();
+    verify(example.open && example.querySelector('p').textContent.length > 0, 'Örnek, seçimi değiştirmeden açılıyor.');
+    const language = modal.querySelector('select');
+    language.value = 'ar';
+    language.dispatchEvent(new Event('change',{bubbles:true}));
+    verify(modal.dir === 'rtl' && thumb.getBoundingClientRect().x < track.getBoundingClientRect().x + 10 &&
+      choice.querySelector('.state-on').textContent !== 'Açık', 'Arapçada yazılar ve anahtarın yönü değişiyor.');
+    modal.querySelector('.actions button:nth-child(2)').click();
+    for (let i = 0; events.length + executed.length < 2 && i < 100; i++) {
+      await new Promise(resolve => setTimeout(resolve,20));
+    }
+    verify(events.length === 1 && events[0].action === 'custom' && events[0].analytics &&
+      !events[0].marketing && executed.join(',') === 'analytics', 'Kaydettikten sonra yalnız izin verilen analiz betiği çalışıyor.');
+    launcher.click();
+    verify(choice.querySelector('input').checked && switches.filter(input => input.checked).length === 1,
+      'Yeniden açıldığında yalnız kaydedilen seçenek açık.');
+    modal.querySelector('.close').click();
+    verify(!expanded() && !ring() && root.activeElement === launcher, 'Tercih penceresini kapatınca odak kurabiye düğmesine dönüyor.');
+    result.dataset.state = 'passed';
+    result.textContent = checked.join(' ');
+  } catch (error) {
+    result.dataset.state = 'failed';
+    result.textContent = 'Test başarısız. ' + error.message;
+  } finally { clean(); }
+});
+</script>
+</html>

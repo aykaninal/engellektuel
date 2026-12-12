@@ -1,0 +1,47 @@
+<section class="eng-home-scan" id="site-tarama" aria-labelledby="site-tarama-title">
+  <div class="eng-scan-copy">
+    <span class="eng-scan-lens" aria-hidden="true"></span>
+    <{{titleTag}} id="site-tarama-title">{{title}}</{{titleTag}}>
+    <p>{{hint}}</p>
+  </div>
+  <form class="eng-scan-entry" method="get" action="{{chooserUrl}}">
+    <fieldset class="eng-scan-types">
+      <legend>{{kindLabel}}</legend>
+      <div class="eng-scan-options">
+        <label class="eng-scan-choice eng-scan-access">
+          <input type="radio" name="kind" value="accessibility" aria-labelledby="eng-access-choice" aria-describedby="eng-access-help" checked>
+          <span class="eng-scan-pictogram" aria-hidden="true"><svg focusable="false" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="2"/><path d="M3.5 8.2c5 1.8 12 1.8 17 0M12 10v4.5M12 14l-4.6 7M12 14l4.6 7"/></svg></span>
+          <span class="eng-scan-text"><strong id="eng-access-choice">{{access}}</strong><span id="eng-access-help">{{accessHelp}}</span></span>
+        </label>
+        <label class="eng-scan-choice eng-scan-cookie">
+          <input type="radio" name="kind" value="cookies" aria-labelledby="eng-cookies-choice" aria-describedby="eng-cookies-help">
+          <span class="eng-scan-pictogram" aria-hidden="true"><svg focusable="false" viewBox="0 0 24 24"><path d="M20.8 12.8a4.5 4.5 0 0 1-5.4-4.1A4.7 4.7 0 0 1 11 3.1a9 9 0 1 0 9.8 9.7Z"/><circle cx="8.5" cy="11.1" r=".8"/><circle cx="12.5" cy="16.3" r=".8"/></svg></span>
+          <span class="eng-scan-text"><strong id="eng-cookies-choice">{{cookies}}</strong><span id="eng-cookies-help">{{cookiesHelp}}</span></span>
+        </label>
+      </div>
+    </fieldset>
+    <div class="eng-scan-start">
+      <label for="eng-home-address">{{urlLabel}}</label>
+      <div class="eng-scan-line">
+        <div class="eng-scan-address">
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4.1" ry="9"/><path d="M3.5 9h17M3.5 15h17"/></svg>
+          <input id="eng-home-address" name="site" type="text" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" required maxlength="4096" dir="ltr" placeholder="{{placeholder}}" title="{{invalid}}" data-empty="{{emptyAddress}}">
+        </div>
+        <label class="eng-scan-approval" hidden>
+          <input type="checkbox" autocomplete="off" disabled>
+          <span>{{cookieDisclosure}}</span>
+        </label>
+        <button class="eng-scan-submit" type="submit">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.4 15.4 5 5"/></svg>
+          <span class="eng-scan-cta-access">{{submit}}</span><span class="eng-scan-cta-cookie">{{cookieSubmit}}</span>
+        </button>
+      </div>
+    </div>
+    <p id="eng-home-invalid" class="eng-scan-error" aria-live="polite" tabindex="-1">{{invalid}}</p>
+    <p class="eng-scan-cookie-note"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.15"/></svg><span>{{cookieNotice}}</span></p>
+    <input type="hidden" name="lang" value="{{code}}">
+{{routeField}}
+    <input type="hidden" name="start" value="1">
+    <input type="hidden" name="handoff" disabled>
+  </form>
+</section>

@@ -1,0 +1,79 @@
+{
+  "tr": {
+    "homeTitle": "Engellektuel | Ücretsiz Web Erişilebilirliği ve Çerez Yönetimi",
+    "homeDescription": "Engellektuel ile sitenizin erişilebilirliğini ve çerezlerini ücretsiz tarayın. Erişilebilirlik menüsünü ve çerez tercihlerini WordPress sitenize ekleyin.",
+    "setupTitle": "Erişilebilirlik menüsü ve çerez yönetimi kurulumu",
+    "demoTitle": "Erişilebilirlik ve çerez yönetimi demosu",
+    "demoDescription": "Örnek bir sayfada yazıyı büyütün, renk filtrelerini deneyin veya çerez tercihlerinizi değiştirin. Ücretsiz üye olup seçtiğiniz araçları kendi sitenize ekleyin."
+  },
+  "en": {
+    "homeTitle": "Engellektuel | Free Web Accessibility and Cookie Management",
+    "homeDescription": "Scan your website for accessibility issues and cookies for free with Engellektuel. Add an accessibility menu and cookie preferences to your WordPress site.",
+    "setupTitle": "Set up accessibility and cookie preferences on your website",
+    "demoTitle": "Accessibility and cookie preferences demo",
+    "demoDescription": "Try larger text, colour filters and cookie choices on a sample page. Create a free account to use the tools on your own website."
+  },
+  "ru": {
+    "homeTitle": "Engellektuel | Бесплатные инструменты доступности сайтов и управления cookie",
+    "homeDescription": "Бесплатно проверьте доступность сайта и используемые файлы cookie с помощью Engellektuel. Добавьте меню доступности и настройки cookie на свой сайт WordPress.",
+    "setupTitle": "Установка меню доступности и настроек cookie",
+    "demoTitle": "Демонстрация меню доступности и настроек cookie",
+    "demoDescription": "Измените размер текста, попробуйте цветовые фильтры и настройки cookie на примере страницы. Создайте бесплатный аккаунт, чтобы добавить инструменты на свой сайт."
+  },
+  "de": {
+    "homeTitle": "Engellektuel | Kostenlose Web-Barrierefreiheit und Cookie-Verwaltung",
+    "homeDescription": "Prüfen Sie mit Engellektuel Ihre Website kostenlos auf Barrieren und Cookies. Ergänzen Sie Ihre WordPress-Website um ein Menü für Barrierefreiheit und Cookie-Einstellungen.",
+    "setupTitle": "Barrierefreiheitsmenü und Cookie-Einstellungen einrichten",
+    "demoTitle": "Demo für Barrierefreiheit und Cookie-Einstellungen",
+    "demoDescription": "Probieren Sie auf einer Beispielseite größere Schrift, Farbfilter und Cookie-Einstellungen aus. Mit einem kostenlosen Konto können Sie die Tools auf Ihrer Website einsetzen."
+  },
+  "fr": {
+    "homeTitle": "Engellektuel | Accessibilité web et gestion des cookies gratuites",
+    "homeDescription": "Avec Engellektuel, analysez gratuitement l’accessibilité et les cookies de votre site. Ajoutez un menu d’accessibilité et des préférences de cookies à votre site WordPress.",
+    "setupTitle": "Installer le menu d’accessibilité et les préférences de cookies",
+    "demoTitle": "Démo du menu d’accessibilité et des préférences de cookies",
+    "demoDescription": "Essayez les filtres de couleur, agrandissez le texte et choisissez vos cookies sur une page de démonstration. Créez un compte gratuit pour ajouter ces outils à votre site."
+  },
+  "el": {
+    "homeTitle": "Engellektuel | Δωρεάν εργαλεία προσβασιμότητας και διαχείρισης cookie",
+    "homeDescription": "Ελέγξτε δωρεάν την προσβασιμότητα και τα cookie του ιστοτόπου σας με το Engellektuel. Προσθέστε μενού προσβασιμότητας και προτιμήσεις cookie στον ιστότοπό σας στο WordPress.",
+    "setupTitle": "Εγκατάσταση μενού προσβασιμότητας και ρυθμίσεων cookies",
+    "demoTitle": "Δοκιμή του μενού προσβασιμότητας και των ρυθμίσεων cookies",
+    "demoDescription": "Μεγαλώστε το κείμενο, δοκιμάστε φίλτρα χρωμάτων και επιλέξτε cookies σε μια ενδεικτική σελίδα. Με δωρεάν λογαριασμό μπορείτε να προσθέσετε τα εργαλεία στον δικό σας ιστότοπο."
+  },
+  "az": {
+    "homeTitle": "Engellektuel | Pulsuz veb əlçatanlığı və kukilərin idarə edilməsi",
+    "homeDescription": "Engellektuel ilə saytınızın əlçatanlığını və kukilərini pulsuz yoxlayın. WordPress saytınıza əlçatanlıq menyusu və kuki seçimləri əlavə edin.",
+    "setupTitle": "Əlçatanlıq menyusunun və kuki seçimlərinin quraşdırılması",
+    "demoTitle": "Əlçatanlıq menyusu və kuki seçimlərinin demosu",
+    "demoDescription": "Nümunə səhifədə mətni böyüdün, rəng filtrlərini sınayın və kuki seçimlərini dəyişin. Alətləri öz saytınıza əlavə etmək üçün pulsuz hesab yaradın."
+  },
+  "tk": {
+    "homeTitle": "Engellektuel | Web elýeterliligini barlamak we kukileri dolandyrmak üçin mugt gurallar",
+    "homeDescription": "Engellektuel bilen saýtyňyzyň elýeterliligini we ulanýan kukilerini mugt barlaň. WordPress saýtyňyza elýeterlilik menýusyny we kuki sazlamalaryny goşuň.",
+    "setupTitle": "Elýeterlilik menýusyny we kuki sazlamalaryny gurmak",
+    "demoTitle": "Elýeterlilik menýusyny we kuki sazlamalaryny synap görüň",
+    "demoDescription": "Nusga sahypada teksti ulaldyň, reňk süzgüçlerini synap görüň we kuki saýlawlaryňyzy üýtgediň. Gurallary öz saýtyňyza goşmak üçin mugt hasap açyň."
+  },
+  "ar": {
+    "homeTitle": "Engellektuel | أدوات مجانية لإتاحة الويب وإدارة ملفات تعريف الارتباط",
+    "homeDescription": "افحص إمكانية الوصول إلى موقعك وملفات تعريف الارتباط فيه مجانًا مع Engellektuel. أضف قائمة تسهيلات الاستخدام وتفضيلات ملفات تعريف الارتباط إلى موقعك على WordPress.",
+    "setupTitle": "تثبيت قائمة إمكانية الوصول وإعدادات ملفات تعريف الارتباط",
+    "demoTitle": "تجربة قائمة إمكانية الوصول وإعدادات ملفات تعريف الارتباط",
+    "demoDescription": "جرّب تكبير النص وتغيير مرشحات الألوان واختيار ملفات تعريف الارتباط في صفحة تجريبية. أنشئ حسابًا مجانيًا لإضافة الأدوات إلى موقعك."
+  },
+  "fa": {
+    "homeTitle": "Engellektuel | ابزارهای رایگان دسترس‌پذیری وب و مدیریت کوکی‌ها",
+    "homeDescription": "با Engellektuel دسترس‌پذیری سایت و کوکی‌های آن را رایگان بررسی کنید. منوی دسترس‌پذیری و تنظیمات کوکی را به سایت وردپرسی خود اضافه کنید.",
+    "setupTitle": "نصب منوی دسترس‌پذیری و تنظیمات کوکی",
+    "demoTitle": "آزمایش منوی دسترس‌پذیری و تنظیمات کوکی",
+    "demoDescription": "در یک صفحهٔ نمونه متن را بزرگ کنید، فیلترهای رنگ را امتحان کنید و تنظیمات کوکی را تغییر دهید. با یک حساب رایگان این ابزارها را به سایت خود اضافه کنید."
+  },
+  "zh": {
+    "homeTitle": "Engellektuel | 免费的网站无障碍与 Cookie 管理工具",
+    "homeDescription": "使用 Engellektuel 免费扫描网站的无障碍问题及使用的 Cookie，并为你的 WordPress 网站添加无障碍菜单和 Cookie 偏好设置。",
+    "setupTitle": "在网站上安装无障碍菜单和 Cookie 偏好设置",
+    "demoTitle": "体验无障碍菜单和 Cookie 偏好设置",
+    "demoDescription": "在示例页面放大文字、试用色彩滤镜，并更改 Cookie 偏好。注册免费账户，即可将这些工具添加到自己的网站。"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "tr": {
+    "standards": "Erişilebilirlik standartları",
+    "laws": "Çerez ve veri koruma",
+    "artAlt": "Engellektuel erişilebilirlik menüsü. Profiller sekmesinde sekiz profil iki sütunda gösteriliyor. Üstte Ayarlar ve Sayfa gezgini sekmeleri yer alıyor."
+  },
+  "en": {
+    "standards": "Accessibility standards",
+    "laws": "Cookies and data protection",
+    "artAlt": "The Engellektuel accessibility menu shows eight profiles in two columns. Tabs at the top open profiles, settings and the page navigator."
+  },
+  "de": {
+    "standards": "Standards für Barrierefreiheit",
+    "laws": "Cookies und Datenschutz",
+    "artAlt": "Im Barrierefreiheitsmenü von Engellektuel stehen acht Profile in zwei Spalten. Oben führen drei Reiter zu Profilen, Einstellungen und Seitennavigation."
+  },
+  "fr": {
+    "standards": "Normes d’accessibilité",
+    "laws": "Cookies et protection des données",
+    "artAlt": "Le menu d’accessibilité Engellektuel présente huit profils sur deux colonnes. En haut, trois onglets donnent accès aux profils, aux réglages et à la navigation dans la page."
+  },
+  "ru": {
+    "standards": "Стандарты доступности",
+    "laws": "Файлы cookie и защита данных",
+    "artAlt": "В меню доступности Engellektuel восемь профилей расположены в два столбца. Сверху находятся вкладки профилей, настроек и навигации по странице."
+  },
+  "el": {
+    "standards": "Πρότυπα προσβασιμότητας",
+    "laws": "Cookies και προστασία δεδομένων",
+    "artAlt": "Το μενού προσβασιμότητας Engellektuel εμφανίζει οκτώ προφίλ σε δύο στήλες. Οι καρτέλες στο επάνω μέρος ανοίγουν τα προφίλ, τις ρυθμίσεις και την πλοήγηση στη σελίδα."
+  },
+  "az": {
+    "standards": "Əlçatanlıq standartları",
+    "laws": "Kukilər və məlumatların qorunması",
+    "artAlt": "Engellektuel əlçatanlıq menyusunda səkkiz profil iki sütunda göstərilir. Yuxarıdakı bölmələr profilləri, ayarları və səhifədə naviqasiyanı açır."
+  },
+  "tk": {
+    "standards": "Elýeterlilik standartlary",
+    "laws": "Kukiler we maglumatlaryň goragy",
+    "artAlt": "Engellektuel elýeterlilik menýusynda sekiz profil iki sütünde görkezilýär. Ýokardaky goýmalardan profilleri, sazlamalary we sahypada gezmek üçin sanawy açyp bolýar."
+  },
+  "ar": {
+    "standards": "معايير إمكانية الوصول",
+    "laws": "ملفات تعريف الارتباط وحماية البيانات",
+    "artAlt": "تعرض قائمة تسهيلات الاستخدام في Engellektuel ثمانية ملفات تعريف في عمودين. في الأعلى ثلاث علامات تبويب للملفات والإعدادات والتنقل في الصفحة."
+  },
+  "fa": {
+    "standards": "استانداردهای دسترس‌پذیری",
+    "laws": "کوکی‌ها و حفاظت از داده‌ها",
+    "artAlt": "در منوی دسترس‌پذیری Engellektuel هشت نمایه در دو ستون دیده می‌شود. زبانه‌های بالای منو برای نمایه‌ها، تنظیمات و پیمایش صفحه هستند."
+  },
+  "zh": {
+    "standards": "无障碍标准",
+    "laws": "Cookie 与数据保护",
+    "artAlt": "Engellektuel 无障碍菜单以两列展示八个预设方案。顶部的三个标签页可分别打开预设方案、设置和页面导航。"
+  }
+}

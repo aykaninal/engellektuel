@@ -1,0 +1,61 @@
+<main id="main" tabindex="-1">
+  <section class="studio-hero cookie-hero" aria-labelledby="service-title">
+    <div class="studio-shell service-cover">
+      <div class="studio-intro">
+        <p class="studio-kicker">{{navCookies}}</p>
+        <h1 id="service-title">{{cookie_heading}}</h1>
+        <p class="studio-lede">{{cookie_intro}}</p>
+        <div class="studio-actions">
+          <a class="studio-primary" href="/panel?lang={{code}}&amp;view=add">{{add}}</a>
+          <a class="studio-secondary" href="{{scannerPath}}">{{scannerTitle}}</a>
+        </div>
+      </div>
+      <div class="cover-art consent-art"><img src="/studio-media/consent.webp" width="900" height="600" alt="" fetchpriority="high"></div>
+    </div>
+  </section>
+  <section class="cookie-demo" aria-labelledby="cookie-demo-title">
+    <div class="studio-shell">
+      <header class="cookie-demo-head"><h2 id="cookie-demo-title">{{demo}}</h2><p>{{cookie_local}}</p></header>
+      <div class="cookie-panes">
+        <section class="cookie-visitor">
+          <div class="cookie-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5"/><circle cx="15" cy="17" r="2.5"/></svg></div>
+          <h3>{{cookie_visitor}}</h3>
+          <p>{{cookie_visitor_text}}</p>
+          <a class="studio-primary" id="cookie-preview" href="{{demoUrl}}" aria-haspopup="dialog" data-change-label="{{cookie_change}}">{{cookie_try}}</a>
+        </section>
+        <section class="cookie-owner" aria-labelledby="cookie-owner-title">
+          <div class="cookie-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18m-14 6 2 2 4-4"/></svg></div>
+          <h3 id="cookie-owner-title">{{cookie_owner}}</h3>
+          <p class="cookie-choice" id="example-decision" role="status" data-accepted="{{accepted}}" data-rejected="{{rejected}}" data-custom="{{custom}}" data-withdrawn="{{withdrawn}}">{{cookie_empty}}</p>
+          <dl id="example-record" data-yes="{{yes}}" data-no="{{no}}" hidden>
+            <div class="cookie-time"><dt>{{date}}</dt><dd><time id="example-time"></time></dd></div>
+            {{purposeRows}}
+          </dl>
+        </section>
+      </div>
+      <div class="cookie-resources"><a class="studio-link" href="{{guidePath}}">{{guideLinkLabel}}</a></div>
+    </div>
+  </section>
+  <section class="studio-shell service-references" id="mevzuat" aria-labelledby="cookie-laws-title">
+    <h2 id="cookie-laws-title">{{cookie_laws_title}}</h2>
+    <p>{{cookie_laws_intro}}</p>
+    <div class="service-reference-cards">{{lawCards}}</div>
+  </section>
+  <section class="studio-shell cookie-install" aria-labelledby="setup-title">
+    <div><h2 id="setup-title">{{cookie_install}}</h2><p>{{cookie_setup}}</p><a class="studio-link" href="/panel?lang={{code}}">{{ownerOpen}} <svg class="studio-arrow" aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div>
+    <div class="cookie-methods">
+      <article><h3>WordPress</h3><p>{{installWordPressHint}}</p><a class="studio-link" href="/indir/engellektuel-wordpress.zip" download>{{wpDownload}}</a></article>
+      <article><h3>{{installOtherTitle}}</h3><p>{{installPasteHint}}</p><a class="studio-link" href="/kurulum-{{code}}.html#kurulum">{{setupHeading}}</a></article>
+    </div>
+  </section>
+  <section class="studio-shell studio-faq" aria-labelledby="questions">
+    <h2 id="questions">{{cookie_faq}}</h2>
+    <div class="faq-rows">
+    <details><summary>{{cookie_notice_q}}</summary><p>{{cookie_notice_a}}</p></details>
+    <details><summary>{{cookie_tags_q}}</summary><p>{{gateText}}</p></details>
+    <details><summary>{{cookie_id_q}}</summary><p>{{cookie_id_a}}</p></details>
+    <details><summary>{{cookie_withdraw_q}}</summary><p>{{cookie_withdraw_a}}</p></details>
+    <details><summary>{{cookie_law_q}}</summary><p>{{cookie_law_a}}</p></details>
+    </div>
+  </section>
+</main>

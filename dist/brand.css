@@ -1,0 +1,16 @@
+.eng-brand {
+  display: inline-flex;
+  align-items: center;
+  inline-size: clamp(205px, 17vw, 245px);
+  max-inline-size: 100%;
+  min-block-size: 44px;
+  flex: 0 1 auto;
+  color: #101b31;
+  text-decoration: none;
+  border-radius: .2rem;
+}
+.eng-brand > img { display: block; inline-size: 100%; block-size: auto; }
+.eng-brand:focus-visible { outline: 3px solid #3449dc; outline-offset: 4px; }
+@media (max-width: 640px) {
+  .eng-brand { inline-size: clamp(158px, 50vw, 200px); }
+}

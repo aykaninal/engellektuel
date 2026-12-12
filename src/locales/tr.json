@@ -1,0 +1,307 @@
+{
+  "choices": {
+    "size": [
+      "Metin boyutu",
+      "Standart",
+      "%125",
+      "%150",
+      "%200"
+    ],
+    "line": [
+      "Satır aralığı",
+      "Standart",
+      "1,7 kat",
+      "2 kat",
+      "2,4 kat"
+    ],
+    "spacing": [
+      "Harf aralığı",
+      "Standart",
+      "Hafif",
+      "Orta",
+      "Geniş"
+    ],
+    "font": [
+      "Okunaklı yazı tipi",
+      "Site yazısı",
+      "Sade",
+      "Serif",
+      "Eş aralıklı"
+    ],
+    "align": [
+      "Metin hizası",
+      "Site düzeni",
+      "Sola",
+      "Ortaya",
+      "Sağa"
+    ],
+    "contrast": [
+      "Kontrast",
+      "Site renkleri",
+      "Açık zemin",
+      "Koyu zemin"
+    ],
+    "cursor": [
+      "Büyük imleç",
+      "Site imleci",
+      "Büyük koyu imleç",
+      "Büyük beyaz imleç"
+    ],
+    "images": [
+      "Resimleri gizle"
+    ],
+    "motion": [
+      "Animasyonları durdur"
+    ],
+    "tooltip": [
+      "İpuçları"
+    ],
+    "magnify": [
+      "Metin büyütücü"
+    ],
+    "guide": [
+      "Okuma rehberi"
+    ],
+    "mask": [
+      "Okuma maskesi"
+    ],
+    "links": [
+      "Bağlantıları vurgula"
+    ],
+    "focus": [
+      "Odağı vurgula"
+    ],
+    "mute": [
+      "Sessize al"
+    ],
+    "targets": [
+      "Tıklama alanını büyüt"
+    ],
+    "reader": [
+      "Okuma modu"
+    ],
+    "colorFilter": [
+      "Renk körlüğü filtresi",
+      "Kapalı",
+      "Protanopi (kırmızı)",
+      "Döteranopi (yeşil)",
+      "Tritanopi (mavi-sarı)"
+    ],
+    "mono": [
+      "Monokrom (gri tonlar)"
+    ],
+    "saturation": [
+      "Renk doygunluğu",
+      "Standart",
+      "Az",
+      "Canlı"
+    ],
+    "brightness": [
+      "Parlaklık",
+      "Standart",
+      "Loş",
+      "Parlak"
+    ],
+    "strength": [
+      "Kontrast düzeyi",
+      "Standart",
+      "Hafif",
+      "Güçlü"
+    ],
+    "autoNight": [
+      "Otomatik gece modu"
+    ],
+    "headingHighlight": [
+      "Başlıkları vurgula"
+    ],
+    "hoverHighlight": [
+      "Üzerine gelince vurgula"
+    ],
+    "textColor": [
+      "Metin rengi",
+      "Site rengi",
+      "Koyu mürekkep",
+      "Beyaz",
+      "Mavi",
+      "Mor",
+      "Koyu yeşil",
+      "Krem"
+    ],
+    "headingColor": [
+      "Başlık rengi",
+      "Site rengi",
+      "Koyu mürekkep",
+      "Beyaz",
+      "Mavi",
+      "Mor",
+      "Koyu yeşil",
+      "Krem"
+    ],
+    "backgroundColor": [
+      "Arka plan rengi",
+      "Site rengi",
+      "Koyu mürekkep",
+      "Beyaz",
+      "Mavi",
+      "Mor",
+      "Koyu yeşil",
+      "Krem"
+    ]
+  },
+  "profiles": [
+    "Okuma modu",
+    "Az görme desteği",
+    "Odaklanma desteği",
+    "Yüksek görünürlük",
+    "Hareketi azalt",
+    "Klavyeyle gezinme",
+    "Kolay tıklama",
+    "Disleksi için okuma",
+    "Renk körlüğü"
+  ],
+  "profileHelp": [
+    "Sade bir yazı tipi kullanır, satırları kısaltır ve satır aralığını açar. Animasyonları duraklatır. Açıklaması olan öğelerin üzerine geldiğinizde bir ipucu gösterir.",
+    "Yazıyı %150 boyutunda, koyu zemin üzerinde açık renkte gösterir. Fare imlecini de büyütür.",
+    "Okuduğunuz satırın üstünü ve altını karartır, animasyonları duraklatır ve sayfadaki sesleri kapatır. Okuma şeridini başka bir satıra taşımak için o satıra dokunun.",
+    "Açık renkli, yüksek kontrastlı bir zemin kullanır. Başlıkları ve bağlantıları vurgular.",
+    "Sayfadaki animasyonları ve oynayan videoları duraklatır. Geçiş efektlerini kapatır.",
+    "Bağlantıların altını çizer. Tab tuşuyla ilerlerken hangi öğede olduğunuzu bir çerçeveyle gösterir.",
+    "Fare imlecini ve düğmelerin tıklama alanını büyütür. Tab tuşuyla ilerlerken bulunduğunuz öğeyi bir çerçeveyle gösterir.",
+    "Sade bir yazı tipi kullanır. Harflerin ve satırların arasını açar, sayfanın yazı yönünü korur.",
+    "Bağlantıları ve klavye odağını çerçeveler. Aşağıdaki üç filtreden renkleri en rahat ayırt edebildiğinizi seçin."
+  ],
+  "copy": {
+    "quickProfilesHint": "Bir profil seçerek ayarlarını uygulayın. Ayarlar sekmesinde her birini değiştirebilirsiniz.",
+    "quickProfilesTitle": "Hazır profiller",
+    "tabHelp": "Yardım",
+    "tabQuickProfiles": "Hızlı ayarlar",
+    "quick": "Hızlı ayarlar",
+    "contrastSettings": "Kontrast",
+    "contrastTheme": "Zemin",
+    "helpSections": "Bölümü aç veya kapat",
+    "panelHeading": "Erişilebilirlik ayarları",
+    "colorFilterHint": "Bir filtre seçin. Sayfanın renkleri hemen değişir.",
+    "languageTitle": "Menü dilini seçin",
+    "languageHint": "Menü tarayıcınızın dilinde açılır. Buradan başka bir dil seçebilirsiniz.",
+    "languageBack": "Dil seçimini kapat",
+    "tabProfiles": "Profiller",
+    "tabSettings": "Ayarlar",
+    "tabNavigate": "Sayfa gezgini",
+    "profileIntro": "Bir profil seçin, ardından ayarları kendinize göre düzenleyin.",
+    "keyboardHelp": "Klavye kısayolları",
+    "helpToggle": "Menüyü aç veya kapat",
+    "helpClose": "Menüyü kapat",
+    "helpNext": "Seçenekler arasında ileri veya geri git",
+    "helpTabs": "Sağ ve sol oklarla sekme değiştirin. Home ilk sekmeye, End son sekmeye götürür.",
+    "navHeadings": "Başlıklar",
+    "navRegions": "Sayfa bölgeleri",
+    "navLinks": "Bağlantılar",
+    "navLevel": "Başlık düzeyi {level}",
+    "navNoRegions": "Bu sayfada gezinilecek bölge bulunamadı.",
+    "navNoLinks": "Bu sayfada adı olan bir bağlantı bulunamadı.",
+    "navMore": "Daha fazla göster",
+    "navMain": "Ana içerik",
+    "navHeader": "Sayfa üstü",
+    "navFooter": "Sayfa altı",
+    "navNavigation": "Gezinme menüsü",
+    "navAside": "Tamamlayıcı içerik",
+    "navSearch": "Arama",
+    "decrease": "Azalt",
+    "increase": "Artır",
+    "title": "Erişilebilirlik menüsü",
+    "launch": "Erişilebilirlik menüsünü aç",
+    "close": "Menüyü kapat",
+    "profiles": "Hazır profiller",
+    "type": "İçerik ayarları",
+    "read": "Okuma ve gezinme",
+    "tools": "Sayfa araçları",
+    "colors": "Renk ayarları",
+    "nightHint": "Cihazınız koyu görünüme geçtiğinde sayfayı da koyulaştırır. Elle seçtiğiniz açık veya koyu zemin önceliklidir.",
+    "reset": "Seçimleri temizle",
+    "refreshed": "Varsayılan ayarlar geri yüklendi.",
+    "off": "Kapalı",
+    "on": "Açık",
+    "default": "Standart görünüm",
+    "active": "Etkin ayar sayısı: {count}",
+    "language": "Menü dili",
+    "headings": "Başlıklara git",
+    "scan": "Etiketleri denetle",
+    "speech": "Metni seslendir",
+    "stop": "Seslendirmeyi durdur",
+    "empty": "Bu sayfada okunacak metin bulunamadı.",
+    "nosound": "Seslendirme için tarayıcında kullanılabilir bir ses gerekiyor.",
+    "speaking": "Seslendirme başladı.",
+    "finished": "Seslendirme tamamlandı.",
+    "stopped": "Seslendirme durduruldu.",
+    "zeroHeadings": "Bu sayfada görünür başlık bulunamadı.",
+    "scanIntro": "Bu sayfada temel ad ve etiket kontrolü",
+    "altIssue": "Alternatif metin niteliği eksik görsel",
+    "controlIssue": "Adı bulunamayan form alanı",
+    "buttonIssue": "Adı bulunamayan düğme veya bağlantı",
+    "scanHint": "Sonuçlar manuel incelemeye yardımcı olur.",
+    "closeResult": "Sonucu kapat",
+    "statement": "Erişilebilirlik bilgisi",
+    "feedback": "Görüş bildir",
+    "guideLink": "Kullanım kılavuzu",
+    "opensInNewTab": "Yeni sekmede açılır",
+    "poweredBy": "Engellektuel.com tarafından sunulur",
+    "presetOff": "Profil kaldırıldı.",
+    "readHint": "Okuma rehberini veya maskeyi taşımak için sayfada istediğiniz satıra dokunun, imleci hareket ettirin ya da Alt ile birlikte yukarı veya aşağı oka basın.",
+    "bubbleHint": "Metin büyütücüyü veya ipucunu denemek için metne dokunun, imleci üzerine getirin ya da klavyeyle ilgili öğeye geçin.",
+    "automatic": "Otomatik · Tarayıcı dilini kullan",
+    "aiLabel": "Cihazda yapay zekâ ile etiket önerileri",
+    "aiBusy": "Öneriler hazırlanıyor…",
+    "aiError": "Cihazdaki model öneri üretemedi.",
+    "toolsGuide": "Bu ayarlar ne işe yarar?",
+    "nightPurpose": "Cihazınızın temasını izleyin",
+    "customColors": "Özel renkler",
+    "customColorHint": "Seçtiğiniz metin veya başlık rengi arka plana çok yakın. Daha rahat okumak için daha açık ya da daha koyu bir renk deneyin.",
+    "navImages": "Açıklamalı görseller",
+    "navNoImages": "Bu sayfada açıklamalı görsel bulunamadı.",
+    "navigationCategory": "Neyi bulmak istersiniz?",
+    "navigationHint": "Listedeki bir öğeyi seçerek sayfadaki yerine gidin."
+  },
+  "toolHelp": {
+    "size": "Artı ve eksi düğmeleriyle metni özgün boyutunun %100’ü ile %200’ü arasında ayarlayın. Görseller dahil tüm sayfayı büyütmek için tarayıcınızın yakınlaştırma ayarını kullanın.",
+    "font": "Düğmeye her bastığınızda yazı tipi değişir. Sade, serifli ve eş aralıklı seçenekleri sayfanın kendi yazısıyla karşılaştırabilirsiniz.",
+    "line": "Satırlar birbirine yakın görünüyorsa artıya basarak aralarını açın. Eksi düğmesiyle aralığı daraltabilirsiniz.",
+    "align": "Metni sola, ortaya veya sağa hizalar. Düğmeye yeniden basarak sayfanın kendi hizalamasına dönebilirsiniz.",
+    "spacing": "Artı ve eksiyle harflerin arasındaki mesafeyi değiştirin. Seçtiğiniz aralık sayfadaki metne hemen uygulanır.",
+    "magnify": "Metne dokunun veya imleci üzerine getirin. Metnin bir bölümünü daha büyük yazıyla ayrı bir kutuda okuyabilirsiniz.",
+    "contrast": "Zemin temasından açık veya koyu görünümü seçin. İlk görünüme dönmek için site renklerini seçin.",
+    "strength": "Açık ve koyu tonları daha kolay ayırt etmek için kontrast düzeyini listeden seçin.",
+    "mono": "Sayfanın renklerini gri tonlarına çevirir. Yeniden basınca renkler geri gelir.",
+    "saturation": "Renklerin daha soluk veya daha canlı görünmesini sağlar. Düğmeye basarak iki etkiyi karşılaştırabilirsiniz.",
+    "brightness": "Sayfa içeriğini biraz koyulaştırır veya aydınlatır. Ekranınızın parlaklık ayarı aynı kalır.",
+    "colorFilter": "Ayarlar bölümünde renk filtresini açın, ardından üç filtreden birini seçin.",
+    "reader": "Ana metindeki uzun paragrafları daraltır ve satırların arasını açar. Böylece satır sonundan yeni satırın başına daha kısa bir mesafe kalır.",
+    "guide": "Okuduğunuz satırı yatay bir çizgiyle işaretler. Satıra dokunarak veya Alt ile yukarı ya da aşağı oka basarak çizgiyi taşıyabilirsiniz.",
+    "mask": "Yalnızca yatay bir şeridi aydınlık bırakır. Şeridi okumak istediğiniz satıra dokunarak veya imleci hareket ettirerek taşıyın.",
+    "speech": "Bir metin seçip düğmeye basarak dinleyin. Metin seçmezseniz tarayıcı sayfanın ana içeriğini okur.",
+    "mute": "Sayfadaki ses ve video oynatıcılarını sessize alır. Kapatınca her oynatıcı önceki ses durumuna döner.",
+    "motion": "Sayfanın stil animasyonlarını ve kendi video oynatıcılarını duraklatır. Yumuşak kaydırma ve geçiş efektleri de kapanır.",
+    "images": "Sayfadaki görselleri gizler ve kapladıkları alanı korur. Yeniden basınca aynı yerde görünürler.",
+    "focus": "Tab tuşuyla ilerlerken odağın bulunduğu bağlantı, düğme veya alan belirgin bir çerçeveyle gösterilir.",
+    "links": "Sayfadaki bağlantıların altını çizer ve çevrelerine bir çerçeve ekler. Böylece bağlantıları metin içinde bulabilirsiniz.",
+    "cursor": "Koyu ya da beyaz büyük bir imleç seçin. Her ikisinin de zeminde seçilebilmesini sağlayan bir dış çizgisi vardır.",
+    "targets": "Düğmelerin, menü bağlantılarının ve çoğu form alanının tıklanabilir alanını genişletir.",
+    "tooltip": "Bir öğeye dokunduğunuzda, üzerine geldiğinizde veya klavyeyle odaklandığınızda sitede tanımlanmış açıklamasını gösterir.",
+    "scan": "Alternatif metin bilgisi eksik görselleri ve erişilebilir adı bulunamayan alan, düğme ve bağlantıları sayar. Sonuçlar bu sayfa için menüde açılır.",
+    "headingHighlight": "Başlıkların çevresine bir çerçeve ekler. Sayfayı gözden geçirirken yeni bölümün nerede başladığını görebilirsiniz.",
+    "hoverHighlight": "İşaretçiyi bir bağlantının, düğmenin veya form alanının üzerine getirdiğinizde öğenin çevresi belirginleşir.",
+    "textColor": "Gövde metni için bir renk seçin. Başlık ve arka plan renklerini ayrı ayrı ayarlayabilirsiniz.",
+    "headingColor": "Başlıkların rengini seçin. Bu seçim gövde metninin rengini değiştirmez.",
+    "backgroundColor": "Sayfa zeminine bir renk seçin. Yazının rahat okunması için metin rengini de ayrıca ayarlayabilirsiniz."
+  },
+  "profilePurpose": [
+    "Uzun metinleri rahat okuyun",
+    "Koyu zeminde daha büyük yazı",
+    "Okuduğunuz satırı öne çıkarın",
+    "Başlıkları ve bağlantıları belirginleştirin",
+    "Animasyonları ve videoları duraklatın",
+    "Tab tuşuyla nerede olduğunuzu görün",
+    "İmleci ve tıklama alanlarını büyütün",
+    "Harf ve satır aralığını artırın",
+    "Renkleri daha kolay ayırt edin"
+  ]
+}

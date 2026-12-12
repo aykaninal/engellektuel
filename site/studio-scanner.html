@@ -1,0 +1,77 @@
+<main id="main" class="scan-workspace cookie-workspace" tabindex="-1">
+  <div class="studio-shell scanner-shell cookie-shell">
+    <div class="scan-console">
+    <header class="scanner-mast">
+      <h1 id="scanner-title">{{title}}</h1>
+      <p>{{lead}}</p>
+    </header>
+
+    <form class="scan-entry" id="browser-form" aria-labelledby="scanner-title" novalidate>
+        <label for="browser-site">{{label}}</label>
+        <p id="browser-scope">{{homeScope}}</p>
+        <div class="scan-address"><input aria-describedby="browser-scope" id="browser-site" class="domain-input" type="text" dir="auto" inputmode="url" spellcheck="false" autocapitalize="none" placeholder="{{placeholder}}" autocomplete="off" required></div>
+        <label class="public-disclosure" for="browser-agree"><input id="browser-agree" type="checkbox" required><span>{{disclosure}}</span></label>
+        <button class="studio-primary" type="submit">{{scan}}</button>
+      </form>
+    </div>
+    <section class="access-pending cookie-pending" id="browser-pending" aria-labelledby="browser-progress-title" hidden>
+      <span class="radar-badge" id="browser-progress-badge" data-running="{{scanBadge}}">{{scanBadge}}</span>
+      <h2 id="browser-progress-title" data-running="{{pendingTitle}}" tabindex="-1">{{pendingTitle}}</h2>
+      <p class="radar-target">{{scanTarget}} <bdi id="browser-target" dir="ltr"></bdi></p>
+      <span class="radar-elapsed-label" id="browser-elapsed-label">{{scanElapsed}}</span>
+      <span class="radar-elapsed" id="browser-elapsed" role="timer" aria-live="off" aria-labelledby="browser-elapsed-label" dir="ltr">00:00:00</span>
+      <div class="radar-disc" aria-hidden="true"><i class="radar-sweep"></i><i class="radar-blips"></i></div>
+      <button type="button" id="browser-pause" class="radar-control" data-pause="{{scanPause}}" data-resume="{{scanResume}}">{{scanPause}}</button>
+      <p class="browser-phase" id="browser-phase" role="status" aria-live="polite" aria-atomic="true"></p>
+      <button id="browser-check" type="button" class="studio-secondary" hidden>{{check}}</button>
+      <button type="button" id="browser-start-over" class="radar-start-over">{{scanRestart}}</button>
+    </section>
+    <div class="browser-output" id="browser-output">
+      <div class="scan-feedback">
+        <p id="browser-status" tabindex="-1" role="status" aria-live="polite" aria-atomic="true"></p>
+      </div>
+      <article id="browser-report" hidden aria-labelledby="browser-report-title">
+        <header class="report-banner">
+          <div><p><bdi id="browser-origin" dir="ltr"></bdi></p><h2 id="browser-report-title" tabindex="-1">{{summary}}</h2></div>
+          <div class="count-stat"><strong id="browser-count"></strong><span>{{baselineTotal}}</span></div>
+        </header>
+        <p class="report-date">{{date}} <time id="browser-date"></time></p>
+        <section class="report-section" aria-labelledby="browser-stages-title">
+          <h3 id="browser-stages-title">{{stages}}</h3>
+          <p>{{counts}}</p>
+          <dl id="browser-stages" class="stage-cards"></dl>
+        </section>
+        <section class="report-section" aria-labelledby="inventory-title">
+          <h3 id="inventory-title">{{inventory}}</h3>
+          <p id="browser-empty" hidden>{{empty}}</p>
+          <ul id="browser-categories" class="category-list"></ul>
+          <div id="browser-table-wrap">
+            <table class="cookie-table">
+              <thead><tr><th scope="col">{{name}}</th><th scope="col">{{categoryLabel}}</th><th scope="col">{{domain}}</th><th scope="col">{{lifetime}}</th></tr></thead>
+              <tbody id="browser-rows"></tbody>
+            </table>
+          </div>
+        </section>
+        <section id="browser-expected" class="report-section" aria-labelledby="expected-title" hidden>
+          <h3 id="expected-title">{{expected}}</h3>
+          <p>{{expectedHint}}</p>
+          <table class="cookie-table">
+            <thead><tr><th scope="col">{{name}}</th><th scope="col">{{categoryLabel}}</th><th scope="col">{{domain}}</th></tr></thead>
+            <tbody id="browser-expected-rows"></tbody>
+          </table>
+        </section>
+        <aside class="report-install" aria-labelledby="browser-install-title">
+          <div><h2 id="browser-install-title">{{cookieInstallHeading}}</h2><p>{{cookieInstallHelp}}</p></div>
+          <a id="browser-install-link">{{installAction}}</a>
+        </aside>
+        <footer class="report-footer">
+          <p>{{adapted}} <a id="browser-source" rel="noopener noreferrer">{{source}}</a> · <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">CC BY 4.0</a></p>
+          <div class="report-actions">
+            <div id="browser-exports"></div>
+          </div>
+        </footer>
+      </article>
+    </div>
+  </div>
+  <script type="application/json" id="scanner-copy">{{scannerCopy}}</script>
+</main>

@@ -1,0 +1,2136 @@
+{
+  "en": {
+    "aria-allowed-attr": [
+      "Elements must only use supported ARIA attributes",
+      "Ensure an element's role supports its ARIA attributes"
+    ],
+    "aria-allowed-role": [
+      "ARIA role should be appropriate for the element",
+      "Ensure role attribute has an appropriate value for the element"
+    ],
+    "aria-command-name": [
+      "ARIA commands must have an accessible name",
+      "Ensure every ARIA button, link and menuitem has an accessible name"
+    ],
+    "aria-deprecated-role": [
+      "Deprecated ARIA roles must not be used",
+      "Ensure elements do not use deprecated roles"
+    ],
+    "aria-dialog-name": [
+      "ARIA dialog and alertdialog nodes should have an accessible name",
+      "Ensure every ARIA dialog and alertdialog node has an accessible name"
+    ],
+    "aria-hidden-body": [
+      "aria-hidden=\"true\" must not be present on the document body",
+      "Ensure aria-hidden=\"true\" is not present on the document body."
+    ],
+    "aria-input-field-name": [
+      "ARIA input fields must have an accessible name",
+      "Ensure every ARIA input field has an accessible name"
+    ],
+    "aria-meter-name": [
+      "ARIA meter nodes must have an accessible name",
+      "Ensure every ARIA meter node has an accessible name"
+    ],
+    "aria-progressbar-name": [
+      "ARIA progressbar nodes must have an accessible name",
+      "Ensure every ARIA progressbar node has an accessible name"
+    ],
+    "aria-prohibited-attr": [
+      "Elements must only use permitted ARIA attributes",
+      "Ensure ARIA attributes are not prohibited for an element's role"
+    ],
+    "aria-required-attr": [
+      "Required ARIA attributes must be provided",
+      "Ensure elements with ARIA roles have all required ARIA attributes"
+    ],
+    "aria-required-children": [
+      "Certain ARIA roles must contain particular children",
+      "Ensure elements with an ARIA role that require child roles contain them"
+    ],
+    "aria-required-parent": [
+      "Certain ARIA roles must be contained by particular parents",
+      "Ensure elements with an ARIA role that require parent roles are contained by them"
+    ],
+    "aria-roles": [
+      "ARIA roles used must conform to valid values",
+      "Ensure all elements with a role attribute use a valid value"
+    ],
+    "aria-toggle-field-name": [
+      "ARIA toggle fields must have an accessible name",
+      "Ensure every ARIA toggle field has an accessible name"
+    ],
+    "aria-tooltip-name": [
+      "ARIA tooltip nodes must have an accessible name",
+      "Ensure every ARIA tooltip node has an accessible name"
+    ],
+    "aria-valid-attr-value": [
+      "ARIA attributes must conform to valid values",
+      "Ensure all ARIA attributes have valid values"
+    ],
+    "aria-valid-attr": [
+      "ARIA attributes must conform to valid names",
+      "Ensure attributes that begin with aria- are valid ARIA attributes"
+    ],
+    "button-name": [
+      "Buttons must have discernible text",
+      "Ensure buttons have discernible text"
+    ],
+    "definition-list": [
+      "<dl> elements must only directly contain properly-ordered <dt> and <dd> groups, <script>, <template> or <div> elements",
+      "Ensure <dl> elements are structured correctly"
+    ],
+    "dlitem": [
+      "<dt> and <dd> elements must be contained by a <dl>",
+      "Ensure <dt> and <dd> elements are contained by a <dl>"
+    ],
+    "document-title": [
+      "Documents must have <title> element to aid in navigation",
+      "Ensure each HTML document contains a non-empty <title> element"
+    ],
+    "empty-heading": [
+      "Headings should not be empty",
+      "Ensure headings have discernible text"
+    ],
+    "empty-table-header": [
+      "Table header text should not be empty",
+      "Ensure table headers have discernible text"
+    ],
+    "form-field-multiple-labels": [
+      "Form field must not have multiple label elements",
+      "Ensure form field does not have multiple label elements"
+    ],
+    "heading-order": [
+      "Heading levels should only increase by one",
+      "Ensure the order of headings is semantically correct"
+    ],
+    "html-has-lang": [
+      "<html> element must have a lang attribute",
+      "Ensure every HTML document has a lang attribute"
+    ],
+    "html-lang-valid": [
+      "<html> element must have a valid value for the lang attribute",
+      "Ensure the lang attribute of the <html> element has a valid value"
+    ],
+    "image-alt": [
+      "Images must have alternative text",
+      "Ensure <img> elements have alternative text or a role of none or presentation"
+    ],
+    "label": [
+      "Form elements must have labels",
+      "Ensure every form element has a label"
+    ],
+    "landmark-banner-is-top-level": [
+      "Banner landmark should not be contained in another landmark",
+      "Ensure the banner landmark is at top level"
+    ],
+    "landmark-contentinfo-is-top-level": [
+      "Contentinfo landmark should not be contained in another landmark",
+      "Ensure the contentinfo landmark is at top level"
+    ],
+    "landmark-main-is-top-level": [
+      "Main landmark should not be contained in another landmark",
+      "Ensure the main landmark is at top level"
+    ],
+    "landmark-no-duplicate-banner": [
+      "Document should not have more than one banner landmark",
+      "Ensure the document has at most one banner landmark"
+    ],
+    "landmark-no-duplicate-contentinfo": [
+      "Document should not have more than one contentinfo landmark",
+      "Ensure the document has at most one contentinfo landmark"
+    ],
+    "landmark-no-duplicate-main": [
+      "Document should not have more than one main landmark",
+      "Ensure the document has at most one main landmark"
+    ],
+    "landmark-one-main": [
+      "Document should have one main landmark",
+      "Ensure the document has a main landmark"
+    ],
+    "landmark-unique": [
+      "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+      "Ensure landmarks are unique"
+    ],
+    "link-name": [
+      "Links must have discernible text",
+      "Ensure links have discernible text"
+    ],
+    "list": [
+      "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "Ensure that lists are structured correctly"
+    ],
+    "listitem": [
+      "<li> elements must be contained in a <ul> or <ol>",
+      "Ensure <li> elements are used semantically"
+    ],
+    "page-has-heading-one": [
+      "Page should contain a level-one heading",
+      "Ensure that the page, or at least one of its frames contains a level-one heading"
+    ],
+    "role-img-alt": [
+      "[role=\"img\"] elements must have alternative text",
+      "Ensure [role=\"img\"] elements have alternative text"
+    ],
+    "scope-attr-valid": [
+      "scope attribute should be used correctly",
+      "Ensure the scope attribute is used correctly on tables"
+    ],
+    "select-name": [
+      "Select element must have an accessible name",
+      "Ensure select element has an accessible name"
+    ],
+    "summary-name": [
+      "Summary elements must have discernible text",
+      "Ensure summary elements have discernible text"
+    ],
+    "tabindex": [
+      "Elements should not have tabindex greater than zero",
+      "Ensure tabindex attribute values are not greater than 0"
+    ],
+    "valid-lang": [
+      "lang attribute must have a valid value",
+      "Ensure lang attributes have valid values"
+    ]
+  },
+  "tr": {
+    "aria-allowed-attr": [
+      "ARIA öznitelikleri",
+      "Öğenin rolüyle birlikte kullanılabilen ARIA özniteliklerini seçin."
+    ],
+    "aria-allowed-role": [
+      "Öğeye uygun rol",
+      "Öğenin türü ve sayfadaki işiyle uyumlu bir rol kullanın."
+    ],
+    "aria-command-name": [
+      "Düğme ve bağlantı adları",
+      "ARIA ile tanımlanan düğmelere, bağlantılara ve menü öğelerine amacını anlatan bir ad verin."
+    ],
+    "aria-deprecated-role": [
+      "Güncelliğini yitirmiş roller",
+      "Artık önerilmeyen ARIA rollerini güncel karşılıklarıyla değiştirin."
+    ],
+    "aria-dialog-name": [
+      "İletişim kutusunun adı",
+      "İletişim kutusuna içeriğini özetleyen erişilebilir bir ad verin."
+    ],
+    "aria-hidden-body": [
+      "Sayfa içeriğinin görünürlüğü",
+      "Sayfanın tüm gövdesini ekran okuyuculardan gizleyen aria-hidden değerini kaldırın."
+    ],
+    "aria-input-field-name": [
+      "Giriş alanlarının adları",
+      "ARIA ile tanımlanan giriş alanlarına ne istendiğini söyleyen bir ad verin."
+    ],
+    "aria-meter-name": [
+      "Ölçüm göstergesinin adı",
+      "Ölçüm göstergesinde neyin ölçüldüğünü açıklayan bir ad kullanın."
+    ],
+    "aria-progressbar-name": [
+      "İlerleme çubuğunun adı",
+      "İlerleme çubuğunun hangi işlemi gösterdiğini adında belirtin."
+    ],
+    "aria-prohibited-attr": [
+      "Rolün izin verdiği özellikler",
+      "Bir ARIA rolünde kullanılması yasak olan öznitelikleri kaldırın."
+    ],
+    "aria-required-attr": [
+      "Rolün zorunlu özellikleri",
+      "Öğenin ARIA rolü için gerekli öznitelikleri ekleyin."
+    ],
+    "aria-required-children": [
+      "Rolün alt öğeleri",
+      "Bir ARIA bileşeninin gerektirdiği alt öğeleri doğru sıraya ve ilişkiye yerleştirin."
+    ],
+    "aria-required-parent": [
+      "Rolün üst öğesi",
+      "Örneğin bir liste öğesini, onu kapsaması gereken liste rolünün içine yerleştirin."
+    ],
+    "aria-roles": [
+      "Rol adları",
+      "role özniteliğinde tanımlı ve geçerli bir ARIA rolü kullanın."
+    ],
+    "aria-toggle-field-name": [
+      "Seçim düğmelerinin adları",
+      "Anahtar ve onay kutusu gibi seçim kontrollerinin neyi değiştirdiğini adlarında açıklayın."
+    ],
+    "aria-tooltip-name": [
+      "Araç ipucunun adı",
+      "Araç ipucuna ekran okuyucuyla da anlaşılabilen bir ad verin."
+    ],
+    "aria-valid-attr-value": [
+      "ARIA değerleri",
+      "Her ARIA özniteliği için geçerli bir değer kullanın ve öğe başvurularını kontrol edin."
+    ],
+    "aria-valid-attr": [
+      "ARIA öznitelik adları",
+      "aria- ile başlayan özniteliklerin yazımını kontrol edin."
+    ],
+    "button-name": [
+      "Düğmelerin adları",
+      "Düğmeye ne yapacağını anlatan bir metin veya erişilebilir ad ekleyin."
+    ],
+    "definition-list": [
+      "Tanım listesinin yapısı",
+      "Tanım listesinde terimleri ve açıklamalarını uygun HTML öğeleriyle eşleştirin."
+    ],
+    "dlitem": [
+      "Terim ve açıklama öğeleri",
+      "Terim ve açıklama öğelerini bir tanım listesinin içine yerleştirin."
+    ],
+    "document-title": [
+      "Sayfa başlığı",
+      "Tarayıcı sekmesinde sayfanın amacını anlatan bir başlık kullanın."
+    ],
+    "empty-heading": [
+      "Boş başlıklar",
+      "Her başlığa ait olduğu bölümü tanıtan bir metin ekleyin."
+    ],
+    "empty-table-header": [
+      "Boş tablo başlıkları",
+      "Tablo başlığında ilgili satırı veya sütunu açıklayan bir ad kullanın."
+    ],
+    "form-field-multiple-labels": [
+      "Bir alana bağlı etiketler",
+      "Aynı alanı tanımlayan birden çok etiketin birlikte doğru adı verdiğini kontrol edin."
+    ],
+    "heading-order": [
+      "Başlık sırası",
+      "Alt bölüme geçerken başlık düzeylerini atlamayın."
+    ],
+    "html-has-lang": [
+      "Ana dil bildirimi",
+      "Sayfanın ana dilini html öğesindeki lang özniteliğiyle belirtin."
+    ],
+    "html-lang-valid": [
+      "Ana dil kodu",
+      "Sayfanın ana dili için geçerli bir dil kodu kullanın."
+    ],
+    "image-alt": [
+      "Görsellerin metin karşılığı",
+      "Bilgi veren görsele bir açıklama ekleyin. Yalnızca süsleme amacı taşıyan görsel için boş bir alt değeri kullanın."
+    ],
+    "label": [
+      "Form etiketleri",
+      "Form alanlarının ne istediğini ekran okuyucuların da okuyabildiği bir etiketle açıklayın."
+    ],
+    "landmark-banner-is-top-level": [
+      "Sayfa üst bilgisinin konumu",
+      "Sayfanın üst bilgisini başka bir sayfa bölümünün içine yerleştirmekten kaçının."
+    ],
+    "landmark-contentinfo-is-top-level": [
+      "Sayfa alt bilgisinin konumu",
+      "Tüm sayfaya ait alt bilgiyi üst düzey bir bölümde tutun."
+    ],
+    "landmark-main-is-top-level": [
+      "Ana içeriğin konumu",
+      "Ana içeriği başka bir sayfa bölgesinin içine yerleştirmekten kaçının."
+    ],
+    "landmark-no-duplicate-banner": [
+      "Üst bilgi sayısı",
+      "Sayfanın bütünü için tek bir üst bilgi bölgesi kullanın."
+    ],
+    "landmark-no-duplicate-contentinfo": [
+      "Alt bilgi sayısı",
+      "Sayfanın bütünü için tek bir alt bilgi bölgesi kullanın."
+    ],
+    "landmark-no-duplicate-main": [
+      "Ana içerik bölgeleri",
+      "Ana içeriği sayfada bir kez işaretleyin."
+    ],
+    "landmark-one-main": [
+      "Ana içerik bölgesi",
+      "Sayfanın ana içeriğini ana bölge olarak işaretleyin."
+    ],
+    "landmark-unique": [
+      "Bölge adları",
+      "Aynı türden birden fazla bölge varsa her birini ayırt edici bir adla tanıtın."
+    ],
+    "link-name": [
+      "Bağlantı adları",
+      "Bağlantıya nereye gittiğini açıklayan bir metin veya erişilebilir bir ad ekleyin."
+    ],
+    "list": [
+      "Listenin yapısı",
+      "Listedeki öğeleri uygun liste etiketiyle işaretleyin."
+    ],
+    "listitem": [
+      "Liste öğeleri",
+      "Liste öğelerini sıralı veya sırasız bir listenin içine yerleştirin."
+    ],
+    "page-has-heading-one": [
+      "Sayfanın ana başlığı",
+      "Sayfanın konusunu tanıtan birinci düzey bir başlık kullanın."
+    ],
+    "role-img-alt": [
+      "Görsel rolünün açıklaması",
+      "Görsel rolündeki öğeye taşıdığı bilgiyi anlatan bir metin karşılığı verin."
+    ],
+    "scope-attr-valid": [
+      "Tablo başlıklarının kapsamı",
+      "scope özniteliğini uygun tablo başlıklarında ve geçerli bir değerle kullanın."
+    ],
+    "select-name": [
+      "Seçim listesinin adı",
+      "Açılır listeye hangi seçimin yapılacağını açıklayan bir etiket bağlayın."
+    ],
+    "summary-name": [
+      "Açılır bölüm başlıkları",
+      "Açılır bölümün başlığına içinde ne olduğunu açıklayan bir ad verin."
+    ],
+    "tabindex": [
+      "Klavye sırası",
+      "Sekme sırasının sayfa yapısını izlemesi için sıfırdan büyük tabindex değerlerini gözden geçirin."
+    ],
+    "valid-lang": [
+      "İçerikteki dil kodları",
+      "Başka dilde içerik bulunan bölümlerde geçerli bir lang değeri kullanın."
+    ]
+  },
+  "de": {
+    "aria-allowed-attr": [
+      "Elemente dürfen nur erlaubte ARIA-Attribute verwenden.",
+      "Stellt sicher, dass ARIA-Attribute für die vergebene Rolle eines Elements erlaubt sind."
+    ],
+    "aria-allowed-role": [
+      "Der Wert des role-Attributes muss für dieses Element geeignet sein.",
+      "Stellt sicher, dass der Wert des role-Attributes für dieses Element geeignet ist."
+    ],
+    "aria-command-name": [
+      "ARIA Befehle müssen einen zugänglichen Namen (accessible name) besitzen.",
+      "Stellt sicher, dass jeder ARIA-button, -link und jedes -menuitem einen zugänglichen Namen (accessible name) hat."
+    ],
+    "aria-deprecated-role": [
+      "Veraltete ARIA-Rollen dürfen nicht verwendet werden.",
+      "Stellt sicher, dass die Elemente keine veralteten Rollen verwenden."
+    ],
+    "aria-dialog-name": [
+      "ARIA-dialog und -alertdialog Knoten müssen einen zugänglichen Namen (accessible name) besitzen.",
+      "Stellt sicher, dass jeder ARIA-dialog und -alertdialog Knoten einen zugänglichen Namen (accessible name) hat."
+    ],
+    "aria-hidden-body": [
+      "Aria-hidden='true' darf nicht für den <body> des Dokumentes verwendet werden.",
+      "Stellt sicher, dass aria-hidden='true' nicht am <body>-Element des Dokumentes verwendet wird."
+    ],
+    "aria-input-field-name": [
+      "ARIA-inputs müssen einen zugänglichen Namen (accessible name) besitzen.",
+      "Stellt sicher, dass jeder ARIA-input einen zugänglichen Namen (accessible name) besitzt."
+    ],
+    "aria-meter-name": [
+      "ARIA-meter Knoten müssen einen zugänglichen Namen (accessible name) besitzen.",
+      "Stellt sicher, dass jeder ARIA-meter Knoten einen zugänglichen Namen (accessible name) besitzt."
+    ],
+    "aria-progressbar-name": [
+      "ARIA-progressbar Knoten müssen einen zugänglichen Namen (accessible name) besitzen.",
+      "Stellt sicher, dass jeder ARIA-progressbar Knoten einen zugänglichen Namen (accessible name) besitzt."
+    ],
+    "aria-prohibited-attr": [
+      "Elemente dürfen nur erlaubte ARIA-Attribute verwenden.",
+      "Stellt sicher, dass ARIA-Attribute für die Rolle eines Elements nicht verboten sind."
+    ],
+    "aria-required-attr": [
+      "Erforderliche ARIA-Attribute müssen bereitgestellt werden.",
+      "Stellt sicher, dass Elemente mit ARIA-Rollen alle erforderlichen ARIA-Attribute besitzen."
+    ],
+    "aria-required-children": [
+      "Bestimmte ARIA-Rollen müssen spezifische, untergeordnete Kind-Rollen enthalten.",
+      "Stellt sicher, dass Elemente mit einer ARIA-Rolle, welche bestimmte untergeordnete Rollen voraussetzten diese auch enthalten."
+    ],
+    "aria-required-parent": [
+      "Bestimmte ARIA-Rollen müssen in spezifischen, übergeordneten Eltern-Rollen enthalten sein.",
+      "Stellt sicher, dass Elemente mit ARIA-Rollen, welche übergeordnete Rollen voraussetzen auch in diesen enthalten sind."
+    ],
+    "aria-roles": [
+      "Verwendete ARIA-Rollen müssen gültigen Werten entsprechen.",
+      "Stellt sicher, dass alle Elemente mit einer ARIA-Rolle auch einen gültigen Wert verwenden."
+    ],
+    "aria-toggle-field-name": [
+      "ARIA-toggle-Felder benötigen einen zugänglichen Namen (accessible name).",
+      "Stellt sicher, dass jedes ARIA-toggle-Feld ein zugänglichen Namen (accessible name) besitzt."
+    ],
+    "aria-tooltip-name": [
+      "ARIA-tooltip-Knoten benötigen einen zugänglichen Namen (accessible name).",
+      "Stellt sicher, dass jeder ARIA-tooltip Knoten einen zugänglichen Namen (accessible name) besitzt."
+    ],
+    "aria-valid-attr-value": [
+      "Verwendete ARIA-Attribute müssen gültigen Werten entsprechen.",
+      "Stellt sicher, dass alle ARIA-Attribute gültige Werte verwenden."
+    ],
+    "aria-valid-attr": [
+      "Verwendete ARIA-Attribute müssen gültigen Namen entsprechen.",
+      "Stellt sicher, dass Attribute, welche mit aria- beginnen auch valide ARIA-Attribute sind."
+    ],
+    "button-name": [
+      "Schaltflächen müssen wahrnehmbaren Text enthalten.",
+      "Stellt sicher, dass Schaltflächen wahrnehmbaren Text enthalten."
+    ],
+    "definition-list": [
+      "<dl>-Elemente dürfen unmittelbar nur korrekt verschachtelte <dt>- und <dd>-Gruppen, <script>- oder <template>-Elemente enthalten.",
+      "Stellt sicher, dass <dl>-Elemente ordnungsgemäß strukturiert sind."
+    ],
+    "dlitem": [
+      "<dt>- und <dd>-Elemente müssen in einem <dl>-Element enthalten sein.",
+      "Stellt sicher, dass <dt> und <dd>-Elemente in einem <dl>-Element enthalten sind."
+    ],
+    "document-title": [
+      "Dokumente müssen ein <title>-Element besitzen, um die Navigation zu erleichtern.",
+      "Stellt sicher, dass jedes HTML-Dokument ein nichtleeres <title>-Element besitzt."
+    ],
+    "empty-heading": [
+      "Überschriften dürfen nicht leer sein.",
+      "Stellt sicher, dass Überschriften einen wahrnehmbaren Text beinhalten."
+    ],
+    "empty-table-header": [
+      "Tabellenkopfzeilen sollten nicht leer sein.",
+      "Stellt sicher, dass Tabellenkopfzeilen einen wahrnehmbaren Text beinhalten."
+    ],
+    "form-field-multiple-labels": [
+      "form-Felder sollten nur ein label-Element besitzen.",
+      "Stellt sicher, dass ein form-Feld nur ein label-Element besitzt."
+    ],
+    "heading-order": [
+      "Überschriftenebenen sollten nur jeweils um eins steigen.",
+      "Stellt sicher, dass Überschriften in der semantisch korrekten Reihenfolge sind."
+    ],
+    "html-has-lang": [
+      "Das <html>-Element muss ein lang-Attribut besitzen.",
+      "Stellt sicher, dass jedes HTML Dokument ein lang-Attribut besitzt."
+    ],
+    "html-lang-valid": [
+      "Das <html>-Element muss einen gültigen Attributwert für das lang-Attribut besitzen.",
+      "Stellt sicher, dass das lang-Attribut des <html>-Elements einen validen Wert besitzt."
+    ],
+    "image-alt": [
+      "Abbildungen müssen einen Alternativtext besitzen.",
+      "Stellt sicher, dass <img>-Elemente einen Alternativtext oder eine ARIA-Rolle mit dem Wert none oder presentation besitzen."
+    ],
+    "label": [
+      "<form>-Elemente müssen eine Beschriftung haben.",
+      "Stellt sicher, dass jedes <form>-Element über eine Beschriftung verfügt."
+    ],
+    "landmark-banner-is-top-level": [
+      "Banner landmark muss sich auf der obersten Ebene befinden.",
+      "Stellt sicher, dass die banner landmark sich auf der obersten Ebene befindet."
+    ],
+    "landmark-contentinfo-is-top-level": [
+      "Contentinfo landmark muss sich auf der obersten Ebene befinden.",
+      "Stellt sicher, dass die contentinfo landmark sich auf der obersten Ebene befindet."
+    ],
+    "landmark-main-is-top-level": [
+      "Main landmark ist nicht auf der obersten Ebene.",
+      "Stellt sicher, dass die main landmark sich auf der obersten Ebene befindet."
+    ],
+    "landmark-no-duplicate-banner": [
+      "Das Dokument sollte höchstens eine banner landmark enthalten.",
+      "Stellt sicher, dass das Dokument höchstens eine banner landmark besitzt."
+    ],
+    "landmark-no-duplicate-contentinfo": [
+      "Das Dokument sollte höchstens eine contentinfo landmark enthalten.",
+      "Stellt sicher, dass das Dokument höchstens eine contentinfo landmark besitzt."
+    ],
+    "landmark-no-duplicate-main": [
+      "Das Dokument sollte nur eine main landmark besitzen.",
+      "Stellt sicher, dass das Dokument höchstens eine main landmark besitzt."
+    ],
+    "landmark-one-main": [
+      "Seite muss eine main landmark enthalten.",
+      "Stellt sicher, dass das Dokument eine main landmark besitzt."
+    ],
+    "landmark-unique": [
+      "Landmarks müssen eine einzigartige role oder role/label/title Kombination (bzw. zugänglicher Name / accessible name) besitzen.",
+      "Stellt sicher, dass landmarks einzigartig sind."
+    ],
+    "link-name": [
+      "Links müssen wahrnehmbaren Text beinhalten.",
+      "Stellt sicher, dass Links wahrnehmbaren Text beinhalten."
+    ],
+    "list": [
+      "<ul>- und <ol>-Elemente dürfen unmittelbar nur <li>-, <script>- oder <template>-Elemente enthalten.",
+      "Stellt sicher, dass Listen korrekt strukturiert sind."
+    ],
+    "listitem": [
+      "<li>-Elemente müssen in einem <ul>- oder <ol>-Element enthalten sein.",
+      "Stellt sicher, dass <li>-Elemente semantisch korrekt verwendet werden."
+    ],
+    "page-has-heading-one": [
+      "Die Seite muss eine Überschrift der ersten Ebene enthalten.",
+      "Stellt sicher, dass die Seite oder zumindest eins der frame-Elemente eine Überschrift der ersten Ebene enthalten."
+    ],
+    "role-img-alt": [
+      "[role='img'] Elemente haben ein Alternativtext.",
+      "Stellt sicher, dass [role='img'] Elemente einen Alternativ Text besitzen."
+    ],
+    "scope-attr-valid": [
+      "Das scope-Attribut sollte korrekt verwendet werden.",
+      "Stellt sicher, dass das scope-Attribut bei Tabellen korrekt verwendet wird."
+    ],
+    "select-name": [
+      "<select> Elemente müssen einen zugänglichen Namen (accessible name) besitzen.",
+      "Stellt sicher, dass <select> Elemente einen zugänglichen Namen (accessible name) besitzen."
+    ],
+    "summary-name": [
+      "summary-Elemente müssen einen erkennbaren Text haben",
+      "Stellt sicher, dass die summary-Elemente einen erkennbaren Text haben"
+    ],
+    "tabindex": [
+      "Elemente sollten keinen tabindex besitzen, der größer als null ist.",
+      "Stellt sicher, dass keine tabindex-Attribute mit einem Wert größer als null verwendet werden."
+    ],
+    "valid-lang": [
+      "Das lang-Attribut muss einen gültigen Wert haben.",
+      "Stellt sicher, dass lang-Attribute gültige Werte haben."
+    ]
+  },
+  "el": {
+    "aria-allowed-attr": [
+      "Τα στοιχεία πρέπει να χρησιμοποιούν μόνο υποστηριζόμενα χαρακτηριστικά ARIA",
+      "Διασφαλίζει ότι o ρόλος του στοιχείου υποστηρίζει τα χαρακτηριστικά ARIA"
+    ],
+    "aria-allowed-role": [
+      "Ο ρόλος ARIA θα πρέπει να είναι κατάλληλος για το στοιχείο",
+      "Διασφαλίζει ότι το χαρακτηριστικό role έχει την κατάλληλη τιμή για το στοιχείο"
+    ],
+    "aria-command-name": [
+      "Οι εντολές ARIA πρέπει να έχουν ένα προσβάσιμο όνομα",
+      "Διασφαλίζει ότι κάθε button, link ή menuitem ARIA έχει ένα προσβάσιμο όνομα"
+    ],
+    "aria-dialog-name": [
+      "Οι ARIA κόμβοι διαλόγου καί διαλόγου ειδοποίησης πρέπει να έχουν ένα προσβάσιμο όνομα",
+      "Διασφαλίζει ότι κάθε ARIA σε κόμβο διαλόγου ή διαλόγου ειδοποίησης έχει ένα προσβάσιμο όνομα"
+    ],
+    "aria-hidden-body": [
+      "Το aria-hidden='true' δεν πρέπει να υπάρχει στο σώμα (body) του εγγράφου.",
+      "Διασφαλίζει ότι το aria-hidden='true' δεν υπάρχει στο σώμα (body) του εγγράφου."
+    ],
+    "aria-input-field-name": [
+      "Τα πεδία εισαγωγής ARIA πρέπει να έχουν προσβάσιμο όνομα",
+      "Διασφαλίζει ότι κάθε πεδίο εισαγωγής ARIA έχει ένα προσβάσιμο όνομα"
+    ],
+    "aria-meter-name": [
+      "Οι κόμβοι μετρητών ARIA πρέπει να έχουν προσβάσιμο όνομα",
+      "Διασφαλίζει ότι κάθε κόμβος μετρητή ARIA έχει ένα προσβάσιμο όνομα"
+    ],
+    "aria-progressbar-name": [
+      "Οι κόμβοι γραμμής προόδου ARIA πρέπει να έχουν ένα προσβάσιμο όνομα",
+      "Διασφαλίζει ότι κάθε κόμβος γραμμής προόδου ARIA έχει ένα προσβάσιμο όνομα"
+    ],
+    "aria-required-attr": [
+      "Πρέπει να παρέχονται τα απαιτούμενα χαρακτηριστικά ARIA",
+      "Διασφαλίζει ότι τα στοιχεία με ρόλους ARIA έχουν όλα τα απαιτούμενα χαρακτηριστικά ARIA"
+    ],
+    "aria-required-children": [
+      "Ορισμένοι ρόλοι ARIA πρέπει να περιέχουν συγκεκριμένα παιδιά",
+      "Διασφαλίζει ότι τα στοιχεία με ρόλο ARIA που απαιτούν θυγατρικούς ρόλους περιέχουν τα στοιχεία"
+    ],
+    "aria-required-parent": [
+      "Συγκεκριμένοι ρόλοι ARIA πρέπει να περιέχονται από συγκεκριμένους γονείς",
+      "Διασφαλίζει ότι τα στοιχεία με ρόλο ARIA που απαιτούν γονικούς ρόλους περιέχονται σε αυτά"
+    ],
+    "aria-roles": [
+      "Οι ρόλοι ARIA που χρησιμοποιούνται πρέπει να συμμορφώνονται με έγκυρες τιμές",
+      "Διασφαλίζει ότι όλα τα στοιχεία με χαρακτηριστικό ρόλου χρησιμοποιούν μια έγκυρη τιμή"
+    ],
+    "aria-toggle-field-name": [
+      "Τα πεδία εναλλαγής ARIA πρέπει να έχουν προσβάσιμο όνομα",
+      "Διασφαλίζει ότι κάθε πεδίο εναλλαγής ARIA έχει ένα προσβάσιμο όνομα"
+    ],
+    "aria-tooltip-name": [
+      "Οι κόμβοι tooltip ARIA πρέπει να έχουν προσβάσιμο όνομα",
+      "Διασφαλίζει ότι κάθε κόμβος tooltip ARIA έχει ένα προσβάσιμο όνομα"
+    ],
+    "aria-valid-attr-value": [
+      "Τα χαρακτηριστικά ARIA πρέπει να είναι σύμφωνα με έγκυρες τιμές",
+      "Διασφαλίζει ότι όλα τα χαρακτηριστικά ARIA έχουν έγκυρες τιμές"
+    ],
+    "aria-valid-attr": [
+      "Τα χαρακτηριστικά ARIA πρέπει να είναι σύμφωνα με έγκυρα ονόματα",
+      "Διασφαλίζει ότι τα χαρακτηριστικά που ξεκινούν με aria- είναι έγκυρα χαρακτηριστικά ARIA"
+    ],
+    "button-name": [
+      "Τα κουμπιά πρέπει να έχουν ευδιάκριτο κείμενο",
+      "Διασφαλίζει ότι τα κουμπιά έχουν ευδιάκριτο κείμενο"
+    ],
+    "definition-list": [
+      "Τα στοιχεία <dl> πρέπει να περιέχουν μόνο σωστά διατεταγμένες ομάδες <dt> και <dd>, και <script>, <template> ή <div> στοιχεία",
+      "Διασφαλίζει ότι τα στοιχεία <dl> έχουν δομηθεί σωστά"
+    ],
+    "dlitem": [
+      "Τα στοιχεία <dt> και <dd> πρέπει να περιέχονται από ένα <dl>",
+      "Διασφαλίζει ότι τα στοιχεία <dt> και <dd> περιέχονται από ένα <dl>"
+    ],
+    "document-title": [
+      "Τα έγγραφα πρέπει να διαθέτουν το στοιχείο <title> για να βοηθήσουν στην πλοήγηση",
+      "Διασφαλίζει ότι κάθε έγγραφο HTML περιέχει ένα μη κενό στοιχείο <title>"
+    ],
+    "empty-heading": [
+      "Οι επικεφαλίδες δεν πρέπει να είναι κενές",
+      "Διασφαλίζει ότι οι επικεφαλίδες έχουν ευδιάκριτο κείμενο"
+    ],
+    "empty-table-header": [
+      "Το κείμενο κεφαλίδας πίνακα δεν πρέπει να είναι κενό",
+      "Διασφαλίζει ότι οι κεφαλίδες του πίνακα έχουν ευδιάκριτο κείμενο"
+    ],
+    "form-field-multiple-labels": [
+      "Το πεδίο φόρμας δεν πρέπει να έχει πολλαπλά στοιχεία ετικέτας",
+      "Διασφαλίζει ότι το πεδίο της φόρμας δεν έχει πολλαπλά στοιχεία ετικέτας"
+    ],
+    "heading-order": [
+      "Τα επίπεδα επικεφαλίδων θα πρέπει να αυξάνονται μόνο κατά ένα",
+      "Διασφαλίζει ότι η σειρά των επικεφαλίδων είναι σημασιολογικά σωστή"
+    ],
+    "html-has-lang": [
+      "Το στοιχείο <html> πρέπει να έχει χαρακτηριστικό lang",
+      "Διασφαλίζει ότι κάθε έγγραφο HTML έχει ένα χαρακτηριστικό lang"
+    ],
+    "html-lang-valid": [
+      "Το στοιχείο <html> πρέπει να έχει μια έγκυρη τιμή για το χαρακτηριστικό lang",
+      "Διασφαλίζει ότι το χαρακτηριστικό lang του στοιχείου <html> έχει έγκυρη τιμή"
+    ],
+    "image-alt": [
+      "Οι εικόνες πρέπει να έχουν εναλλακτικό κείμενο",
+      "Διασφαλίζει ότι τα στοιχεία <img> έχουν εναλλακτικό κείμενο ή κανένα ρόλο ή παρουσίαση"
+    ],
+    "label": [
+      "Τα στοιχεία φόρμας πρέπει να έχουν ετικέτες",
+      "Διασφαλίζει ότι κάθε στοιχείο φόρμας έχει μια ετικέτα"
+    ],
+    "landmark-banner-is-top-level": [
+      "Το ορόσημο του banner δεν θα πρέπει να περιέχεται σε άλλο ορόσημο",
+      "Διασφαλίζει ότι το ορόσημο του banner βρίσκεται στο ανώτερο επίπεδο"
+    ],
+    "landmark-contentinfo-is-top-level": [
+      "Το ορόσημο του contentinfo δεν πρέπει να περιέχεται σε άλλο ορόσημο",
+      "Διασφαλίζει ότι το ορόσημο του contentinfo βρίσκεται στο ανώτατο επίπεδο"
+    ],
+    "landmark-main-is-top-level": [
+      "Το ορόσημο main δεν πρέπει να περιέχεται σε άλλο ορόσημο",
+      "Διασφαλίζει ότι το ορόσημο main βρίσκεται σto κορυφαίο επίπεδο"
+    ],
+    "landmark-no-duplicate-banner": [
+      "Το έγγραφο δεν πρέπει να έχει περισσότερα από ένα ορόσημα banner",
+      "Διασφαλίζει ότι το έγγραφο έχει το πολύ ένα ορόσημο banner"
+    ],
+    "landmark-no-duplicate-contentinfo": [
+      "Το έγγραφο δεν πρέπει να έχει περισσότερα από ένα ορόσημα contentinfo",
+      "Διασφαλίζει ότι το έγγραφο έχει το πολύ ένα ορόσημο contentinfo"
+    ],
+    "landmark-no-duplicate-main": [
+      "Το έγγραφο δεν πρέπει να έχει περισσότερα από ένα ορόσημα main",
+      "Διασφαλίζει ότι το έγγραφο έχει το πολύ ένα ορόσημο main"
+    ],
+    "landmark-one-main": [
+      "Το έγγραφο πρέπει να έχει ένα ορόσημο main",
+      "Διασφαλίζει ότι το έγγραφο έχει ένα ορόσημο main"
+    ],
+    "landmark-unique": [
+      "Διασφαλίζει ότι τα ορόσημα είναι μοναδικά",
+      "Τα ορόσημα πρέπει να έχουν μοναδικό ρόλο ή συνδυασμό ρόλου/ετικέτας/τίτλου (δηλαδή προσβάσιμο όνομα)."
+    ],
+    "link-name": [
+      "Οι σύνδεσμοι πρέπει να έχουν ευδιάκριτο κείμενο",
+      "Διασφαλίζει ότι οι σύνδεσμοι έχουν ευδιάκριτο κείμενο"
+    ],
+    "list": [
+      "Τα <ul> και <ol> πρέπει να περιέχουν μόνο στοιχεία <li>, <script> ή <template>",
+      "Διασφαλίζει ότι οι λίστες είναι σωστά δομημένες"
+    ],
+    "listitem": [
+      "Τα στοιχεία <li> πρέπει να περιέχονται σε <ul> ή <ol>",
+      "Διασφαλίζει ότι τα στοιχεία <li> χρησιμοποιούνται σημασιολογικά"
+    ],
+    "page-has-heading-one": [
+      "Η σελίδα πρέπει να περιέχει μια επικεφαλίδα επιπέδου 1",
+      "Διασφαλίζει ότι η σελίδα ή τουλάχιστον ένα από τα frame της περιέχει μια επικεφαλίδα επιπέδου 1"
+    ],
+    "role-img-alt": [
+      "Τα στοιχεία [role='img'] πρέπει να έχουν εναλλακτικό κείμενο",
+      "Διασφαλίζει ότι τα στοιχεία [role='img'] έχουν εναλλακτικό κείμενο"
+    ],
+    "scope-attr-valid": [
+      "Το χαρακτηριστικό scope θα πρέπει να χρησιμοποιείται σωστά",
+      "Διασφαλίζει ότι το χαρακτηριστικό scope χρησιμοποιείται σωστά στους πίνακες"
+    ],
+    "select-name": [
+      "Το στοιχείο select πρέπει να έχει προσβάσιμο όνομα",
+      "Διασφαλίζει ότι το στοιχείο select έχει ένα προσβάσιμο όνομα"
+    ],
+    "tabindex": [
+      "Τα στοιχεία δεν πρέπει να έχουν tabindex μεγαλύτερο από μηδέν",
+      "Διασφαλίζει ότι οι τιμές των χαρακτηριστικών tabindex δεν είναι μεγαλύτερες από 0"
+    ],
+    "valid-lang": [
+      "Το χαρακτηριστικό lang πρέπει να έχει έγκυρη τιμή",
+      "Διασφαλίζει ότι τα χαρακτηριστικά lang έχουν έγκυρες τιμές"
+    ],
+    "aria-prohibited-attr": [
+      "Μη επιτρεπόμενα γνωρίσματα ARIA",
+      "Αφαιρέστε τα γνωρίσματα που απαγορεύονται για τον ρόλο του στοιχείου."
+    ],
+    "summary-name": [
+      "Όνομα αναδιπλούμενης ενότητας",
+      "Δώστε στην επικεφαλίδα της ενότητας ένα όνομα που εξηγεί το περιεχόμενό της."
+    ],
+    "aria-deprecated-role": [
+      "Παρωχημένοι ρόλοι",
+      "Αντικαταστήστε τους παρωχημένους ρόλους ARIA με ρόλους που συνιστώνται σήμερα."
+    ]
+  },
+  "fr": {
+    "aria-allowed-attr": [
+      "Les éléments doivent seulement utiliser les attributs ARIA autorisés",
+      "Vérifier que les attributs ARIA sont autorisés pour le rôle d’un élément"
+    ],
+    "aria-allowed-role": [
+      "Le rôle ARIA doit être valide pour cet élément",
+      "Vérifier que l’attribut role a une valeur valide pour cet élément"
+    ],
+    "aria-command-name": [
+      "Les commandes ARIA doivent avoir un nom accessible",
+      "Vérifier que chaque \"button\", \"link\" et \"menuitem\" ARIA a un nom accessible"
+    ],
+    "aria-dialog-name": [
+      "Les nœuds ARIA \"dialog\" and \"alertdialog\" doivent avoir un nom accessible",
+      "Vérifier que chaque nœud ARIA \"dialog\" et \"alertdialog\" a un nom accessible"
+    ],
+    "aria-hidden-body": [
+      "aria-hidden='true' ne doit pas être présent sur <body>",
+      "Vérifier qu’aria-hidden='true' n’est pas présent sur le corps du document (élément body)"
+    ],
+    "aria-input-field-name": [
+      "Les champs de formulaire ARIA ont un intitulé accessible",
+      "Vérifier que chaque champ de formulaire avec ARIA est doté d’un intitulé accessible"
+    ],
+    "aria-meter-name": [
+      "Les nœuds ARIA \"meter\" doivent avoir un nom accessible",
+      "Vérifier que chaque nœud ARIA \"meter\" a un nom accessible"
+    ],
+    "aria-progressbar-name": [
+      "Les nœuds ARIA \"progressbar\" doivent avoir un nom accessible",
+      "Vérifier que chaque nœud ARIA \"progressbar\" a un nom accessible"
+    ],
+    "aria-required-attr": [
+      "Les attributs ARIA requis doivent être présents",
+      "Vérifier que les éléments avec des rôles ARIA ont les attributs ARIA requis"
+    ],
+    "aria-required-children": [
+      "Certains rôles ARIA doivent comporter des descendants directs spécifiques",
+      "Vérifier que les éléments avec un rôle ARIA comportent aussi des rôles pour les descendants directs"
+    ],
+    "aria-required-parent": [
+      "Certains rôles ARIA doivent être contenus par des parents spécifiques",
+      "Vérifier que les éléments avec un rôle ARIA requérant des rôles parents y sont contenus"
+    ],
+    "aria-roles": [
+      "Les rôles ARIA doivent se conformer aux valeurs valides",
+      "Vérifier que les éléments avec un attribut role utilisent une valeur valide"
+    ],
+    "aria-toggle-field-name": [
+      "Les champs de basculement ARIA ont un libellé accessible",
+      "Vérifier que chaque champ de basculement ARIA a un libellé accessible"
+    ],
+    "aria-tooltip-name": [
+      "Les nœuds ARIA \"tooltip\" doivent avoir un nom accessible",
+      "Vérifier que chaque nœud ARIA \"tooltip\" a un nom accessible"
+    ],
+    "aria-valid-attr-value": [
+      "Les attributs ARIA doivent comporter des valeurs valides",
+      "Vérifier que tous les attributs ARIA comportent des valeurs valides"
+    ],
+    "aria-valid-attr": [
+      "Les attributs ARIA doivent se conformer aux noms valides",
+      "Vérifier que les attributs commençant par aria- sont des attributs ARIA valides"
+    ],
+    "button-name": [
+      "Les boutons doivent avoir un texte perceptible",
+      "Vérifier que les boutons ont un texte perceptible"
+    ],
+    "definition-list": [
+      "Les éléments <dl> ne doivent contenir directement que des groupes d’éléments <dt> et <dd> correctement ordonnés, ou des éléments <script> ou <template>",
+      "Vérifier que les éléments <dl> sont correctement structurés"
+    ],
+    "dlitem": [
+      "Les éléments <dt> et <dd> doivent être contenus dans un élément <dl>",
+      "Vérifier que les éléments <dt> et <dd> sont contenus dans un élément <dl>"
+    ],
+    "document-title": [
+      "Chaque document doit avoir un élément <title> pour aider à la navigation",
+      "Vérifier que chaque document HTML contient un élément <title> non vide"
+    ],
+    "empty-heading": [
+      "Les niveaux de titre ne doivent pas être vides",
+      "Vérifier que les niveaux de titre ont un texte perceptible"
+    ],
+    "empty-table-header": [
+      "Les textes d’entêtes de tableaux ne doivent pas être vides",
+      "Vérifier que les entêtes de tableaux ont un texte perceptible"
+    ],
+    "form-field-multiple-labels": [
+      "Le champ de formulaire ne devrait pas comporter plusieurs éléments d’étiquettes",
+      "Vérifier que le champ de formulaire n’a pas plusieurs éléments d’étiquettes"
+    ],
+    "heading-order": [
+      "Les niveaux de titre doivent s’incrémenter d’un seul niveau à la fois",
+      "Vérifier que la hiérarchie des niveaux de titre est sémantiquement correcte"
+    ],
+    "html-has-lang": [
+      "L’élément <html> doit avoir un attribut lang",
+      "Vérifier que chaque document HTML a un attribut lang"
+    ],
+    "html-lang-valid": [
+      "L’élément <html> doit avoir une valeur valide pour l’attribut lang",
+      "Vérifier que l’attribut lang sur l’élément <html> a une valeur valide"
+    ],
+    "image-alt": [
+      "Les images doivent avoir une alternative textuelle",
+      "Vérifier que les éléments <img> ont une alternative textuelle, ou un rôle de type 'none' ou 'presentation'"
+    ],
+    "label": [
+      "Chaque élément de formulaire doit avoir une étiquette",
+      "Vérifier que chaque élément de formulaire a une étiquette"
+    ],
+    "landmark-banner-is-top-level": [
+      "La région banner doit être au niveau le plus haut",
+      "La région banner ne devrait pas être contenue dans une autre région"
+    ],
+    "landmark-contentinfo-is-top-level": [
+      "La région contentinfo doit être au niveau le plus haut",
+      "La région contentinfo ne devrait pas être contenue dans une autre région"
+    ],
+    "landmark-main-is-top-level": [
+      "La région main doit être au niveau le plus haut",
+      "La région main ne devrait pas être contenue dans une autre région"
+    ],
+    "landmark-no-duplicate-banner": [
+      "Le document contient au plus une région banner",
+      "Vérifier que le document n’a pas plus d’une région banner"
+    ],
+    "landmark-no-duplicate-contentinfo": [
+      "Le document contient au plus une région contentinfo",
+      "Vérifier que le document n’a pas plus d’une région contentinfo"
+    ],
+    "landmark-no-duplicate-main": [
+      "Le document ne doit pas contenir plus d’un landmark main",
+      "Vérifier que le document a tout au plus, un seul landmark main"
+    ],
+    "landmark-one-main": [
+      "La page doit contenir une région main",
+      "Vérifier qu’une navigation pointe vers le contenu principal de la page. Si la page contient des iframes, chaque iframe ne doit contenir au plus qu’une région main"
+    ],
+    "landmark-unique": [
+      "Vérifier que chaque landmark est unique",
+      "Les landmarks doivent comporter un rôle unique, ou une étiquette accessible par la combinaison de role/label/title"
+    ],
+    "link-name": [
+      "Les liens doivent avoir un texte perceptible",
+      "Vérifier que les liens ont un texte perceptible"
+    ],
+    "list": [
+      "<ul> et <ol> ne doivent contenir directement que des éléments <li>, <script> ou <template>",
+      "Vérifier que les listes sont structurées correctement"
+    ],
+    "listitem": [
+      "Les éléments <li> doivent être contenus dans un élément <ul> ou <ol>",
+      "Vérifier que les éléments <li> sont utilisés sémantiquement"
+    ],
+    "page-has-heading-one": [
+      "La page doit contenir un titre de niveau 1",
+      "Vérifier que la page, ou au moins une de ses iframes, contient un titre de niveau 1"
+    ],
+    "role-img-alt": [
+      "Les éléments avec [role='img'] ont une équivalence textuelle",
+      "Vérifier que les éléments avec [role='img'] ont une équivalence textuelle"
+    ],
+    "scope-attr-valid": [
+      "L’attribut scope doit être utilisé correctement",
+      "Vérifier que l’attribut scope est utilisé correctement dans les tableaux"
+    ],
+    "select-name": [
+      "L’élément 'select' doit avoir un nom accessible",
+      "Vérifier que l’élément 'select' a un nom accessible"
+    ],
+    "tabindex": [
+      "Aucun élément ne devrait avoir un tabindex avec une valeur supérieure à zéro",
+      "Vérifier que les valeurs de l’attribut tabindex ne sont pas supérieures à 0"
+    ],
+    "valid-lang": [
+      "L’attribut lang doit avoir une valeur valide",
+      "Vérifier que les attributs lang ont des valeurs valides"
+    ],
+    "aria-prohibited-attr": [
+      "Attributs ARIA interdits",
+      "Retirez les attributs interdits pour le rôle de l’élément."
+    ],
+    "summary-name": [
+      "Nom d’une section dépliable",
+      "Donnez à chaque section dépliable un intitulé qui en décrit le contenu."
+    ],
+    "aria-deprecated-role": [
+      "Rôles obsolètes",
+      "Remplacez les rôles ARIA obsolètes par les rôles actuellement recommandés."
+    ]
+  },
+  "ru": {
+    "aria-allowed-attr": [
+      "Элементы должны использовать только поддерживаемые ARIA атрибуты",
+      "Убедитесь, что роль элемента поддерживает его ARIA атрибуты"
+    ],
+    "aria-allowed-role": [
+      "ARIA роль должна быть подходящей для элемента",
+      "Убедитесь, что атрибут role имеет допустимое значение для элемента"
+    ],
+    "aria-command-name": [
+      "ARIA команды должны иметь доступное имя",
+      "Убедитесь, что каждая ARIA кнопка, ссылка и пункт меню имеет доступное имя"
+    ],
+    "aria-deprecated-role": [
+      "Устаревшие ARIA роли не должны использоваться",
+      "Убедитесь, что элементы не используют устаревшие роли"
+    ],
+    "aria-dialog-name": [
+      "ARIA диалоговые формы и alertdialog узлы должны иметь доступное имя",
+      "Убедитесь, что каждая ARIA диалоговая форма и alertdialog узел имеют доступное имя"
+    ],
+    "aria-hidden-body": [
+      "aria-hidden=\"true\" не должно присутствовать на теле документа",
+      "Убедитесь, что aria-hidden=\"true\" отсутствует на теле документа."
+    ],
+    "aria-input-field-name": [
+      "ARIA поля ввода должны иметь доступное имя",
+      "Убедитесь, что каждое ARIA поле ввода имеет доступное имя"
+    ],
+    "aria-meter-name": [
+      "ARIA meter узлы должны иметь доступное имя",
+      "Убедитесь, что каждый ARIA meter узел имеет доступное имя"
+    ],
+    "aria-progressbar-name": [
+      "ARIA progressbar узлы должны иметь доступное имя",
+      "Убедитесь, что каждый ARIA progressbar узел имеет доступное имя"
+    ],
+    "aria-prohibited-attr": [
+      "Элементы должны использовать только разрешенные ARIA атрибуты",
+      "Убедитесь, что ARIA атрибуты не запрещены для роли элемента"
+    ],
+    "aria-required-attr": [
+      "Необходимые ARIA атрибуты должны быть предоставлены",
+      "Убедитесь, что элементы с ARIA ролями имеют все необходимые ARIA атрибуты"
+    ],
+    "aria-required-children": [
+      "Некоторые ARIA роли должны содержать определенные дочерние роли",
+      "Убедитесь, что элементы с ARIA ролями, требующими дочерние роли, содержат их"
+    ],
+    "aria-required-parent": [
+      "Некоторые ARIA роли должны содержаться в определенных родительских ролях",
+      "Убедитесь, что элементы с ARIA ролями, требующими родительские роли, содержатся ими"
+    ],
+    "aria-roles": [
+      "ARIA роли должны соответствовать допустимым значениям",
+      "Убедитесь, что все элементы с атрибутом role используют допустимое значение"
+    ],
+    "aria-toggle-field-name": [
+      "ARIA toggle поля должны иметь доступное имя",
+      "Убедитесь, что каждое ARIA toggle поле имеет доступное имя"
+    ],
+    "aria-tooltip-name": [
+      "ARIA tooltip узлы должны иметь доступное имя",
+      "Убедитесь, что каждый ARIA tooltip узел имеет доступное имя"
+    ],
+    "aria-valid-attr-value": [
+      "ARIA атрибуты должны соответствовать допустимым значениям",
+      "Убедитесь, что все ARIA атрибуты имеют допустимые значения"
+    ],
+    "aria-valid-attr": [
+      "ARIA атрибуты должны соответствовать допустимым именам",
+      "Убедитесь, что атрибуты, начинающиеся с aria-, являются допустимыми ARIA атрибутами"
+    ],
+    "button-name": [
+      "Кнопки должны иметь различимый текст",
+      "Убедитесь, что кнопки имеют различимый текст"
+    ],
+    "definition-list": [
+      "Элементы <dl> должны содержать только группы <dt> и <dd>, <script>, <template> или <div> элементы",
+      "Убедитесь, что элементы <dl> структурированы правильно"
+    ],
+    "dlitem": [
+      "Элементы <dt> и <dd> должны быть размещены внутри <dl>",
+      "Убедитесь, что элементы <dt> и <dd> находятся внутри <dl>"
+    ],
+    "document-title": [
+      "Документы должны иметь элемент <title> для навигации",
+      "Убедитесь, что каждый HTML-документ содержит непустой элемент <title>"
+    ],
+    "empty-heading": [
+      "Заголовки не должны быть пустыми",
+      "Убедитесь, что заголовки содержат различимый текст"
+    ],
+    "empty-table-header": [
+      "Текст заголовка таблицы не должен быть пустым",
+      "Убедитесь, что заголовки таблиц содержат различимый текст"
+    ],
+    "form-field-multiple-labels": [
+      "Поле формы не должно иметь несколько элементов label",
+      "Убедитесь, что поле формы не имеет нескольких элементов label"
+    ],
+    "heading-order": [
+      "Уровни заголовков должны увеличиваться на единицу",
+      "Убедитесь, что порядок заголовков соответствует семантической структуре"
+    ],
+    "html-has-lang": [
+      "Элемент <html> должен иметь атрибут lang",
+      "Убедитесь, что каждый HTML-документ имеет атрибут lang"
+    ],
+    "html-lang-valid": [
+      "Элемент <html> должен иметь допустимое значение для атрибута lang",
+      "Убедитесь, что атрибут lang элемента <html> имеет допустимое значение"
+    ],
+    "image-alt": [
+      "Изображения должны иметь альтернативный текст",
+      "Убедитесь, что элементы <img> имеют альтернативный текст или роль \"none\" или \"presentation\""
+    ],
+    "label": [
+      "Элементы формы должны иметь метки",
+      "Убедитесь, что каждый элемент формы имеет метку"
+    ],
+    "landmark-banner-is-top-level": [
+      "Область баннера не должна быть вложена в другую область",
+      "Убедитесь, что область баннера находится на верхнем уровне"
+    ],
+    "landmark-contentinfo-is-top-level": [
+      "Область contentinfo не должна быть вложена в другую область",
+      "Убедитесь, что область contentinfo находится на верхнем уровне"
+    ],
+    "landmark-main-is-top-level": [
+      "Область main не должна быть вложена в другую область",
+      "Убедитесь, что область main находится на верхнем уровне"
+    ],
+    "landmark-no-duplicate-banner": [
+      "Документ не должен содержать более одного баннера",
+      "Убедитесь, что документ содержит не более одного баннера"
+    ],
+    "landmark-no-duplicate-contentinfo": [
+      "Документ не должен содержать более одной области contentinfo",
+      "Убедитесь, что документ содержит не более одной области contentinfo"
+    ],
+    "landmark-no-duplicate-main": [
+      "Документ не должен содержать более одной области main",
+      "Убедитесь, что документ содержит не более одной области main"
+    ],
+    "landmark-one-main": [
+      "Документ должен содержать одну основную область",
+      "Убедитесь, что документ содержит одну основную область"
+    ],
+    "landmark-unique": [
+      "Области должны иметь уникальную роль или комбинацию роли/метки/названия (т.е. доступное имя)",
+      "Убедитесь, что области уникальны"
+    ],
+    "link-name": [
+      "Ссылки должны содержать различимый текст",
+      "Убедитесь, что ссылки содержат различимый текст"
+    ],
+    "list": [
+      "Элементы <ul> и <ol> должны содержать только элементы <li>, <script> или <template>",
+      "Убедитесь, что списки структурированы правильно"
+    ],
+    "listitem": [
+      "Элементы <li> должны быть вложены в <ul> или <ol>",
+      "Убедитесь, что элементы <li> используются семантически правильно"
+    ],
+    "page-has-heading-one": [
+      "Страница должна содержать заголовок первого уровня",
+      "Убедитесь, что страница или хотя бы один из ее фреймов содержит заголовок первого уровня"
+    ],
+    "role-img-alt": [
+      "Элементы с ролью [role=\"img\"] должны иметь альтернативный текст",
+      "Убедитесь, что элементы с ролью [role=\"img\"] имеют альтернативный текст"
+    ],
+    "scope-attr-valid": [
+      "Атрибут scope должен использоваться правильно",
+      "Убедитесь, что атрибут scope используется правильно в таблицах"
+    ],
+    "select-name": [
+      "Элемент select должен иметь доступное имя",
+      "Убедитесь, что элемент select имеет доступное имя"
+    ],
+    "summary-name": [
+      "Элементы summary должны содержать различимый текст",
+      "Убедитесь, что элементы summary содержат различимый текст"
+    ],
+    "tabindex": [
+      "Элементы не должны иметь tabindex больше нуля",
+      "Убедитесь, что значения атрибута tabindex не превышают 0"
+    ],
+    "valid-lang": [
+      "Атрибут lang должен иметь допустимое значение",
+      "Убедитесь, что атрибуты lang имеют допустимые значения"
+    ]
+  },
+  "zh": {
+    "aria-allowed-attr": [
+      "元素仅能使用受支持的 ARIA 属性",
+      "确保元素的角色支持其 ARIA 属性"
+    ],
+    "aria-allowed-role": [
+      "ARIA 角色应该符合元素",
+      "确保 role 属性值符合所属元素"
+    ],
+    "aria-command-name": [
+      "ARIA 指令必须有一个可访问名称",
+      "确保每个 ARIA 按钮、链接和菜单项都有可访问名称"
+    ],
+    "aria-deprecated-role": [
+      "不得使用已弃用的 ARIA 角色",
+      "确保页面元素不使用已弃用的角色"
+    ],
+    "aria-dialog-name": [
+      "ARIA 对话框和警示框节点应当有可访问的名称",
+      "确保每个 ARIA 对话框和警示框节点都有可访问的名称"
+    ],
+    "aria-hidden-body": [
+      "<body> 上不得存在 aria-hidden=\"true\"",
+      "确保 <body> 不存在 aria-hidden=\"true\""
+    ],
+    "aria-input-field-name": [
+      "ARIA 输入字段必须有可访问的名称",
+      "确保每个 ARIA 输入字段都有可访问的名称"
+    ],
+    "aria-meter-name": [
+      "ARIA 计量器节点必须有可访问的名称",
+      "确保每个 ARIA 计量器节点都有可访问的名称"
+    ],
+    "aria-progressbar-name": [
+      "ARIA 进度条节点必须有可访问的名称",
+      "确保每个 ARIA 进度条节点都有可访问的名称"
+    ],
+    "aria-prohibited-attr": [
+      "元素只能使用允许的 ARIA 属性",
+      "确保 ARIA 属性没有被禁止用于某元素的角色"
+    ],
+    "aria-required-attr": [
+      "必须提供必需的 ARIA 属性",
+      "确保拥有 ARIA 角色的元素包含了所有必需的 ARIA 属性"
+    ],
+    "aria-required-children": [
+      "某些 ARIA 角色必须包含特定的子元素",
+      "如果元素的ARIA角色需要子角色，确保该元素包含这些子元素"
+    ],
+    "aria-required-parent": [
+      "某些 ARIA 角色必须被特定的父元素包含",
+      "如果元素的ARIA角色需要父角色，确保该元素被这些父元素包含"
+    ],
+    "aria-roles": [
+      "使用的 ARIA 角色属性值必须有效",
+      "确保所有元素包含的 role 属性值都是有效的"
+    ],
+    "aria-toggle-field-name": [
+      "ARIA 切换字段必须有可访问名称",
+      "确保每个 ARIA 切换字段都有可访问的名称"
+    ],
+    "aria-tooltip-name": [
+      "ARIA 工具提示节点必须有一个可访问名称",
+      "确保每个 ARIA 工具提示节点都有一个可访问名称"
+    ],
+    "aria-valid-attr-value": [
+      "ARIA 属性值必须有效",
+      "确保所有 ARIA 属性值都是有效的"
+    ],
+    "aria-valid-attr": [
+      "ARIA 属性名称必须有效",
+      "确保以 aria- 开头的属性是有效的 ARIA 属性"
+    ],
+    "button-name": [
+      "按钮必须有可辨识的文本",
+      "确保按钮有可辨识的文本"
+    ],
+    "definition-list": [
+      "<dl> 元素必须只直接包含按正确顺序排列的 <dt> 和 <dd> 组、<script>、<template> 或 <div> 元素",
+      "确保 <dl> 元素结构正确"
+    ],
+    "dlitem": [
+      "<dt> 和 <dd> 元素必须被 <dl> 包含",
+      "确保 <dt> 和 <dd> 元素被 <dl> 包含"
+    ],
+    "document-title": [
+      "页面必须有 <title> 元素以帮助导航",
+      "确保每个 HTML 页面包含一个非空的 <title> 元素"
+    ],
+    "empty-heading": [
+      "标题不应该为空",
+      "确保标题有可辨识的文本"
+    ],
+    "empty-table-header": [
+      "表格标题文本不应该为空",
+      "确保表格标题有可辨识的文本"
+    ],
+    "form-field-multiple-labels": [
+      "表单字段不得有多个标签元素",
+      "确保表单字段没有多个标签元素"
+    ],
+    "heading-order": [
+      "标题级别只应递增一",
+      "确保标题的顺序在语义上是正确的"
+    ],
+    "html-has-lang": [
+      "<html> 元素必须有一个 lang 属性",
+      "确保每个 HTML 页面有 lang 属性"
+    ],
+    "html-lang-valid": [
+      "<html> 元素的 lang 属性必须有一个有效值",
+      "确保 <html> 元素的 lang 属性包含有效值"
+    ],
+    "image-alt": [
+      "图像必须有替代文本",
+      "确保 <img> 元素有替代文本或 role 属性为 \"none\" 或 \"presentation\""
+    ],
+    "label": [
+      "表单元素必须有标签",
+      "确保每个表单元素都有标签"
+    ],
+    "landmark-banner-is-top-level": [
+      "Banner landmark 不应该包含在另一个landmark中",
+      "确保 banner landmark 位于顶层"
+    ],
+    "landmark-contentinfo-is-top-level": [
+      "Contentinfo landmark 不应该包含在另一个 landmark 中",
+      "确保 contentinfo landmark 位于顶层"
+    ],
+    "landmark-main-is-top-level": [
+      "主要 landmark 不应该包含在另一个 landmark 中",
+      "确保主要 landmark 位于顶层"
+    ],
+    "landmark-no-duplicate-banner": [
+      "页面不应有多于一个 banner landmark",
+      "确保页面最多只有一个 banner landmark"
+    ],
+    "landmark-no-duplicate-contentinfo": [
+      "页面不应有多于一个 contentinfo landmark",
+      "确保页面最多有一个 contentinfo landmark"
+    ],
+    "landmark-no-duplicate-main": [
+      "页面不应有多于一个主要 landmark",
+      "确保页面最多有一个主要 landmark"
+    ],
+    "landmark-one-main": [
+      "页面应有一个主要 landmark",
+      "确保页面有一个主要 landmark"
+    ],
+    "landmark-unique": [
+      "确保 landmark 是唯一的",
+      "landmark 应有唯一的角色或角色/标签/标题（即可访问名称）组合"
+    ],
+    "link-name": [
+      "链接必须有可辨识的文本",
+      "确保链接有可辨识的文本"
+    ],
+    "list": [
+      "<ul> 和 <ol> 只能直接包含 <li>、<script> 或 <template> 元素",
+      "确保列表结构正确"
+    ],
+    "listitem": [
+      "<li> 元素必须包含在 <ul> 或 <ol> 中",
+      "确保 <li> 元素的使用有语义性"
+    ],
+    "page-has-heading-one": [
+      "页面应包含一个一级标题",
+      "确保页面或至少其中一个框架包含一个一级标题"
+    ],
+    "role-img-alt": [
+      "[role=\"img\"] 元素必须有一个替代文本",
+      "确保 [role=\"img\"] 元素有替代文本"
+    ],
+    "scope-attr-valid": [
+      "scope 属性应正确使用",
+      "确保表格中正确使用 scope 属性"
+    ],
+    "select-name": [
+      "select 元素必须有一个可访问的名称",
+      "确保 select 元素有一个可访问的名称"
+    ],
+    "tabindex": [
+      "元素的 tabindex 不应大于零",
+      "确保 tabindex 属性值不大于0"
+    ],
+    "valid-lang": [
+      "lang 属性值必须有效",
+      "确保 lang 属性值有效"
+    ],
+    "summary-name": [
+      "可展开区域的名称",
+      "为可展开区域设置能够说明其内容的标题。"
+    ]
+  },
+  "az": {
+    "aria-allowed-attr": [
+      "İcazəli ARIA atributları",
+      "Elementin roluna uyğun ARIA atributlarından istifadə edin."
+    ],
+    "aria-allowed-role": [
+      "Elementin rolu",
+      "Elementin növünə və işinə uyğun rol seçin."
+    ],
+    "aria-command-name": [
+      "Əmrlərin adları",
+      "ARIA düymələrinə, keçidlərinə və menyu bəndlərinə məqsədlərini bildirən ad verin."
+    ],
+    "aria-deprecated-role": [
+      "Köhnəlmiş rollar",
+      "Köhnəlmiş ARIA rollarını hazırda tövsiyə olunan rollarla əvəz edin."
+    ],
+    "aria-dialog-name": [
+      "Dialoq pəncərəsinin adı",
+      "Dialoqun məqsədini izah edən əlçatan ad verin."
+    ],
+    "aria-hidden-body": [
+      "Səhifə məzmununun görünməsi",
+      "Səhifənin bütün məzmununu ekran oxuyucularından gizlədən aria-hidden dəyərini çıxarın."
+    ],
+    "aria-input-field-name": [
+      "Daxiletmə sahəsinin adı",
+      "ARIA sahələrinin adında hansı məlumatın istəndiyini göstərin."
+    ],
+    "aria-meter-name": [
+      "Ölçü göstəricisinin adı",
+      "Göstəricinin nəyi ölçdüyünü adında izah edin."
+    ],
+    "aria-progressbar-name": [
+      "İrəliləyiş göstəricisinin adı",
+      "Göstəricinin hansı prosesə aid olduğunu bildirin."
+    ],
+    "aria-prohibited-attr": [
+      "Qadağan olunmuş atributlar",
+      "Elementin ARIA rolunda qadağan olan atributları çıxarın."
+    ],
+    "aria-required-attr": [
+      "Tələb olunan atributlar",
+      "Elementin ARIA rolu üçün zəruri atributları əlavə edin."
+    ],
+    "aria-required-children": [
+      "Alt elementlər",
+      "ARIA komponentinə rolun tələb etdiyi alt elementləri əlavə edin."
+    ],
+    "aria-required-parent": [
+      "Üst element",
+      "Elementi onun roluna uyğun üst elementin daxilində yerləşdirin."
+    ],
+    "aria-roles": [
+      "Rol adları",
+      "role atributuna etibarlı bir ARIA rolu yazın."
+    ],
+    "aria-toggle-field-name": [
+      "Seçim vasitələrinin adları",
+      "Açarın və ya seçim xanasının nəyi dəyişdirdiyini adında bildirin."
+    ],
+    "aria-tooltip-name": [
+      "İpucunun adı",
+      "İpucuna ekran oxuyucusunun oxuya bildiyi ad verin."
+    ],
+    "aria-valid-attr-value": [
+      "ARIA dəyərləri",
+      "ARIA atributlarının dəyərlərini və istinadlarını yoxlayın."
+    ],
+    "aria-valid-attr": [
+      "ARIA atribut adları",
+      "aria- ilə başlayan atributların düzgün yazıldığını yoxlayın."
+    ],
+    "button-name": [
+      "Düymələrin adları",
+      "Hər düyməyə yerinə yetirdiyi əməli bildirmək üçün mətn və ya əlçatan ad verin."
+    ],
+    "definition-list": [
+      "Tərif siyahısının quruluşu",
+      "Terminləri və izahları uyğun HTML elementləri ilə qruplaşdırın."
+    ],
+    "dlitem": [
+      "Termin və təriflər",
+      "Termin və tərif elementlərini tərif siyahısında yerləşdirin."
+    ],
+    "document-title": [
+      "Səhifə başlığı",
+      "Brauzer vərəqinə səhifənin məqsədini bildirən qısa başlıq verin."
+    ],
+    "empty-heading": [
+      "Boş başlıqlar",
+      "Hər başlığa bölmənin mövzusunu bildirən mətn əlavə edin."
+    ],
+    "empty-table-header": [
+      "Boş cədvəl başlıqları",
+      "Başlıq xanasında sətir və ya sütunun məzmununu izah edin."
+    ],
+    "form-field-multiple-labels": [
+      "Bir sahənin bir neçə etiketi",
+      "Eyni sahəyə bağlı etiketlərin birlikdə anlaşılan ad yaratdığını yoxlayın."
+    ],
+    "heading-order": [
+      "Başlıq ardıcıllığı",
+      "Alt bölməyə keçəndə başlıq səviyyələrini ötürməyin."
+    ],
+    "html-has-lang": [
+      "Əsas dil",
+      "html elementində lang atributu ilə səhifənin əsas dilini bildirin."
+    ],
+    "html-lang-valid": [
+      "Əsas dilin kodu",
+      "Səhifənin əsas dili üçün etibarlı dil kodu yazın."
+    ],
+    "image-alt": [
+      "Şəkillərin mətn qarşılığı",
+      "Məlumat verən şəkli təsvir edin. Bəzək üçün işlədilən şəklə boş alt atributu verin."
+    ],
+    "label": [
+      "Forma etiketləri",
+      "Hər forma sahəsinə məqsədini izah edən və ekran oxuyucusunun oxuya bildiyi etiket verin."
+    ],
+    "landmark-banner-is-top-level": [
+      "Üst hissənin yeri",
+      "Səhifənin ümumi üst hissəsini başqa səhifə sahəsinin daxilində yerləşdirməyin."
+    ],
+    "landmark-contentinfo-is-top-level": [
+      "Alt hissənin yeri",
+      "Səhifənin ümumi alt hissəsini yuxarı səviyyəli sahədə yerləşdirin."
+    ],
+    "landmark-main-is-top-level": [
+      "Əsas məzmunun yeri",
+      "Əsas məzmunu başqa bir işarələnmiş səhifə sahəsinə daxil etməyin."
+    ],
+    "landmark-no-duplicate-banner": [
+      "Üst hissələrin sayı",
+      "Bütün səhifəyə aid bir üst hissə saxlayın."
+    ],
+    "landmark-no-duplicate-contentinfo": [
+      "Alt hissələrin sayı",
+      "Bütün səhifəyə aid bir alt hissə saxlayın."
+    ],
+    "landmark-no-duplicate-main": [
+      "Əsas sahələrin sayı",
+      "Əsas məzmun üçün bir sahə işarələyin."
+    ],
+    "landmark-one-main": [
+      "Əsas məzmun sahəsi",
+      "Səhifənin əsas məzmununu ayrıca əsas sahə kimi işarələyin."
+    ],
+    "landmark-unique": [
+      "Sahələrin adları",
+      "Eyni növdə bir neçə sahə varsa, hər birinə fərqləndirici ad verin."
+    ],
+    "link-name": [
+      "Keçidlərin adları",
+      "Hər keçidə hara apardığını bildirən mətn və ya əlçatan ad verin."
+    ],
+    "list": [
+      "Siyahı quruluşu",
+      "Siyahının elementlərini uyğun HTML teqləri ilə işarələyin."
+    ],
+    "listitem": [
+      "Siyahı elementləri",
+      "Siyahı elementlərini sıralı və ya sırasız siyahının içində yerləşdirin."
+    ],
+    "page-has-heading-one": [
+      "Əsas başlıq",
+      "Səhifənin mövzusunu bildirən birinci səviyyəli başlıq əlavə edin."
+    ],
+    "role-img-alt": [
+      "Şəkil rolunun təsviri",
+      "Şəkil rolu verilmiş element üçün mətn qarşılığı yazın."
+    ],
+    "scope-attr-valid": [
+      "Cədvəl başlıqlarının əhatəsi",
+      "scope atributunu uyğun cədvəl başlığında etibarlı dəyərlə yazın."
+    ],
+    "select-name": [
+      "Seçim siyahısının adı",
+      "Siyahıya nə seçilməli olduğunu bildirən etiket əlavə edin."
+    ],
+    "summary-name": [
+      "Açılan bölmənin başlığı",
+      "Bölmənin başlığında daxilindəki məzmunu izah edin."
+    ],
+    "tabindex": [
+      "Klaviatura sırası",
+      "Fokusun səhifə quruluşunu izləməsi üçün sıfırdan böyük tabindex dəyərlərini yoxlayın."
+    ],
+    "valid-lang": [
+      "Mətndə dil kodları",
+      "Fərqli dildə olan bölmələr üçün düzgün lang dəyəri yazın."
+    ]
+  },
+  "tk": {
+    "aria-allowed-attr": [
+      "ARIA atributlary",
+      "Elementiň ornuna laýyk gelýän ARIA atributlaryny ulanyň."
+    ],
+    "aria-allowed-role": [
+      "Elementiň orny",
+      "Elementiň görnüşine we ýerine ýetirýän işine laýyk orny saýlaň."
+    ],
+    "aria-command-name": [
+      "Buýruklaryň atlary",
+      "ARIA düwmelerine, baglanyşyklaryna we menýu bentlerine maksadyny düşündirýän at beriň."
+    ],
+    "aria-deprecated-role": [
+      "Könelişen orunlar",
+      "Könelişen ARIA orunlarynyň ýerine häzirki wagtda maslahat berilýän orunlary ulanyň."
+    ],
+    "aria-dialog-name": [
+      "Gepleşik penjiresiniň ady",
+      "Penjiräniň maksadyny görkezýän elýeterli at beriň."
+    ],
+    "aria-hidden-body": [
+      "Sahypanyň mazmunynyň görünmegi",
+      "Tutuş mazmuny ekran okaýjydan gizleýän aria-hidden bahasyny aýyryň."
+    ],
+    "aria-input-field-name": [
+      "Giriş meýdanynyň ady",
+      "ARIA giriş meýdanynyň adynda haýsy maglumatyň gerekdigini düşündiriň."
+    ],
+    "aria-meter-name": [
+      "Ölçeg görkezijisiniň ady",
+      "Görkezijiniň nämäni ölçeýändigini adynda ýazyň."
+    ],
+    "aria-progressbar-name": [
+      "Öňe gidiş görkezijisiniň ady",
+      "Görkezijiniň haýsy işiň gidişini görkezýändigini düşündiriň."
+    ],
+    "aria-prohibited-attr": [
+      "Gadagan atributlar",
+      "Elementiň ARIA ornunda rugsat berilmeýän atributlary aýyryň."
+    ],
+    "aria-required-attr": [
+      "Hökmany atributlar",
+      "ARIA orny üçin zerur atributlary goşuň."
+    ],
+    "aria-required-children": [
+      "Aşaky elementler",
+      "ARIA düzümine bu ornuň talap edýän aşaky elementlerini goşuň."
+    ],
+    "aria-required-parent": [
+      "Ýokarky element",
+      "Elementi onuň ornuna laýyk gelýän ýokarky elementiň içinde ýerleşdiriň."
+    ],
+    "aria-roles": [
+      "Orunlaryň atlary",
+      "role atributynda dogry ARIA ornuny ulanyň."
+    ],
+    "aria-toggle-field-name": [
+      "Saýlaw düwmeleriniň atlary",
+      "Öçürip-ýakyjynyň ýa-da bellik gutusynyň nämäni üýtgedýändigini düşündiriň."
+    ],
+    "aria-tooltip-name": [
+      "Düşündirişiň ady",
+      "Gysga düşündirişe ekran okaýjynyň okap biljek adyny beriň."
+    ],
+    "aria-valid-attr-value": [
+      "ARIA bahalary",
+      "ARIA atributlarynyň bahalaryny we elementlere salgylanmalaryny barlaň."
+    ],
+    "aria-valid-attr": [
+      "ARIA atributlarynyň atlary",
+      "aria- bilen başlanýan atributlaryň dogry ýazylanyny barlaň."
+    ],
+    "button-name": [
+      "Düwmeleriň atlary",
+      "Her düwmä ýerine ýetirýän işini düşündirýän ýazgy ýa-da elýeterli at beriň."
+    ],
+    "definition-list": [
+      "Kesgitlemeler sanawynyň gurluşy",
+      "Adalgalary we düşündirişleri degişli HTML elementleri bilen toparlaň."
+    ],
+    "dlitem": [
+      "Adalgalar we kesgitlemeler",
+      "Adalga we kesgitleme elementlerini kesgitlemeler sanawynda ýerleşdiriň."
+    ],
+    "document-title": [
+      "Sahypanyň ady",
+      "Brauzer goýmasyna sahypanyň maksadyny düşündirýän gysga at beriň."
+    ],
+    "empty-heading": [
+      "Boş sözbaşylar",
+      "Her sözbaşa bölümiň temasyny düşündirýän tekst ýazyň."
+    ],
+    "empty-table-header": [
+      "Tablisanyň boş sözbaşylary",
+      "Sözbaşy öýjüginde setiriň ýa-da sütüniň mazmunyny düşündiriň."
+    ],
+    "form-field-multiple-labels": [
+      "Bir meýdanyň birnäçe belligi",
+      "Bir meýdana bagly bellikleriň bilelikde düşnükli at berýändigini barlaň."
+    ],
+    "heading-order": [
+      "Sözbaşylaryň tertibi",
+      "Aşaky bölüme geçilende sözbaşylaryň derejelerinden böküp geçmäň."
+    ],
+    "html-has-lang": [
+      "Esasy dil",
+      "html elementiniň lang atributynda sahypanyň esasy dilini görkeziň."
+    ],
+    "html-lang-valid": [
+      "Esasy diliň kody",
+      "Sahypanyň esasy dili üçin dogry dil koduny ulanyň."
+    ],
+    "image-alt": [
+      "Suratlaryň tekst beýany",
+      "Maglumat berýän suraty düşündiriň. Diňe bezeg üçin ulanylýan surata boş alt atributyny beriň."
+    ],
+    "label": [
+      "Forma bellikleri",
+      "Her meýdana maksadyny düşündirýän we ekran okaýjy bilen okalýan bellik beriň."
+    ],
+    "landmark-banner-is-top-level": [
+      "Ýokarky bölegiň ýerleşişi",
+      "Sahypanyň umumy ýokarky bölegini başga sebitiň içinde ýerleşdirmäň."
+    ],
+    "landmark-contentinfo-is-top-level": [
+      "Aşaky bölegiň ýerleşişi",
+      "Tutuş sahypa degişli aşaky bölegi ýokarky derejede ýerleşdiriň."
+    ],
+    "landmark-main-is-top-level": [
+      "Esasy mazmunyň ýerleşişi",
+      "Esasy mazmuny sahypanyň başga bir bellenen sebitiniň içinde ýerleşdirmäň."
+    ],
+    "landmark-no-duplicate-banner": [
+      "Ýokarky bölekleriň sany",
+      "Tutuş sahypa degişli diňe bir ýokarky bölek ulanyň."
+    ],
+    "landmark-no-duplicate-contentinfo": [
+      "Aşaky bölekleriň sany",
+      "Tutuş sahypa degişli diňe bir aşaky bölek ulanyň."
+    ],
+    "landmark-no-duplicate-main": [
+      "Esasy sebitleriň sany",
+      "Esasy mazmun üçin ýekeje sebit belläň."
+    ],
+    "landmark-one-main": [
+      "Esasy mazmun sebiti",
+      "Sahypanyň esasy mazmunyny esasy sebit hökmünde belläň."
+    ],
+    "landmark-unique": [
+      "Sebitleriň atlary",
+      "Birmeňzeş görnüşli sebitleriň hersine tapawutly at beriň."
+    ],
+    "link-name": [
+      "Baglanyşyklaryň atlary",
+      "Her baglanyşyga nirä eltýändigini aýdýan tekst ýa-da elýeterli at beriň."
+    ],
+    "list": [
+      "Sanawyň gurluşy",
+      "Sanawdaky bentleri degişli HTML belgileri bilen belläň."
+    ],
+    "listitem": [
+      "Sanawyň bentleri",
+      "Bentleri tertipli ýa-da tertipsiz sanawyň içinde ýerleşdiriň."
+    ],
+    "page-has-heading-one": [
+      "Baş sözbaşy",
+      "Sahypanyň mowzugyny görkezýän birinji derejeli sözbaşy goşuň."
+    ],
+    "role-img-alt": [
+      "Surat ornunyň beýany",
+      "Surat ornundaky elemente berýän maglumatyny düşündirýän tekst ýazyň."
+    ],
+    "scope-attr-valid": [
+      "Tablisa sözbaşylarynyň çägi",
+      "scope atributyny degişli tablisa sözbaşysynda dogry baha bilen ulanyň."
+    ],
+    "select-name": [
+      "Saýlaw sanawynyň ady",
+      "Sanawa haýsy saýlawyň edilmelidigini görkezýän bellik goşuň."
+    ],
+    "summary-name": [
+      "Açylýan bölümiň sözbaşysy",
+      "Bölümiň sözbaşysynda onuň içinde näme bardygyny düşündiriň."
+    ],
+    "tabindex": [
+      "Klawiatura tertibi",
+      "Fokusyň sahypanyň gurluşyny yzarlamagy üçin noldan uly tabindex bahalaryny barlaň."
+    ],
+    "valid-lang": [
+      "Mazmundaky dil kodlary",
+      "Başga dilde ýazylan bölümlerde dogry lang bahasyny ulanyň."
+    ]
+  },
+  "fa": {
+    "aria-allowed-attr": [
+      "ویژگی‌های مجاز ARIA",
+      "از ویژگی‌های ARIA سازگار با نقش عنصر استفاده کنید."
+    ],
+    "aria-allowed-role": [
+      "نقش مناسب عنصر",
+      "نقشی را انتخاب کنید که با نوع و کارکرد عنصر سازگار باشد."
+    ],
+    "aria-command-name": [
+      "نام کنترل‌ها",
+      "برای دکمه‌ها، پیوندها و گزینه‌های منوی ARIA نامی در نظر بگیرید که کارشان را توضیح دهد."
+    ],
+    "aria-deprecated-role": [
+      "نقش‌های منسوخ",
+      "نقش‌های منسوخ ARIA را با نقش‌های توصیه‌شده جایگزین کنید."
+    ],
+    "aria-dialog-name": [
+      "نام پنجرهٔ گفت‌وگو",
+      "به پنجرهٔ گفت‌وگو نامی قابل خواندن با صفحه‌خوان بدهید که هدف آن را توضیح دهد."
+    ],
+    "aria-hidden-body": [
+      "دسترسی به بدنهٔ صفحه",
+      "ویژگی aria-hidden را که کل بدنهٔ صفحه را از صفحه‌خوان پنهان می‌کند حذف کنید."
+    ],
+    "aria-input-field-name": [
+      "نام فیلدهای ورودی",
+      "در نام فیلدهای ARIA مشخص کنید چه اطلاعاتی خواسته شده است."
+    ],
+    "aria-meter-name": [
+      "نام شاخص اندازه‌گیری",
+      "در نام شاخص بنویسید که چه چیزی را اندازه می‌گیرد."
+    ],
+    "aria-progressbar-name": [
+      "نام نوار پیشرفت",
+      "نام نوار پیشرفت باید مشخص کند که کدام فرایند در حال انجام است."
+    ],
+    "aria-prohibited-attr": [
+      "ویژگی‌های ممنوع",
+      "ویژگی‌هایی را که برای نقش ARIA عنصر ممنوع هستند حذف کنید."
+    ],
+    "aria-required-attr": [
+      "ویژگی‌های ضروری",
+      "ویژگی‌های لازم برای نقش ARIA عنصر را اضافه کنید."
+    ],
+    "aria-required-children": [
+      "عناصر فرزند",
+      "عناصر فرزند مورد نیاز نقش ARIA را درون مؤلفه قرار دهید."
+    ],
+    "aria-required-parent": [
+      "عنصر والد",
+      "عنصر را درون والدی با نقش مناسب قرار دهید."
+    ],
+    "aria-roles": [
+      "نام نقش‌ها",
+      "در ویژگی role از یک نقش معتبر ARIA استفاده کنید."
+    ],
+    "aria-toggle-field-name": [
+      "نام کنترل‌های انتخاب",
+      "نام کلید یا کادر انتخاب باید مشخص کند که چه چیزی را تغییر می‌دهد."
+    ],
+    "aria-tooltip-name": [
+      "نام راهنما",
+      "برای راهنمای شناور نامی قرار دهید که با صفحه‌خوان قابل خواندن باشد."
+    ],
+    "aria-valid-attr-value": [
+      "مقادیر ARIA",
+      "مقادیر ویژگی‌های ARIA و ارجاع‌های آن‌ها به عناصر را بررسی کنید."
+    ],
+    "aria-valid-attr": [
+      "نام ویژگی‌های ARIA",
+      "املای ویژگی‌هایی را که با ‎aria-‎ شروع می‌شوند بررسی کنید."
+    ],
+    "button-name": [
+      "نام دکمه‌ها",
+      "برای هر دکمه متن یا نامی قابل خواندن با صفحه‌خوان قرار دهید که کار دکمه را توضیح دهد."
+    ],
+    "definition-list": [
+      "ساختار فهرست توضیحات",
+      "اصطلاح‌ها و توضیح‌ها را با عناصر مناسب HTML گروه‌بندی کنید."
+    ],
+    "dlitem": [
+      "اصطلاح و توضیح",
+      "عناصر اصطلاح و توضیح را داخل فهرست توضیحات قرار دهید."
+    ],
+    "document-title": [
+      "عنوان صفحه",
+      "برای زبانهٔ مرورگر عنوان کوتاهی انتخاب کنید که هدف صفحه را بیان کند."
+    ],
+    "empty-heading": [
+      "عنوان‌های خالی",
+      "برای هر عنوان متنی بنویسید که موضوع بخش را معرفی کند."
+    ],
+    "empty-table-header": [
+      "سرستون‌های خالی",
+      "در هر سلول عنوان، موضوع ردیف یا ستون مربوط را مشخص کنید."
+    ],
+    "form-field-multiple-labels": [
+      "چند برچسب برای یک فیلد",
+      "بررسی کنید که برچسب‌های متصل به یک فیلد با هم نام قابل فهمی بسازند."
+    ],
+    "heading-order": [
+      "ترتیب عنوان‌ها",
+      "هنگام شروع یک زیربخش، سطحی از عنوان‌ها را جا نیندازید."
+    ],
+    "html-has-lang": [
+      "زبان اصلی",
+      "زبان اصلی صفحه را در ویژگی lang عنصر html بنویسید."
+    ],
+    "html-lang-valid": [
+      "کد زبان اصلی",
+      "برای زبان اصلی صفحه از کد زبانی معتبر استفاده کنید."
+    ],
+    "image-alt": [
+      "متن جایگزین تصاویر",
+      "برای تصویر اطلاع‌رسان توضیح بنویسید. برای تصویر کاملاً تزئینی از ویژگی alt خالی استفاده کنید."
+    ],
+    "label": [
+      "برچسب‌های فرم",
+      "به هر فیلد برچسبی بدهید که کاربردش را توضیح دهد و صفحه‌خوان آن را بخواند."
+    ],
+    "landmark-banner-is-top-level": [
+      "جایگاه سربرگ",
+      "سربرگ عمومی صفحه را داخل ناحیهٔ دیگری قرار ندهید."
+    ],
+    "landmark-contentinfo-is-top-level": [
+      "جایگاه پابرگ",
+      "پابرگ مربوط به کل صفحه را در سطح بالای ساختار قرار دهید."
+    ],
+    "landmark-main-is-top-level": [
+      "جایگاه محتوای اصلی",
+      "محتوای اصلی را داخل ناحیهٔ نشانه‌گذاری‌شدهٔ دیگری قرار ندهید."
+    ],
+    "landmark-no-duplicate-banner": [
+      "تعداد سربرگ‌ها",
+      "برای کل صفحه یک ناحیهٔ سربرگ داشته باشید."
+    ],
+    "landmark-no-duplicate-contentinfo": [
+      "تعداد پابرگ‌ها",
+      "برای کل صفحه یک ناحیهٔ پابرگ داشته باشید."
+    ],
+    "landmark-no-duplicate-main": [
+      "تعداد ناحیه‌های اصلی",
+      "تنها یک ناحیه را به‌عنوان محتوای اصلی علامت‌گذاری کنید."
+    ],
+    "landmark-one-main": [
+      "ناحیهٔ محتوای اصلی",
+      "محتوای اصلی صفحه را با یک ناحیهٔ اصلی مشخص کنید."
+    ],
+    "landmark-unique": [
+      "نام ناحیه‌ها",
+      "به چند ناحیهٔ هم‌نوع نام‌هایی بدهید که آن‌ها را از هم متمایز کند."
+    ],
+    "link-name": [
+      "نام پیوندها",
+      "برای هر پیوند متن یا نامی دسترس‌پذیر بنویسید که مقصد آن را مشخص کند."
+    ],
+    "list": [
+      "ساختار فهرست",
+      "موارد فهرست را با عناصر مناسب HTML علامت‌گذاری کنید."
+    ],
+    "listitem": [
+      "موارد فهرست",
+      "موارد را درون یک فهرست مرتب یا نامرتب قرار دهید."
+    ],
+    "page-has-heading-one": [
+      "عنوان اصلی",
+      "یک عنوان سطح اول برای معرفی موضوع صفحه اضافه کنید."
+    ],
+    "role-img-alt": [
+      "توضیح نقش تصویر",
+      "برای عنصری با نقش تصویر، معادل متنی بنویسید."
+    ],
+    "scope-attr-valid": [
+      "دامنهٔ سرستون‌ها",
+      "ویژگی scope را روی عنوان مناسب جدول و با مقداری معتبر قرار دهید."
+    ],
+    "select-name": [
+      "نام فهرست انتخاب",
+      "به فهرست برچسبی بدهید که مشخص کند چه چیزی باید انتخاب شود."
+    ],
+    "summary-name": [
+      "عنوان بخش بازشونده",
+      "عنوان بخش بازشونده باید محتوای آن را معرفی کند."
+    ],
+    "tabindex": [
+      "ترتیب حرکت با صفحه‌کلید",
+      "مقادیر tabindex بزرگ‌تر از صفر را بررسی کنید تا حرکت با صفحه‌کلید با ساختار صفحه هماهنگ باشد."
+    ],
+    "valid-lang": [
+      "کدهای زبان در متن",
+      "در بخش‌های نوشته‌شده به زبانی دیگر از مقدار معتبر lang استفاده کنید."
+    ]
+  },
+  "ar": {
+    "aria-allowed-attr": [
+      "سمات ARIA المسموح بها",
+      "استخدم سمات ARIA التي يدعمها دور العنصر."
+    ],
+    "aria-allowed-role": [
+      "الدور المناسب للعنصر",
+      "اختر دورًا يناسب نوع العنصر ووظيفته."
+    ],
+    "aria-command-name": [
+      "أسماء عناصر الأوامر",
+      "أعطِ أزرار ARIA وروابطها وبنود قوائمها أسماء تشرح وظائفها."
+    ],
+    "aria-deprecated-role": [
+      "الأدوار المهجورة",
+      "استبدل أدوار ARIA المهجورة بأدوار موصى بها حاليًا."
+    ],
+    "aria-dialog-name": [
+      "اسم مربع الحوار",
+      "أعطِ مربع الحوار اسمًا يشرح الغرض منه ويمكن لقارئ الشاشة قراءته."
+    ],
+    "aria-hidden-body": [
+      "إتاحة محتوى الصفحة",
+      "أزل قيمة aria-hidden التي تخفي محتوى الصفحة كله عن قارئ الشاشة."
+    ],
+    "aria-input-field-name": [
+      "أسماء حقول الإدخال",
+      "حدّد في اسم كل حقل ARIA المعلومات المطلوبة من المستخدم."
+    ],
+    "aria-meter-name": [
+      "اسم مؤشر القياس",
+      "وضّح في اسم المؤشر ما الذي يقيسه."
+    ],
+    "aria-progressbar-name": [
+      "اسم شريط التقدم",
+      "بيّن في اسم الشريط أي عملية يتابع تقدمها."
+    ],
+    "aria-prohibited-attr": [
+      "السمات المحظورة",
+      "أزل السمات المحظورة في دور ARIA الخاص بالعنصر."
+    ],
+    "aria-required-attr": [
+      "السمات المطلوبة",
+      "أضف السمات اللازمة لدور ARIA الخاص بالعنصر."
+    ],
+    "aria-required-children": [
+      "العناصر التابعة",
+      "ضع داخل مكوّن ARIA العناصر التابعة التي يتطلبها دوره."
+    ],
+    "aria-required-parent": [
+      "العنصر الحاوي",
+      "ضع العنصر داخل عنصر حاوٍ مناسب لدوره."
+    ],
+    "aria-roles": [
+      "أسماء الأدوار",
+      "استخدم دور ARIA صالحًا في سمة role."
+    ],
+    "aria-toggle-field-name": [
+      "أسماء عناصر الاختيار",
+      "وضّح في اسم المفتاح أو مربع الاختيار ما الذي يغيّره."
+    ],
+    "aria-tooltip-name": [
+      "اسم التلميح",
+      "امنح التلميح اسمًا يمكن لقارئ الشاشة قراءته."
+    ],
+    "aria-valid-attr-value": [
+      "قيم ARIA",
+      "تحقّق من قيم سمات ARIA وإشاراتها إلى العناصر الأخرى."
+    ],
+    "aria-valid-attr": [
+      "أسماء سمات ARIA",
+      "تحقّق من تهجئة السمات التي تبدأ ببادئة aria-."
+    ],
+    "button-name": [
+      "أسماء الأزرار",
+      "أعطِ كل زر نصًا أو اسمًا متاحًا يصف الإجراء الذي ينفّذه."
+    ],
+    "definition-list": [
+      "بنية قائمة التعريفات",
+      "اجمع المصطلحات وشروحها باستخدام عناصر HTML المناسبة."
+    ],
+    "dlitem": [
+      "المصطلحات والتعريفات",
+      "ضع عناصر المصطلحات والتعريفات داخل قائمة تعريفات."
+    ],
+    "document-title": [
+      "عنوان الصفحة",
+      "اختر للصفحة عنوانًا قصيرًا يوضح الغرض منها في علامة تبويب المتصفح."
+    ],
+    "empty-heading": [
+      "العناوين الفارغة",
+      "اكتب في كل عنوان نصًا يوضح موضوع القسم."
+    ],
+    "empty-table-header": [
+      "عناوين الجدول الفارغة",
+      "اذكر في خلية العنوان موضوع الصف أو العمود الذي تتبعه."
+    ],
+    "form-field-multiple-labels": [
+      "التسميات المتعددة للحقل",
+      "تحقّق من أن التسميات المرتبطة بالحقل نفسه تكوّن اسمًا مفهومًا عند قراءتها معًا."
+    ],
+    "heading-order": [
+      "ترتيب العناوين",
+      "تجنّب تخطي مستويات العناوين عند البدء بقسم فرعي."
+    ],
+    "html-has-lang": [
+      "اللغة الرئيسية",
+      "حدّد لغة الصفحة الرئيسية بسمة lang في عنصر html."
+    ],
+    "html-lang-valid": [
+      "رمز اللغة الرئيسية",
+      "استخدم رمز لغة صالحًا للغة الرئيسية للصفحة."
+    ],
+    "image-alt": [
+      "بدائل الصور النصية",
+      "صِف الصور التي تنقل معلومات. استخدم سمة alt فارغة للصورة الزخرفية البحتة."
+    ],
+    "label": [
+      "تسميات النماذج",
+      "أعطِ كل حقل تسمية توضّح الغرض منه ويقرؤها قارئ الشاشة."
+    ],
+    "landmark-banner-is-top-level": [
+      "موقع رأس الصفحة",
+      "ضع رأس الصفحة العامة خارج المناطق الأخرى."
+    ],
+    "landmark-contentinfo-is-top-level": [
+      "موقع تذييل الصفحة",
+      "ضع التذييل الذي يخص الصفحة بأكملها في المستوى الأعلى."
+    ],
+    "landmark-main-is-top-level": [
+      "موقع المحتوى الرئيسي",
+      "ضع المحتوى الرئيسي خارج أي منطقة دلالية أخرى في الصفحة."
+    ],
+    "landmark-no-duplicate-banner": [
+      "عدد مناطق الرأس",
+      "استخدم منطقة رأس واحدة تخص الصفحة بأكملها."
+    ],
+    "landmark-no-duplicate-contentinfo": [
+      "عدد مناطق التذييل",
+      "استخدم منطقة تذييل واحدة تخص الصفحة بأكملها."
+    ],
+    "landmark-no-duplicate-main": [
+      "عدد المناطق الرئيسية",
+      "ميّز منطقة واحدة باعتبارها المحتوى الرئيسي."
+    ],
+    "landmark-one-main": [
+      "منطقة المحتوى الرئيسي",
+      "حدّد المحتوى الرئيسي للصفحة بمنطقة رئيسية."
+    ],
+    "landmark-unique": [
+      "أسماء المناطق",
+      "ميّز المناطق المتشابهة في النوع بأسماء توضّح وظيفة كل منها."
+    ],
+    "link-name": [
+      "أسماء الروابط",
+      "أعطِ كل رابط نصًا أو اسمًا متاحًا يوضح وجهته."
+    ],
+    "list": [
+      "بنية القائمة",
+      "استخدم عناصر HTML المناسبة لتمييز بنود القائمة."
+    ],
+    "listitem": [
+      "بنود القائمة",
+      "ضع البنود داخل قائمة مرتّبة أو غير مرتّبة."
+    ],
+    "page-has-heading-one": [
+      "العنوان الرئيسي",
+      "أضف عنوانًا من المستوى الأول يوضّح موضوع الصفحة."
+    ],
+    "role-img-alt": [
+      "الوصف النصي لدور الصورة",
+      "امنح العنصر المعرّف بدور صورة بديلًا نصيًا يوضح ما ينقله."
+    ],
+    "scope-attr-valid": [
+      "نطاق عناوين الجدول",
+      "استخدم السمة scope في خلية العنوان المناسبة وبقيمة صالحة."
+    ],
+    "select-name": [
+      "اسم قائمة الاختيار",
+      "اربط القائمة بتسمية توضّح ما ينبغي اختياره."
+    ],
+    "summary-name": [
+      "عنوان القسم القابل للطي",
+      "وضّح في عنوان القسم القابل للطي ما يحتويه."
+    ],
+    "tabindex": [
+      "ترتيب التنقل بلوحة المفاتيح",
+      "راجع قيم tabindex الأكبر من صفر لكي يتبع التنقل ترتيب المحتوى."
+    ],
+    "valid-lang": [
+      "رموز اللغة داخل المحتوى",
+      "استخدم قيم lang صالحة للمقاطع المكتوبة بلغة أخرى."
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+.eng-public-layout .eng-public-demo {
+    display: grid;
+    grid-template-columns: minmax(14rem, .8fr) minmax(0, 2fr);
+    gap: clamp(1.25rem, 4vw, 4.5rem);
+    align-items: start;
+    margin-block: .65rem 2.5rem;
+}
+.eng-public-demo .eng-demo-controls { min-inline-size: 0; }
+.eng-public-demo .eng-demo-intro { margin-block: 0 .5rem; color: #40536b; }
+.eng-public-demo .eng-demo-signup { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; }
+.eng-public-demo fieldset { display: grid; gap: .45rem; margin: 1.4rem 0 1rem; padding: 0; border: 0; min-width: 0; }
+.eng-public-demo legend, .eng-public-demo .eng-demo-icon > span { display: block; padding: 0; margin-block-end: .45rem; color: #31415a; font-weight: 650; }
+.eng-public-demo fieldset label { display: flex; align-items: center; gap: .65rem; min-height: 2.9rem; box-sizing: border-box; padding: .5rem .85rem; border: 1px solid #aab7ce; border-radius: .7rem; cursor: pointer; }
+.eng-public-demo fieldset label:has(input:checked) { border: 2px solid #3444bc; padding-inline: calc(.85rem - 1px); background: #edf0ff; color: #213289; }
+.eng-public-demo input[type="radio"] { flex: none; margin: 0; inline-size: 1.05rem; block-size: 1.05rem; accent-color: #3444bc; }
+.eng-public-demo label:focus-within { outline: 2px solid #263bb8; outline-offset: 2px; }
+.eng-public-demo .eng-demo-icon { display: block; }
+.eng-public-demo .eng-demo-icon[hidden] { display: none; }
+.eng-public-demo select, .eng-public-demo .eng-demo-restart { font: inherit; min-block-size: 2.75rem; border: 1px solid #aab7ce; border-radius: .65rem; padding: .45rem .8rem; color: #1a2d48; background: #fff; }
+.eng-public-demo select { inline-size: 100%; }
+.eng-public-demo .eng-demo-hint { color: #42546a; border-block-start: 1px solid #d3dce8; padding-block-start: .85rem; margin-block: 1.1rem .75rem; }
+.eng-public-demo .eng-demo-restart { cursor: pointer; font-weight: 650; }
+.eng-public-demo #frame-slot { padding: .375rem; min-inline-size: 0; border-radius: 1.15rem; background: #192943; box-shadow: 0 1.25rem 2.2rem -1.7rem #28335885; }
+.eng-public-demo iframe { display: block; inline-size: 100%; block-size: clamp(34rem, 74vh, 55rem); border: 0; border-radius: .85rem; background: #fffefa; }
+@media (max-width: 55rem) {
+    .eng-public-layout .eng-public-demo { grid-template-columns: 1fr; }
+    .eng-public-demo fieldset { display: flex; flex-wrap: wrap; }
+    .eng-public-demo .eng-demo-icon { max-inline-size: 26rem; }
+    .eng-public-demo iframe { block-size: clamp(30rem, 76svh, 43rem); }
+}
+@media (forced-colors: active) {
+    .eng-public-demo fieldset label:has(input:checked) { border-color: Highlight; }
+}

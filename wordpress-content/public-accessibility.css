@@ -1,0 +1,51 @@
+.eng-access-page .eng-public-content > .eng-studio-page { padding-block-start: 0; }
+.eng-access-page .eng-access-service .studio-shell { inline-size: min(100%, 79rem); }
+.eng-access-page .eng-access-service .studio-intro h1 { margin: 0; }
+.eng-access-page .eng-access-service .service-install h2 { color: #fff; }
+.eng-access-page .eng-access-service :where(h1,h2,h3,p,summary) { overflow-wrap: break-word; }
+.eng-access-page [dir="rtl"] .eng-access-service :where(h1,h2,h3) { letter-spacing: normal; line-height: 1.35; }
+.eng-access-service .eng-access-setup {
+    margin-block: 1rem 3rem;
+    border-block: 1px solid #d7dfea;
+    padding-block: .5rem;
+}
+.eng-access-setup > summary {
+    padding-block: .95rem;
+    cursor: pointer;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+.eng-access-setup > div { padding-block: 0 1.5rem; max-inline-size: 68ch; }
+.eng-access-setup > div > * + * { margin-block-start: 1rem; }
+.eng-access-page .eng-studio-page > .wp-block-heading:not(:first-child) { margin-block-start: 1.6em; }
+.eng-access-page .eng-studio-page > p { line-height: 1.65; }
+.eng-access-custom-cover {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    align-items: center;
+    gap: clamp(1.5rem,5vw,5rem);
+    margin-block: 1.5rem 3rem;
+}
+.eng-access-custom-cover img { inline-size: 100%; border-radius: 1.5rem; }
+.eng-access-custom-cover p { max-inline-size: 55ch; color: #43526a; font-size: 1.13rem; }
+.eng-access-reference-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(min(100%,16rem),1fr));
+    gap: 1rem;
+    margin-block: 1.5rem 2.5rem;
+}
+.eng-access-reference-grid article {
+    display: flex;
+    flex-direction: column;
+    gap: .9rem;
+    padding: clamp(1.25rem,2.2vw,2rem);
+    border: 1px solid #d7dfea;
+    border-radius: 1rem;
+    background: #fff;
+}
+.eng-access-reference-grid article :where(h2,h3,p) { margin-block: 0; }
+.eng-access-reference-grid article p:last-child { margin-block-start: auto; }
+.eng-access-reference-grid article:has(:target) { outline: 3px solid #51478c; outline-offset: 2px; }
+@media (max-width: 47rem) {
+    .eng-access-custom-cover { grid-template-columns: minmax(0,1fr); }
+}

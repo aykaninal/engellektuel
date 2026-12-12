@@ -1,0 +1,60 @@
+html[data-ed-line] body :where(p,div,h1,h2,h3,h4,h5,h6,li,td,th,dd,dt,blockquote,figcaption,label,summary,input,textarea,button,span,a){line-height:var(--ed-line-height)!important}
+html[data-ed-spacing] body :where(p,div,h1,h2,h3,h4,h5,h6,li,td,th,dd,dt,blockquote,figure,label,button,input,textarea,span,a){letter-spacing:var(--ed-letter-space)!important}
+html[data-ed-font] body :where(p,div,h1,h2,h3,h4,h5,h6,li,td,th,dd,dt,blockquote,figcaption,label,button,input,textarea,a,span:not([aria-hidden="true"]):not([class*="icon"])){font-family:var(--ed-typeface)!important}
+html[data-ed-align] body :where(p,h1,h2,h3,h4,h5,h6,li,dt,dd,blockquote,figcaption,td,th,article,section){text-align:var(--ed-text-align)!important}
+html[data-ed-contrast],html[data-ed-contrast] body,html[data-ed-contrast] body :where(main,article,section,header,footer,nav,aside,div,span,p,h1,h2,h3,h4,h5,h6,ul,ol,li,blockquote,dt,dd,figure,figcaption,table,td,th,form,fieldset,label,button,input,select,textarea,details,summary,pre,code,small,strong,em,b,i,mark,output,kbd){background-color:var(--ed-bg)!important;background-image:none!important;color:var(--ed-fg)!important;text-shadow:none!important;box-shadow:none!important}
+html[data-ed-contrast] body :where(a,a *),html[data-ed-contrast] body :where(button,input,select,textarea){color:var(--ed-link)!important}
+html[data-ed-contrast] body :where(button,input,select,textarea){border:1px solid currentColor!important}
+html[data-ed-links] body a[href],html[data-ed-contrast] body a[href]{text-decoration:underline!important;text-underline-offset:.18em!important;text-decoration-thickness:.15em!important}
+html[data-ed-links] body a[href]{outline:2px solid currentColor!important;outline-offset:2px!important}
+html[data-ed-focus] body :focus-visible{outline:4px solid #f8ac1d!important;outline-offset:3px!important;box-shadow:0 0 0 7px #19254a!important}
+html[data-ed-images] body :where(img,picture){opacity:0!important}
+html[data-ed-reader] body :where(main p,article p,[role="main"] p,blockquote){max-inline-size:65ch!important;line-height:var(--ed-line-height,1.8)!important;margin-inline:auto!important}
+html[data-ed-targets] body :where(button,input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]),select,summary,[role="button"],nav a[href]){min-block-size:44px!important;min-inline-size:44px!important}
+html[data-ed-targets] body :where(nav a[href],[role="button"]){display:inline-flex;align-items:center}
+body > svg[data-ed-color-defs]{position:absolute!important;width:0!important;height:0!important;overflow:hidden!important;pointer-events:none!important}
+html[data-ed-motion],html[data-ed-motion] body *,html[data-ed-motion] body *::before,html[data-ed-motion] body *::after{animation-play-state:paused!important;transition-duration:0s!important;scroll-behavior:auto!important}
+html[data-ed-cursor="1"] {
+  --ed-page-cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='48' viewBox='0 0 40 48'%3E%3Cpath d='M3 2l30 26-14 1 8 15-6 2-8-16-9 12z' fill='%23141a30' stroke='white' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+html[data-ed-cursor="2"] {
+  --ed-page-cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='48' viewBox='0 0 40 48'%3E%3Cpath d='M3 2l30 26-14 1 8 15-6 2-8-16-9 12z' fill='white' stroke='%23141a30' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+html[data-ed-cursor] body,
+html[data-ed-cursor] body :not(:where([data-ed-root], [data-eng-consent-ui], [data-ed-color-defs], [data-ed-root] *, [data-eng-consent-ui] *, [data-ed-color-defs] *)) {
+  cursor: var(--ed-page-cursor) 3 2, auto !important;
+}
+
+html[data-ed-backgroundcolor],
+html[data-ed-backgroundcolor] body,
+html[data-ed-backgroundcolor] body :where(main, article, section, header, footer, nav, aside, div, span, p, h1, h2, h3, h4, h5, h6, ul, ol, li, blockquote, dl, dt, dd, figure, figcaption, table, thead, tbody, tfoot, tr, td, th, form, fieldset, legend, label, button, input, select, option, textarea, details, summary, a, pre, code, small, strong, em, b, i, mark, output, kbd, [role="heading" i]):not(:where([data-ed-root], [data-eng-consent-ui], [data-ed-root] *, [data-eng-consent-ui] *)) {
+  background-color: var(--ed-page-bg) !important;
+  background-image: none !important;
+}
+html:is([data-ed-textcolor], [data-ed-backgroundcolor]) body,
+html:is([data-ed-textcolor], [data-ed-backgroundcolor]) body :not(:where([data-ed-root], [data-eng-consent-ui], [data-ed-color-defs], [data-ed-root] *, [data-eng-consent-ui] *, [data-ed-color-defs] *)) {
+  color: var(--ed-page-ink) !important;
+  text-shadow: none !important;
+}
+html[data-ed-headingcolor] body :where(h1, h2, h3, h4, h5, h6, [role~="heading" i]):not(:where([data-ed-root], [data-eng-consent-ui], [data-ed-root] *, [data-eng-consent-ui] *)),
+html[data-ed-headingcolor] body :where(h1, h2, h3, h4, h5, h6, [role~="heading" i]) :not(:where([data-ed-root], [data-eng-consent-ui], [data-ed-root] *, [data-eng-consent-ui] *)) {
+  color: var(--ed-page-heading) !important;
+  text-shadow: none !important;
+}
+html:is([data-ed-textcolor], [data-ed-backgroundcolor]) body a[href]:not(:where([data-ed-root] *, [data-eng-consent-ui] *)),
+html[data-ed-headingcolor] body :where(h1, h2, h3, h4, h5, h6, [role~="heading" i]) a[href]:not(:where([data-ed-root] *, [data-eng-consent-ui] *)) {
+  text-decoration-line: underline !important;
+}
+
+html[data-ed-headinghighlight] body :where(h1, h2, h3, h4, h5, h6, [role~="heading" i]):not(:focus-visible):not(:where([data-ed-root], [data-eng-consent-ui], [data-ed-root] *, [data-eng-consent-ui] *)),
+html[data-ed-hoverhighlight] body :where(a[href], button, input:not([type="hidden"]), textarea, select, summary, [contenteditable="true" i], [contenteditable=""], [tabindex]:not([tabindex="-1"]), [role~="button" i], [role~="link" i], [role~="tab" i], [role~="switch" i], [role~="checkbox" i], [role~="radio" i], [role~="menuitem" i], [role~="option" i], [role~="slider" i], [role~="combobox" i], [role~="textbox" i]):hover:not(:focus-visible):not(:where([data-ed-root], [data-eng-consent-ui], [data-ed-root] *, [data-eng-consent-ui] *)) {
+  outline: 2px solid var(--ed-outline-ink, #172138) !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 0 5px var(--ed-outline-halo, #fff1cb) !important;
+}
+@media (forced-colors: active) {
+  html:is([data-ed-headinghighlight], [data-ed-hoverhighlight]) {
+    --ed-outline-ink: Highlight;
+    --ed-outline-halo: Canvas;
+  }
+}

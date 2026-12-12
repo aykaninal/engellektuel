@@ -1,0 +1,58 @@
+{
+  "title": "Que se passe-t-il sur votre site quand une personne refuse les cookies ?",
+  "intro": "Une personne visite votre boutique en ligne. Elle souhaite mettre un produit dans son panier, mais préfère éviter de retrouver ensuite des publicités pour ce produit sur d’autres sites. Les préférences de cookies lui permettent de refuser la publicité tout en utilisant son panier.",
+  "linkLabel": "Guide des cookies pour les responsables de sites",
+  "demoLabel": "Faire un choix et voir un exemple dans le tableau de bord",
+  "setupLabel": "Ajouter les préférences de cookies à mon site",
+  "sourcesLabel": "Sources officielles",
+  "sections": [
+    {
+      "title": "Quelle différence entre un panier et une publicité ?",
+      "body": [
+        "Un cookie est une petite information qu’un site enregistre dans le navigateur. Une boutique peut s’en servir pour garder le contenu du panier quand la personne passe d’une page à l’autre. Un service publicitaire peut enregistrer les produits consultés pour afficher des annonces plus tard. Commencez par identifier les outils présents sur votre site et précisez à quoi chacun sert.",
+        "Avant d’ajouter un outil de mesure d’audience, une carte ou un service publicitaire, vérifiez quelles informations il utilise. Si votre site propose des services facultatifs, réunir les préférences au même endroit vous aide à respecter le choix de chaque visiteur et à le retrouver plus tard."
+      ]
+    },
+    {
+      "title": "Que peuvent choisir les visiteurs ?",
+      "body": [
+        "En l’absence de choix enregistré pour la version actuelle de la politique de cookies, les quatre catégories facultatives sont désactivées dans Engellektuel. Chacun peut tout accepter, tout refuser ou choisir séparément les cookies fonctionnels, d’analyse, de performance et de publicité. Les cookies nécessaires au fonctionnement du site figurent dans une catégorie distincte.",
+        "Une personne peut, par exemple, vous autoriser à mesurer la fréquentation des pages tout en laissant la publicité désactivée. Elle pourra rouvrir les préférences de cookies et retirer aussi son accord pour la mesure d’audience."
+      ]
+    },
+    {
+      "title": "Comment ces choix s’appliquent-ils sur votre site ?",
+      "body": [
+        "Associez vos scripts de mesure d’audience et de publicité à leurs catégories dans Engellektuel. Si une personne autorise l’analyse, le script de mesure associé peut s’exécuter. Le script publicitaire associé attend son accord. Un ancien script publicitaire inséré directement dans le thème peut encore se lancer tout seul. La personne qui configure le site doit aussi le rattacher à sa catégorie.",
+        "Après un retrait du consentement, le script associé reste inactif au prochain chargement de la page. Consultez les réglages du service concerné pour savoir comment effacer les cookies déjà déposés sur l’appareil."
+      ]
+    },
+    {
+      "title": "Que voyez-vous dans le tableau de bord ?",
+      "body": [
+        "Sélectionnez votre site, puis ouvrez l’historique des décisions. Chaque ligne indique l’heure de réception par le serveur, les catégories autorisées, la version de la politique de cookies et l’identifiant du reçu. Si une personne accepte l’analyse le matin puis retire son accord l’après-midi, les deux décisions apparaissent dans l’historique une fois transmises. Pour la version en vigueur, le récapitulatif compte la dernière décision reçue pour chaque identifiant de reçu.",
+        "Pour les personnes qui naviguent en tant qu’invitées, aucun nom n’apparaît. L’identifiant du reçu permet de rapprocher les choix effectués dans le même navigateur. Si vous reliez aussi le système de comptes de votre site, le nom d’utilisateur peut accompagner une nouvelle décision lorsque votre site confirme la session de la personne connectée."
+      ]
+    }
+  ],
+  "stepsTitle": "Faites un premier essai sur votre site",
+  "steps": [
+    "Ajoutez votre site dans le tableau de bord et sélectionnez le service de gestion du consentement aux cookies. Indiquez le lien vers la page qui explique les cookies utilisés sur votre site. Si cette page n’existe pas encore, rédigez-la en fonction des outils réellement utilisés.",
+    "Insérez le code fourni par Engellektuel dans le modèle commun aux pages de votre site, ou utilisez l’extension WordPress. Associez vos outils de mesure d’audience et de publicité aux catégories correspondantes.",
+    "Ouvrez votre site dans une fenêtre de navigation privée et refusez tous les cookies facultatifs. Avec la personne qui a configuré les outils, vérifiez qu’aucune requête de mesure d’audience ou de publicité ne se déclenche. Autorisez ensuite uniquement l’analyse et comparez le résultat avec la ligne inscrite dans le tableau de bord."
+  ],
+  "sources": [
+    {
+      "label": "KVKK · Guide des pratiques en matière de cookies",
+      "url": "https://kvkk.gov.tr/SharedFolderServer/CMSFiles/fb193dbb-b159-4221-8a7b-3addc083d33f.pdf#page=4"
+    },
+    {
+      "label": "RGPD · Article 7, conditions applicables au consentement",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/"
+    },
+    {
+      "label": "Comité européen de la protection des données · Lignes directrices sur l’article 5, paragraphe 3, de la directive ePrivacy",
+      "url": "https://www.edpb.europa.eu/system/files/documents/2024-10/edpb_guidelines_202302_technical_scope_art_53_eprivacydirective_v2_en_0.pdf"
+    }
+  ]
+}

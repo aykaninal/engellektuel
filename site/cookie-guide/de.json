@@ -1,0 +1,58 @@
+{
+  "title": "Was passiert auf Ihrer Website, wenn jemand Cookies ablehnt?",
+  "intro": "Jemand besucht Ihren Onlineshop und möchte einen Artikel in den Warenkorb legen. Später auf anderen Websites Werbung für genau diesen Artikel zu sehen, ist jedoch unerwünscht. Über die Cookie-Einstellungen lässt sich Werbung ablehnen und der Warenkorb trotzdem nutzen.",
+  "linkLabel": "Cookie-Leitfaden für Websitebetreiber",
+  "demoLabel": "Eine Auswahl treffen und den Beispieleintrag im Dashboard ansehen",
+  "setupLabel": "Cookie-Einstellungen auf meiner Website einrichten",
+  "sourcesLabel": "Offizielle Quellen",
+  "sections": [
+    {
+      "title": "Was unterscheidet den Warenkorb von der Werbung?",
+      "body": [
+        "Ein Cookie ist eine kleine Information, die eine Website im Browser speichert. Ein Shop kann damit beispielsweise den Inhalt des Warenkorbs beim Wechsel zwischen Seiten behalten. Ein Werbedienst kann festhalten, welche Produkte sich jemand ansieht, um dafür später Anzeigen zu schalten. Prüfen Sie zunächst, welche Dienste Ihre Website verwendet und wozu sie dienen.",
+        "Prüfen Sie bei jedem neuen Besucherzähler, Kartendienst oder Werbetool, welche Daten es nutzt. Wenn Sie optionale Dienste einsetzen, hilft Ihnen eine zentrale Verwaltung, die Auswahl Ihrer Besucher umzusetzen und später nachzuvollziehen."
+      ]
+    },
+    {
+      "title": "Was können Besucherinnen und Besucher auswählen?",
+      "body": [
+        "Liegt für die aktuelle Fassung der Cookie-Richtlinie noch keine Auswahl vor, sind bei Engellektuel alle vier optionalen Kategorien ausgeschaltet. Besucher können alle akzeptieren, alle ablehnen oder funktionale Cookies, Analyse-, Leistungs- und Werbe-Cookies einzeln auswählen. Cookies, die für den Betrieb der Website erforderlich sind, stehen in einer eigenen Kategorie.",
+        "Eine Besucherin kann zum Beispiel der Analyse der Seitennutzung zustimmen und Werbung ausgeschaltet lassen. Später kann sie die Cookie-Einstellungen erneut öffnen und auch die Einwilligung zur Analyse widerrufen."
+      ]
+    },
+    {
+      "title": "Wie setzt Ihre Website die Auswahl um?",
+      "body": [
+        "Ordnen Sie Ihre Analyse- und Werbeskripte in Engellektuel der passenden Kategorie zu. Sobald jemand die Analyse erlaubt, kann das zugeordnete Analyseskript starten. Das zugeordnete Werbeskript wartet auf die entsprechende Einwilligung. Ein älteres Werbeskript, das direkt im Theme eingebaut ist, kann weiterhin selbstständig starten. Bei der Einrichtung muss auch dieses Skript zugeordnet werden.",
+        "Wird eine Einwilligung widerrufen, bleibt das zugeordnete Skript beim nächsten Laden der Seite inaktiv. Prüfen Sie in den Einstellungen des jeweiligen Dienstes, wie sich bereits auf dem Gerät gespeicherte Cookies löschen lassen."
+      ]
+    },
+    {
+      "title": "Welche Einträge sehen Sie als Websitebetreiber?",
+      "body": [
+        "Wählen Sie im Dashboard Ihre Website aus und öffnen Sie den Verlauf der Entscheidungen. Jeder Eintrag zeigt, wann die Auswahl beim Server einging, welche Kategorien erlaubt wurden, welche Fassung der Richtlinie galt und zu welcher Beleg-ID die Entscheidung gehört. Stimmt jemand morgens der Analyse zu und widerruft die Einwilligung nachmittags, erscheinen nach der Übermittlung beide Entscheidungen im Verlauf. Die Übersicht zählt für die aktuelle Richtlinienfassung je Beleg die zuletzt eingegangene Entscheidung.",
+        "Bei Gästen erscheint kein Name. Anhand der Beleg-ID können Sie zusammengehörige Entscheidungen aus demselben Browser erkennen. Wenn Sie die Benutzerverwaltung Ihrer Website anbinden, kann eine neue Entscheidung mit dem Benutzernamen erscheinen, sobald Ihre Website die Anmeldung bestätigt."
+      ]
+    }
+  ],
+  "stepsTitle": "Probieren Sie es auf Ihrer Website aus",
+  "steps": [
+    "Fügen Sie Ihre Website im Dashboard hinzu und wählen Sie den Dienst für Cookie-Einwilligungen. Tragen Sie den Link zu der Seite ein, auf der Sie die verwendeten Cookies erklären. Fehlt diese Seite, erstellen Sie sie anhand der tatsächlich eingesetzten Dienste.",
+    "Fügen Sie den Code von Engellektuel in die gemeinsame Seitenvorlage ein oder verwenden Sie das WordPress-Plugin. Ordnen Sie die Analyse- und Werbedienste den entsprechenden Einwilligungskategorien zu.",
+    "Öffnen Sie Ihre Website in einem privaten Browserfenster und lehnen Sie alle optionalen Cookies ab. Prüfen Sie mit der Person, die die Dienste eingerichtet hat, dass keine Analyse- oder Werbeanfragen ausgelöst werden. Erlauben Sie dann nur die Analyse und vergleichen Sie das Verhalten der Website mit dem Eintrag im Dashboard."
+  ],
+  "sources": [
+    {
+      "label": "KVKK · Leitfaden zur Verwendung von Cookies",
+      "url": "https://kvkk.gov.tr/SharedFolderServer/CMSFiles/fb193dbb-b159-4221-8a7b-3addc083d33f.pdf#page=4"
+    },
+    {
+      "label": "DSGVO · Artikel 7, Bedingungen für die Einwilligung",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/"
+    },
+    {
+      "label": "Europäischer Datenschutzausschuss · Leitlinien zu Artikel 5 Absatz 3 der ePrivacy-Richtlinie",
+      "url": "https://www.edpb.europa.eu/system/files/documents/2024-10/edpb_guidelines_202302_technical_scope_art_53_eprivacydirective_v2_en_0.pdf"
+    }
+  ]
+}

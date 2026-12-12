@@ -1,0 +1,58 @@
+{
+  "title": "Ziyarətçi kukilərdən imtina edəndə saytınızda nə baş verir?",
+  "intro": "Bir müştəri onlayn mağazanıza gəlir. Məhsulu səbətinə əlavə etmək istəyir, amma sonra başqa saytlarda həmin məhsulun reklamını görmək istəmir. Kukilərin idarə olunması müştərinin bu iki istəyini ayrı-ayrılıqda nəzərə almağa imkan verir.",
+  "linkLabel": "Sayt sahibləri üçün kuki bələdçisi",
+  "demoLabel": "Seçim edin və paneldə necə göründüyünə baxın",
+  "setupLabel": "Saytıma kuki seçimlərini əlavə et",
+  "sourcesLabel": "Rəsmi mənbələr",
+  "sections": [
+    {
+      "title": "Səbətlə reklamın fərqi nədir?",
+      "body": [
+        "Kuki saytın ziyarətçinin brauzerində saxladığı kiçik məlumatdır. Məsələn, mağaza səhifələr arasında keçid edəndə səbətinizdəki məhsulları yadda saxlamaq üçün kukidən istifadə edə bilər. Reklam aləti isə sizə daha sonra reklam göstərmək üçün baxdığınız məhsulları qeydə ala bilər. Əvvəlcə saytınızdakı hər bir alətin nə etdiyini və hansı məqsədlə işlədiyini müəyyənləşdirin.",
+        "Saytınıza ziyarət sayğacı, xəritə və ya reklam aləti əlavə edəndə onun hansı məlumatlardan istifadə etdiyini yoxlayın. İstəyə bağlı alətləriniz varsa, seçimləri bir yerdən idarə etməklə ziyarətçinin qərarını tətbiq etmək və sonra həmin qeydi tapmaq asanlaşır."
+      ]
+    },
+    {
+      "title": "Ziyarətçi nəyi seçir?",
+      "body": [
+        "Ziyarətçinin qüvvədə olan seçimi yoxdursa, Engellektuel dörd ixtiyari kateqoriyanı söndürülmüş göstərir. Ziyarətçi funksional, analitika, performans və reklam kukilərinin hamısını qəbul edə, hamısından imtina edə və ya hər kateqoriyanı ayrılıqda seçə bilər. Saytın işləməsi üçün həqiqətən zəruri olan kukilər ayrıca göstərilir.",
+        "Məsələn, ziyarətçi səhifələrdən necə istifadə olunduğunu ölçməyinizə icazə verib reklam kukilərini bağlı saxlaya bilər. Sonra kuki seçimlərini yenidən açıb ölçmə üçün verdiyi razılığı da geri götürə bilər."
+      ]
+    },
+    {
+      "title": "Bu seçim saytınızda necə tətbiq olunur?",
+      "body": [
+        "Ölçmə və reklam kodlarını Engellektuel-də uyğun kateqoriyalara bağlayın. Analitikaya icazə veriləndə ölçmə kodu işləyə bilər. Bağladığınız reklam kodu isə reklam üçün icazə verilənədək gözləyir. Saytın mövzusuna əvvəldən birbaşa əlavə edilmiş reklam kodu müstəqil işləməyə davam edə bilər. Quraşdırmanı aparan şəxs həmin kodu da uyğun kateqoriyaya bağlamalıdır.",
+        "Razılıq geri götürüləndən sonra səhifə növbəti dəfə yüklənəndə həmin kateqoriyaya bağlanmış kod işləmir. Cihaza əvvəl yazılmış kukiləri silmək üçün istifadə etdiyiniz alətin parametrlərini də yoxlayın."
+      ]
+    },
+    {
+      "title": "Sayt sahibi hansı qeydləri görür?",
+      "body": [
+        "Paneldə saytınızı seçib qərar tarixçəsini açın. Burada qərarın serverə çatdığı vaxt, icazə verilmiş kateqoriyalar, siyasətin versiyası və qeyd identifikatoru görünür. Məsələn, ziyarətçi səhər analitikaya icazə verib günortadan sonra razılığını geri götürərsə, tarixçədə iki əməliyyat görəcəksiniz. İcmalda siyasətin cari versiyası üzrə həmin qeyd üçün serverə ən son çatan seçim nəzərə alınır.",
+        "Qonaq kimi daxil olan ziyarətçinin adı qeyddə görünmür. Qeyd identifikatoru eyni brauzerdən edilmiş əlaqəli seçimləri tapmağa kömək edir. Saytınızın üzvlük sistemini də qoşmusunuzsa, giriş sessiyası təsdiqlənmiş üzvün yeni qərarı onun istifadəçi adı ilə görünə bilər."
+      ]
+    }
+  ],
+  "stepsTitle": "Saytınızda ilk sınağı keçirin",
+  "steps": [
+    "Saytınızı panelə əlavə edib «Kuki icazələri» xidmətini seçin. Saytınızda istifadə olunan kukiləri izah edən səhifənin keçidini daxil edin. Belə səhifəniz hələ yoxdursa, əvvəlcə onu istifadə etdiyiniz alətlərə uyğun hazırlayın.",
+    "Engellektuel-in verdiyi kodu saytın bütün səhifələrində istifadə olunan şablona əlavə edin və ya WordPress əlavəsindən istifadə edin. Ölçmə və reklam alətlərini uyğun icazə kateqoriyalarına bağlayın.",
+    "Saytınızı brauzerin gizli pəncərəsində açıb bütün ixtiyari kukilərdən imtina edin. Quraşdırmanı aparan şəxslə birlikdə ölçmə və reklam sorğularının göndərilmədiyini yoxlayın. Sonra yalnız analitikaya icazə verib nəticəni paneldəki qeydlə müqayisə edin."
+  ],
+  "sources": [
+    {
+      "label": "KVKK · Kukilərin tətbiqinə dair bələdçi",
+      "url": "https://kvkk.gov.tr/SharedFolderServer/CMSFiles/fb193dbb-b159-4221-8a7b-3addc083d33f.pdf#page=4"
+    },
+    {
+      "label": "GDPR · Maddə 7, razılığın şərtləri",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/"
+    },
+    {
+      "label": "Avropa Məlumatların Mühafizəsi Şurası · ePrivacy Direktivinin 5-ci maddəsinin 3-cü bəndinə dair təlimat",
+      "url": "https://www.edpb.europa.eu/system/files/documents/2024-10/edpb_guidelines_202302_technical_scope_art_53_eprivacydirective_v2_en_0.pdf"
+    }
+  ]
+}

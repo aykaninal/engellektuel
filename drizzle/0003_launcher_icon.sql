@@ -1,0 +1,1 @@
+ALTER TABLE `hub_sites` ADD `launcher_icon` text DEFAULT 'person' NOT NULL;

@@ -1,0 +1,152 @@
+.scan-workspace {
+  --scan-ink: #101b31;
+  --scan-muted: #465775;
+  --scan-blue: #3449dc;
+  --scan-ice: #eef3ff;
+  --scan-rule: #cbd6eb;
+  color: var(--scan-ink);
+  background: #f8faff;
+}
+.scan-workspace .scanner-shell {
+  padding-block: clamp(1.4rem, 4vw, 3.7rem) clamp(3rem, 7vw, 6.5rem);
+  min-width: 0;
+}
+.scan-console {
+  display: grid;
+  grid-template-columns: minmax(0, 1.14fr) minmax(18rem, .86fr);
+  align-items: center;
+  gap: clamp(1.6rem, 4.5vw, 4.75rem);
+  padding: clamp(1.5rem, 4.6vw, 4.65rem);
+  border-radius: 1.65rem;
+  isolation: isolate;
+  overflow: hidden;
+  position: relative;
+  color: #f6f9ff;
+  background: var(--scan-ink);
+}
+.scan-console::before {
+  position: absolute;
+  z-index: -1;
+  content: "";
+  width: min(62%, 40rem);
+  aspect-ratio: 1;
+  inset-inline-end: -13%;
+  inset-block-start: -66%;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1.35rem #20365e, 0 0 0 2.65rem #101b31, 0 0 0 4rem #263a60, 0 0 0 5.3rem #101b31, 0 0 0 6.65rem #24395e;
+  pointer-events: none;
+}
+.scanner-mast, .scan-entry {min-inline-size: 0}
+.scanner-mast h1 {
+  max-inline-size: 15ch;
+  margin: 0;
+  color: #fff;
+  font-family: var(--studio-heading, 'Studio Rubik', system-ui, sans-serif);
+  font-size: clamp(2.6rem, 4.9vw, 5.1rem);
+  font-weight: 700;
+  letter-spacing: -.052em;
+  line-height: 1.04;
+  text-wrap: balance;
+}
+.scanner-mast p {
+  margin-block-start: 1.1rem;
+  max-inline-size: 43ch;
+  color: #d4e1f5;
+  font-size: clamp(1rem, 1.32vw, 1.17rem);
+  line-height: 1.58;
+}
+.scan-entry {
+  width: 100%;
+  position: relative;
+  padding: clamp(1.25rem, 2.55vw, 2.1rem);
+  display: grid;
+  gap: .85rem;
+  background: #fff;
+  border: 1px solid #fff;
+  border-radius: 1.1rem;
+  color: var(--scan-ink);
+  box-shadow: 0 1.1rem 2rem #07102444;
+}
+.scan-entry > label:first-child {font-size: 1.16rem; font-weight: 700; line-height: 1.35;}
+.scan-address {position: relative; min-width: 0;}
+.scan-address::before, .scan-address::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  border: 1.7px solid #516587;
+  top: 50%;
+}
+.scan-address::before {
+  inset-inline-start: 1rem; width: .96rem; height: .96rem;
+  border-radius: 50%; transform: translateY(-50%);
+}
+.scan-address::after {
+  inset-inline-start: 1.19rem; width: .57rem; height: .96rem;
+  border-block: 0; border-radius: 50%; transform: translateY(-50%);
+}
+.scan-entry input[type=text] {
+  color: var(--scan-ink);
+  background: #f6f8ff;
+  width: 100%;
+  min-height: 3.3rem;
+  padding: .7rem 1rem;
+  padding-inline-start: 2.9rem;
+  border: 1px solid #8294b1;
+  border-radius: .55rem;
+  font: inherit;
+  font-size: 1.08rem;
+}
+.scan-entry input::placeholder {color: #5e6a80; opacity: 1;}
+.scan-entry input[aria-invalid=true] {outline: 2px solid #a1273a; outline-offset: 2px;}
+.scan-entry #scanner-scope, .public-disclosure {
+  font-size: .94rem;
+  line-height: 1.5;
+  color: var(--scan-muted);
+}
+.scan-entry .studio-primary {
+  width: 100%;
+  min-height: 3.1rem;
+  margin: .2rem 0 0;
+  border: 1px solid var(--scan-blue);
+  border-radius: .55rem;
+  justify-content: center;
+  color: #fff;
+  background: var(--scan-blue);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.scan-entry .studio-primary:hover {background: #2435ae; color: #fff; text-decoration: none;}
+.scan-entry button:is(:disabled,[aria-disabled=true]) {cursor: progress; opacity: .8;}
+#scanner-status:not(:empty), #browser-status[data-kind=error] {
+  margin-block-start: 1.15rem;
+  border-inline-start: .22rem solid var(--scan-blue);
+  padding-inline-start: .75rem;
+  font-weight: 650;
+}
+#scanner-status[data-error=true], #browser-status[data-kind=error] {
+  color: #932c3c;
+  border-color: #b6344c;
+}
+.scan-workspace :is(a, input, summary, button):focus-visible {
+  outline: 3px solid #3159d9; outline-offset: 3px;
+}
+.scan-console .scan-switcher a:focus-visible {outline-color: #ffb29e;}
+[dir=rtl] .scanner-mast h1 {letter-spacing: normal; line-height: 1.27}
+@media (max-width: 53rem) {
+  .scan-console {grid-template-columns: minmax(0, 1fr); gap: 1.5rem;}
+  .scanner-mast h1 {max-inline-size: none;}
+  .scanner-mast p {max-inline-size: 55ch;}
+  .scan-console::before {opacity: .5; inset-block-start: -60%; inset-inline-end: -30%;}
+}
+@media (max-width: 34rem) {
+  .scan-workspace .scanner-shell {width: calc(100% - 1.3rem); padding-block-start: .65rem;}
+  .scan-console {border-radius: 1rem; padding: 1.15rem .95rem;}
+  .scan-entry {padding: 1.02rem; border-radius: .78rem;}
+  .scan-console h1 {font-size: clamp(2.25rem, 8.5vw, 3rem);}
+}
+@media print {
+  .scan-workspace .scan-console, .scan-workspace .scan-feedback, .scan-workspace #scanner-status,
+  .scan-workspace #browser-check, .studio-detail:is(.scanner,.access-scanner) :is(.studio-skip,.studio-bar,.studio-footer) {display:none!important;}
+  .scan-workspace, .scan-workspace .scanner-shell {color:black; background:white; width:100%; padding:0; margin:0;}
+}

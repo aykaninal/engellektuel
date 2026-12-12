@@ -1,0 +1,307 @@
+{
+  "choices": {
+    "size": [
+      "Tekstiň ölçegi",
+      "Adaty",
+      "125%",
+      "150%",
+      "200%"
+    ],
+    "line": [
+      "Setir aralygy",
+      "Adaty",
+      "1,7 esse",
+      "2 esse",
+      "2,4 esse"
+    ],
+    "spacing": [
+      "Harplaryň aralygy",
+      "Adaty",
+      "Az",
+      "Ortaça",
+      "Giň"
+    ],
+    "font": [
+      "Şrift",
+      "Saýtyň şrifti",
+      "Kertiksiz",
+      "Kertikli",
+      "Deň inli"
+    ],
+    "align": [
+      "Teksti deňlemek",
+      "Saýtyň sazlamasy",
+      "Çepe",
+      "Merkeze",
+      "Saga"
+    ],
+    "contrast": [
+      "Kontrast",
+      "Saýtyň reňkleri",
+      "Açyk fon",
+      "Garaňky fon"
+    ],
+    "cursor": [
+      "Syçanjygyň görkezijisi",
+      "Saýtyň görkezijisi",
+      "Uly goýy",
+      "Uly ak"
+    ],
+    "images": [
+      "Suratlary gizle"
+    ],
+    "motion": [
+      "Hereketi duruz"
+    ],
+    "tooltip": [
+      "Gysga düşündirişler"
+    ],
+    "magnify": [
+      "Teksti ulaldyjy"
+    ],
+    "guide": [
+      "Okaýyş çyzygy"
+    ],
+    "mask": [
+      "Okaýyş maskasy"
+    ],
+    "links": [
+      "Salgylanmalary tapawutlandyr"
+    ],
+    "focus": [
+      "Klawiatura fokusyny görkez"
+    ],
+    "mute": [
+      "Mediýanyň sesini öçür"
+    ],
+    "targets": [
+      "Uly basyş meýdanlary"
+    ],
+    "reader": [
+      "Okaýyş görnüşi"
+    ],
+    "colorFilter": [
+      "Reňkleri tapawutlandyrmak üçin süzgüç",
+      "Öçük",
+      "Protanopiýa (gyzyl)",
+      "Deýteranopiýa (ýaşyl)",
+      "Tritanopiýa (gök we sary)"
+    ],
+    "mono": [
+      "Çal öwüşginler"
+    ],
+    "saturation": [
+      "Reňk doýgunlygy",
+      "Adaty",
+      "Pes",
+      "Doýgun"
+    ],
+    "brightness": [
+      "Ýagtylyk",
+      "Adaty",
+      "Öçügsi",
+      "Ýagty"
+    ],
+    "strength": [
+      "Kontrast derejesi",
+      "Adaty",
+      "Ortaça",
+      "Güýçli"
+    ],
+    "autoNight": [
+      "Awtomatik gije tertibi"
+    ],
+    "headingHighlight": [
+      "Sözbaşylary tapawutlandyr"
+    ],
+    "hoverHighlight": [
+      "Görkezijiniň aşagyndaky elementi tapawutlandyr"
+    ],
+    "textColor": [
+      "Tekstiň reňki",
+      "Saýtyň sazlamasy",
+      "Goýy syýa reňki",
+      "Ak",
+      "Gök",
+      "Benewşe",
+      "Goýy ýaşyl",
+      "Krem reňki"
+    ],
+    "headingColor": [
+      "Sözbaşylaryň reňki",
+      "Saýtyň sazlamasy",
+      "Goýy syýa reňki",
+      "Ak",
+      "Gök",
+      "Benewşe",
+      "Goýy ýaşyl",
+      "Krem reňki"
+    ],
+    "backgroundColor": [
+      "Fonuň reňki",
+      "Saýtyň sazlamasy",
+      "Goýy syýa reňki",
+      "Ak",
+      "Gök",
+      "Benewşe",
+      "Goýy ýaşyl",
+      "Krem reňki"
+    ]
+  },
+  "profiles": [
+    "Okamak tertibi",
+    "Pes görüş üçin goldaw",
+    "Ünsi jemlemek",
+    "Aýdyň görnüş",
+    "Hereketi azalt",
+    "Klawiatura bilen gezmek",
+    "Aňsat basmak",
+    "Disleksiýa üçin okamak",
+    "Reňkleri tapawutlandyrmaga ýardam"
+  ],
+  "profileHelp": [
+    "Abzaslary gysga setirler we ýönekeý şrift bilen görkezýär. Düşündirişi bolan elementiň üstüne görkezijini eltseňiz, gysga maglumat çykýar. Animasiýalar hem saklanýar.",
+    "Teksti 150%-e çenli ulaldyp, garaňky fonda görkezýär. Açyk jähekli uly görkezijini ekranda tapmak aňsatlaşýar.",
+    "Okaýan zolagyňyzyň daşyny garaňkylaşdyrýar, hereketi azaldýar we sahypadaky sesleri öçürýär. Zolagy indiki setire geçirmek üçin şol ýere degiň.",
+    "Açyk reňkli, ýokary kontrastly fon ulanýar we sözbaşylary hem-de baglanyşyklary tapawutlandyrýar.",
+    "Sahypadaky animasiýalary we oýnap duran wideolary sägindirýär, geçiş effektlerini öçürýär.",
+    "Baglanyşyklaryň aşagyny çyzýar. Tab düwmesi bilen geçeniňizde çarçuwa haýsy elementde durandygyňyzy görkezýär.",
+    "Görkezijini we düwmeler ýaly elementleriň basylýan ýerlerini ulaldýar. Tab düwmesi bilen geçeniňizde, saýlanan elementiň daşynda çäk görünýär.",
+    "Ýönekeý şrift ulanýar we harplaryň hem-de setirleriň arasyny giňeldýär. Tekstiň ýazuw ugry saklanýar.",
+    "Salgylanmalaryň we klawiatura bilen saýlanan elementiň daşyna çyzyk çekýär. Üç reňk süzgüjini synap, özüňize amatlysyny saýlaň."
+  ],
+  "copy": {
+    "quickProfilesHint": "Sazlamalary ulanmak üçin profil saýlaň. Her birini Sazlamalar bölüminde üýtgedip bilersiňiz.",
+    "quickProfilesTitle": "Taýýar profiller",
+    "tabHelp": "Kömek",
+    "tabQuickProfiles": "Çalt sazlamalar",
+    "quick": "Çalt sazlamalar",
+    "contrastSettings": "Kontrast",
+    "contrastTheme": "Fon görnüşi",
+    "helpSections": "Bölümi açmak ýa-da ýapmak",
+    "panelHeading": "Elýeterlilik sazlamalary",
+    "colorFilterHint": "Bir süzgüç saýlaň. Sahypadaky reňkler derrew üýtgär.",
+    "languageTitle": "Menýunyň dilini saýlaň",
+    "languageHint": "Menýu brauzeriňiziň dilinde açylýar. Bu ýerden başga dil saýlap bilersiňiz.",
+    "languageBack": "Dil saýlawyny ýap",
+    "tabProfiles": "Profiller",
+    "tabSettings": "Sazlamalar",
+    "tabNavigate": "Sahypa ugrukdyryjysy",
+    "profileIntro": "Profil saýlaň, soňra sazlamalary islegiňize görä üýtgediň.",
+    "keyboardHelp": "Klawiatura gysga ýollary",
+    "helpToggle": "Menýuny aç ýa-da ýap",
+    "helpClose": "Menýuny ýap",
+    "helpNext": "Saýlawlaryň arasynda öňe ýa-da yza geç",
+    "helpTabs": "Bölümler arasynda çep we sag peýkamlar bilen geçiň. Home birinji, End soňky bölüme geçirýär.",
+    "navHeadings": "Sözbaşylar",
+    "navRegions": "Sahypanyň bölümleri",
+    "navLinks": "Baglanyşyklar",
+    "navLevel": "Sözbaşy derejesi {level}",
+    "navNoRegions": "Bu sahypada geçmek üçin bölüm tapylmady.",
+    "navNoLinks": "Bu sahypada atlandyrylan baglanyşyk tapylmady.",
+    "navMore": "Has köp görkez",
+    "navMain": "Esasy mazmun",
+    "navHeader": "Sahypanyň ýokarky bölegi",
+    "navFooter": "Sahypanyň aşaky bölegi",
+    "navNavigation": "Geçiş menýusy",
+    "navAside": "Goşmaça mazmun",
+    "navSearch": "Gözleg",
+    "decrease": "Azalt",
+    "increase": "Artdyr",
+    "title": "Elýeterlilik menýusy",
+    "launch": "Elýeterlilik menýusyny aç",
+    "close": "Menýuny ýap",
+    "profiles": "Taýýar profiller",
+    "type": "Tekst we mazmun",
+    "read": "Okamak we sahypada gezmek",
+    "tools": "Sahypanyň gurallary",
+    "colors": "Reňkler",
+    "nightHint": "Enjam garaňky tertibe geçende sahypanyň fony hem garaňkylanýar. Kontrast üçin özüňiz saýlan reňkleriňiz ileri tutulýar.",
+    "reset": "Başlangyç sazlamalary dikelt",
+    "refreshed": "Başlangyç sazlamalar dikeldildi.",
+    "off": "Öçük",
+    "on": "Açyk",
+    "default": "Adaty görnüş",
+    "active": "Işjeň sazlamalaryň sany: {count}",
+    "language": "Menýunyň dili",
+    "headings": "Sözbaşa geç",
+    "scan": "Bellikleri barla",
+    "speech": "Teksti sesli oka",
+    "stop": "Sesli okaýşy duruz",
+    "empty": "Bu sahypada sesli okamak üçin tekst tapylmady.",
+    "nosound": "Sesli okamak üçin brauzeriňizde elýeterli ses bolmaly.",
+    "speaking": "Sesli okaýyş başlandy.",
+    "finished": "Sesli okaýyş tamamlandy.",
+    "stopped": "Sesli okaýyş duruzyldy.",
+    "zeroHeadings": "Bu sahypada görünýän sözbaşy tapylmady.",
+    "scanIntro": "Bu sahypadaky atlaryň we bellikleriň başlangyç barlagy",
+    "altIssue": "Alternatiw tekst atributy bolmadyk suratlar",
+    "controlIssue": "Ady tapylmadyk forma meýdanlary",
+    "buttonIssue": "Ady tapylmadyk düwmeler ýa-da salgylanmalar",
+    "scanHint": "Netijeler sahypany el bilen barlamaga kömek edýär.",
+    "closeResult": "Netijäni ýap",
+    "statement": "Elýeterlilik barada maglumat",
+    "feedback": "Pikir iber",
+    "guideLink": "Menýu gollanmasy",
+    "opensInNewTab": "Täze goýmada açylýar",
+    "poweredBy": "Engellektuel.com tarapyndan hödürlenýär",
+    "presetOff": "Profil öçürildi.",
+    "readHint": "Okaýyş çyzygyny ýa-da maskany süýşürmek üçin gerekli setire degiň, kursory süýşüriň ýa-da Alt düwmesini basyp saklap, ýokary ýa-da aşak ok düwmesine basyň.",
+    "bubbleHint": "Ulaldyjyny ulanmak ýa-da düşündirişi görmek üçin sahypadaky tekste degiň, kursory onuň üstüne getiriň ýa-da klawiatura bilen degişli elemente geçiň.",
+    "automatic": "Awtomatik · Brauzeriň dilini ulan",
+    "aiLabel": "Enjamdaky emeli aňyň bellik teklipleri",
+    "aiBusy": "Teklipler taýýarlanýar…",
+    "aiError": "Enjamdaky model teklip taýýarlap bilmedi.",
+    "toolsGuide": "Bu sazlamalar näme edýär?",
+    "nightPurpose": "Gijelerine enjamyňyzyň reňk tertibinde okaň.",
+    "customColors": "Özüňiz saýlaýan reňkler",
+    "navImages": "Düşündirişi bolan suratlar",
+    "navNoImages": "Bu sahypada düşündirişi bolan surat tapylmady.",
+    "customColorHint": "Tekstiň ýa-da sözbaşylaryň reňki fonuň reňkine ýakyn. Okamak aňsat bolar ýaly has açyk ýa-da has goýy reňki synap görüň.",
+    "navigationCategory": "Näme tapmak isleýärsiňiz?",
+    "navigationHint": "Sahypadaky ýerine geçmek üçin sanawdan bir elementi saýlaň."
+  },
+  "toolHelp": {
+    "size": "Goşmak düwmesi bilen teksti öňki ölçeginiň iki essesine çenli ulaldyň. Aýyrmak düwmesi ony kem-kemden kiçeldýär. Tutuş sahypany ulaltmak üçin brauzeriň ulaltmak sazlamasyny ulanyň.",
+    "font": "Saýtyň şriftini, kertiksiz, kertikli ýa-da deň inli şrifti saýlap bilersiňiz. Okamaga haýsysynyň amatlydygyny bir abzasda deňeşdiriň.",
+    "line": "Goşmak düwmesi setirleriň arasyny giňeldýär. Aýyrmak düwmesi bilen aralygy ýene daraldyp bilersiňiz.",
+    "align": "Abzaslary we sözbaşylary çepe, merkeze ýa-da saga deňläň. Saýtyň öňki deňlemesini hem saýlap bilersiňiz.",
+    "spacing": "Goşmak düwmesi harplaryň arasyny açýar. Sözler aşa seýrek görünse, aýyrmak düwmesine basyň.",
+    "magnify": "Tekste degiň ýa-da görkezijini üstüne eltiň. Tekstiň bir bölegi aýratyn penjirede uly harp bilen görkezilýär.",
+    "contrast": "Açyk fonda garaňky teksti ýa-da garaňky fonda açyk teksti saýlaň. Öňki görnüşine dolanmak üçin saýtyň reňklerini saýlaň.",
+    "strength": "Sahypadaky açyk we garaňky ýerleriň arasyndaky tapawudy artdyrýar. Ortaça ýa-da güýçli derejäni synap görüň.",
+    "mono": "Sahypa çal öwüşginlerde görünýär. Bu sazlamany öçürseňiz, reňkler gaýdyp gelýär.",
+    "saturation": "Reňkleri has solgun ýa-da has doýgun edip görkezýär. Adaty sazlama öňki reňk doýgunlygyny dikeldýär.",
+    "brightness": "Sahypadaky mazmuny öçügsi ýa-da has ýagty edip görkezýär.",
+    "colorFilter": "Sazlamalarda reňk süzgüjini açyň we üç süzgüjiň birini saýlaň.",
+    "reader": "Esasy tekstdäki uzyn setirleri gysgaldýar we setirleriň arasyny giňeldýär. Bu indiki setiri tapmaga kömek edýär.",
+    "guide": "Okaýan setiriňizi kese çyzyk bilen görkezýär. Çyzygy görkeziji, ekrana degmek ýa-da Alt bilen ýokary we aşak ok düwmeleri arkaly süýşüriň.",
+    "mask": "Kese okaýyş zolagynyň daşyndaky ýerleri garaňkylaşdyrýar. Zolagy süýşürmek üçin setire degiň ýa-da Alt bilen ýokary we aşak ok düwmelerini ulanyň.",
+    "speech": "Saýlan tekstiňizi sesli okaýar. Tekst saýlanmadyk bolsa, esasy mazmuny okaýar. Duruzmak üçin gaýtadan basyň.",
+    "mute": "Sahypadaky ses we wideo pleýerleriniň sesini öçürýär. Sazlamany öçüreniňizde, her pleýeriň öňki ses ýagdaýy dikeldilýär.",
+    "motion": "Sahypadaky animasiýalary we görkezilýän wideolary duruzýar. Geçiş täsirlerini we endigan süýşürmäni hem öçürýär.",
+    "images": "Tekstiň içindäki suratlary gizleýär. Suratlaryň eýeleýän ýeri saklanýar we gaýtadan bassaňyz olar görünýär.",
+    "focus": "Klawiatura bilen geçýän elementiňiziň daşyna aýdyň çyzyk çekýär. Indiki elementi görmek üçin Tab düwmesine basyň.",
+    "links": "Salgylanmalaryň aşagyna we daşyna çyzyk çekýär. Olary reňkine seretmezden hem adaty tekstden tapawutlandyryp bilersiňiz.",
+    "cursor": "Uly goýy ýa-da uly ak ok saýlaň. Ikisiniň hem fonuň üstünde saýgarylýan jähegi bar. Isleseňiz saýtyň görkezijisine dolanyň.",
+    "targets": "Düwmeleriň, menýudaky salgylanmalaryň we köp sanly forma meýdanlarynyň basylýan ýerini ulaldýar.",
+    "tooltip": "Düşündirişi bolan surata ýa-da dolandyryş elementine degseňiz ýa-da üstüne görkezijini eltseňiz, saýtyň beren düşündirişi görünýär.",
+    "scan": "Suratlarda alternatiw tekst üçin atributyň, forma meýdanlarynda, düwmelerde we salgylanmalarda bolsa adyň bardygyny barlaýar. Netijäni görmek üçin basyň.",
+    "headingHighlight": "Okaýan wagtyňyz her bölümiň başlanýan ýerini tapmak üçin sahypadaky sözbaşylary tapawutlandyrýar.",
+    "hoverHighlight": "Görkezijini salgylanmanyň, düwmäniň ýa-da forma meýdanynyň üstüne eltiň. Şol element has aýdyň görüner.",
+    "textColor": "Tekstiň reňkini sözbaşylaryň we fonuň reňkinden aýratyn saýlaň. «Saýtyň sazlamasy» tekstiň öňki reňkini dikeldýär.",
+    "headingColor": "Sözbaşylara aýratyn reňk saýlap, olary abzaslardan tapawutlandyryp bilersiňiz. Sözbaşylaryň öňki reňkine hem dolanyp bilersiňiz.",
+    "backgroundColor": "Sahypanyň fonuna reňk saýlaň. Okamaga amatly bolmagy üçin tekstiň we sözbaşylaryň reňkini aýratyn sazlap bilersiňiz."
+  },
+  "profilePurpose": [
+    "Uzyn tekstleri aňsat okaň",
+    "Garaňky fonda has uly ýazgy",
+    "Okaýan setiriňizi tapawutlandyryň",
+    "Sözbaşylary we baglanyşyklary tapawutlandyryň",
+    "Animasiýalary we wideolary sägindiriň",
+    "Klawiaturanyň fokusyny görüň",
+    "Görkezijini we basylýan ýerleri ulaldyň",
+    "Harplaryň we setirleriň arasyny giňeldiň",
+    "Reňk bilen bellenen maglumaty saýgarmaga kömek edýär."
+  ]
+}

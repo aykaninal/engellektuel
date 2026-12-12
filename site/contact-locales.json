@@ -1,0 +1,90 @@
+{
+  "tr": {
+    "role": "Kurucu ve geliştirici",
+    "intro": "Engellektuel’i, herkes ziyaret ettiği siteyi daha rahat kullanabilsin diye geliştirdim. Sitenize eklerken yardıma ihtiyacınız olursa veya bir fikrinizi paylaşmak isterseniz bana yazabilirsiniz.",
+    "message": "WhatsApp’tan yaz",
+    "follow": "Sosyal medyada takip et",
+    "website": "Kişisel sitem",
+    "description": "Engellektuel’in kurucusu ve geliştiricisi Aykan İnal’a ulaşın."
+  },
+  "en": {
+    "role": "Founder and developer",
+    "intro": "I built Engellektuel to help people use websites more comfortably. If you need help adding it to your site, or have an idea to share, send me a message.",
+    "message": "Message me on WhatsApp",
+    "follow": "Follow me on social media",
+    "website": "My website",
+    "description": "Get in touch with Aykan İnal, the founder and developer of Engellektuel."
+  },
+  "de": {
+    "role": "Gründer und Entwickler",
+    "intro": "Ich habe Engellektuel entwickelt, damit Menschen Websites leichter nutzen können. Schreiben Sie mir, wenn Sie beim Einrichten Hilfe brauchen oder eine Idee teilen möchten.",
+    "message": "Auf WhatsApp schreiben",
+    "follow": "In sozialen Medien folgen",
+    "website": "Meine Website",
+    "description": "Kontaktieren Sie Aykan İnal, den Gründer und Entwickler von Engellektuel."
+  },
+  "fr": {
+    "role": "Fondateur et développeur",
+    "intro": "J’ai créé Engellektuel pour que chacun puisse naviguer plus facilement sur les sites web. Écrivez-moi si vous avez besoin d’aide pour l’ajouter à votre site ou si vous avez une idée à partager.",
+    "message": "M’écrire sur WhatsApp",
+    "follow": "Me suivre sur les réseaux",
+    "website": "Mon site personnel",
+    "description": "Contactez Aykan İnal, fondateur et développeur d’Engellektuel."
+  },
+  "ru": {
+    "role": "Основатель и разработчик",
+    "intro": "Я создал Engellektuel, чтобы людям было удобнее пользоваться сайтами. Если вам нужна помощь с установкой или вы хотите поделиться идеей, напишите мне.",
+    "message": "Написать в WhatsApp",
+    "follow": "Мои соцсети",
+    "website": "Мой сайт",
+    "description": "Свяжитесь с основателем и разработчиком Engellektuel Айканом Иналом."
+  },
+  "az": {
+    "role": "Təsisçi və proqramçı",
+    "intro": "Engellektuel-i hər kəs saytlardan daha rahat istifadə edə bilsin deyə hazırladım. Saytınıza əlavə etmək üçün kömək lazımdırsa və ya bir fikrinizi bölüşmək istəyirsinizsə, mənə yazın.",
+    "message": "WhatsApp-da yazın",
+    "follow": "Sosial mediada izləyin",
+    "website": "Şəxsi saytım",
+    "description": "Engellektuel-in təsisçisi və proqramçısı Aykan İnal ilə əlaqə saxlayın."
+  },
+  "tk": {
+    "role": "Dörediji we programmaçy",
+    "intro": "Adamlar saýtlary has aňsat ulanyp bilsin diýip, Engellektuel-i döretdim. Ony saýtyňyza goşmak üçin kömek gerek bolsa ýa-da pikiriňizi paýlaşmak isleseňiz, maňa ýazyň.",
+    "message": "WhatsApp arkaly ýazyň",
+    "follow": "Sosial ulgamlarda yzarlaň",
+    "website": "Şahsy saýtym",
+    "description": "Engellektuel-iň döredijisi we programmaçysy Aykan İnal bilen habarlaşyň."
+  },
+  "ar": {
+    "role": "المؤسس والمطوّر",
+    "intro": "طوّرتُ Engellektuel ليتمكن الجميع من استخدام المواقع بسهولة أكبر. إذا احتجت إلى مساعدة في إضافته إلى موقعك أو كانت لديك فكرة تود مشاركتها، راسلني.",
+    "message": "راسلني على واتساب",
+    "follow": "تابعني على مواقع التواصل",
+    "website": "موقعي الشخصي",
+    "description": "تواصل مع أيكان إينال، مؤسس Engellektuel ومطوّره."
+  },
+  "fa": {
+    "role": "بنیان‌گذار و توسعه‌دهنده",
+    "intro": "Engellektuel را ساختم تا همه بتوانند راحت‌تر از وب‌سایت‌ها استفاده کنند. اگر برای افزودن آن به سایتتان به کمک نیاز دارید یا می‌خواهید پیشنهادی بدهید، به من پیام دهید.",
+    "message": "در واتس‌اپ پیام بدهید",
+    "follow": "در شبکه‌های اجتماعی دنبال کنید",
+    "website": "وب‌سایت شخصی من",
+    "description": "با آیکان اینال، بنیان‌گذار و توسعه‌دهندهٔ Engellektuel تماس بگیرید."
+  },
+  "zh": {
+    "role": "创始人兼开发者",
+    "intro": "我开发 Engellektuel，是为了让每个人都能更轻松地使用网站。如果您在安装时需要帮助，或是有想分享的点子，欢迎给我留言。",
+    "message": "通过 WhatsApp 联系我",
+    "follow": "在社交媒体上关注我",
+    "website": "我的个人网站",
+    "description": "联系 Engellektuel 创始人兼开发者 Aykan İnal。"
+  },
+  "el": {
+    "role": "Ιδρυτής και προγραμματιστής",
+    "intro": "Δημιούργησα το Engellektuel για να χρησιμοποιούν οι άνθρωποι τους ιστοτόπους πιο άνετα. Αν χρειάζεστε βοήθεια για να το προσθέσετε στον δικό σας ιστότοπο ή θέλετε να μοιραστείτε μια ιδέα, στείλτε μου μήνυμα.",
+    "message": "Στείλτε μου μήνυμα στο WhatsApp",
+    "follow": "Ακολουθήστε με στα κοινωνικά δίκτυα",
+    "website": "Ο ιστότοπός μου",
+    "description": "Επικοινωνήστε με τον Aykan İnal, ιδρυτή και προγραμματιστή του Engellektuel."
+  }
+}

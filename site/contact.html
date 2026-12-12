@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="{{htmlLang}}" dir="{{dir}}">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fafaf8"><meta name="description" content="{{description}}">
+  <title>{{title}} · Engellektuel</title>
+  {{alternates}}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/brand.css"><link rel="stylesheet" href="/engellektuel-flags.css">
+  <script defer src="/engellektuel-flags.js"></script><script defer src="/erisim-dugmesi.js" data-language="{{htmlLang}}"></script>
+  <style>
+    .contact-nav{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;padding-block:14px}
+    .contact-nav .nav-tools{margin-inline-start:auto}
+    .contact-nav nav{display:flex;flex-wrap:wrap;align-items:center}
+    .contact-nav nav a[aria-current]{color:#41349b;text-decoration:underline;text-underline-offset:5px}
+    .contact-main{padding-block:clamp(38px,6vw,82px) clamp(50px,7vw,100px);min-block-size:67vh}
+    .contact-main h1{font-size:clamp(42px,5.4vw,75px);margin-bottom:26px}
+    .contact-main{max-width:58rem}
+    .founder-url{display:inline-block;margin-top:6px;color:#443a93;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+    .founder-card{position:relative;overflow:hidden;background:#efedf9;border:1px solid #d6d0ed;border-radius:18px;padding:clamp(22px,4vw,44px)}
+    .founder-identity{display:flex;align-items:center;gap:clamp(16px,3vw,30px);margin-bottom:22px;flex-wrap:wrap}
+    .founder-portrait{display:block;width:clamp(150px,15vw,195px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:14px;box-shadow:0 4px 14px #392b651c}
+    .founder-card h2{font-size:clamp(29px,3.3vw,48px);line-height:1.12;letter-spacing:-.045em}
+    .founder-role{font-weight:650;color:#493b97;margin:6px 0 0}
+    .founder-copy{max-width:52ch;font-size:clamp(16px,1.2vw,18px);line-height:1.6}
+    .message{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:9px 15px;border-radius:9px;background:#285941;color:white;font-weight:650;text-decoration:none}
+    .message:hover{background:#16422c}
+    .contact-main svg{width:21px;height:21px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    .contact-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:21px}
+    .channel-list{display:flex;gap:6px;flex-wrap:wrap}
+    .channel-link{display:inline-grid;place-items:center;width:44px;height:44px;border:1px solid #c4bdd5;border-radius:9px;background:white;color:#43358d}
+    .channel-link:hover{border-color:#7564bd;background:#f4f1fc}
+    .contact-actions a:focus-visible,.founder-url:focus-visible{outline:3px solid #775300;outline-offset:3px}
+    @media(max-width:800px){.contact-nav nav{order:3;width:100%;gap:12px 22px}.contact-nav .nav-tools{max-width:100%}.contact-main{padding-block:30px 45px}.contact-nav{gap:8px}}
+    @media(max-width:450px){.contact-nav .wordmark{gap:5px;font-size:18px}.contact-nav .mark{width:27px;height:27px}.contact-nav .nav-tools{gap:6px}.contact-nav .owner-nav{max-width:110px;line-height:1.2;font-size:13px}.contact-nav nav{font-size:13px}}
+    html[dir=rtl] .contact-main h1,html[dir=rtl] .contact-main h2{letter-spacing:normal}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#contact">{{skip}}</a>
+  <header class="topbar"><div class="shell nav contact-nav">
+    {{brandHeader}}
+    <nav aria-label="{{mainNav}}"><a href="/erisilebilirlik-{{code}}.html">{{access}}</a><a href="/cerez-izinleri-{{code}}.html">{{cookies}}</a><a href="{{path}}" aria-current="page">{{title}}</a></nav>
+    <div class="nav-tools"><a class="owner-nav" href="/panel?lang={{code}}">{{ownerNav}}</a><div class="language-field"><select id="contact-lang" aria-label="{{language}}">{{options}}</select></div></div>
+  </div></header>
+  <main class="shell contact-main" id="contact" tabindex="-1">
+    <h1>{{title}}</h1>
+      <section class="founder-card" aria-labelledby="founder">
+        <div class="founder-identity">
+          <img class="founder-portrait" src="/aykan-inal.webp" alt="Aykan İnal" width="800" height="800">
+          <div>
+            <h2 id="founder"><bdi lang="tr">Aykan İnal</bdi></h2>
+            <a class="founder-url" href="{{webUrl}}" rel="me noreferrer"><bdi>www.aykaninal.com.tr</bdi></a>
+            <p class="founder-role">{{role}}</p>
+          </div>
+        </div>
+        <p class="founder-copy">{{intro}}</p>
+        <div class="contact-actions">
+          <a class="message" href="{{whatsappUrl}}" rel="noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 11.8a8.6 8.6 0 0 1-12.8 7.6L3 20.8l1.4-4.5A8.7 8.7 0 1 1 20.5 11.8Z"/><path d="M8.5 7.4c-.4.1-.9 1-.7 1.8.7 2.9 3.9 6.1 6.5 6.5.9.2 1.7-.3 2-1.1l-1.9-1.3-.9.7a6.5 6.5 0 0 1-3.6-3.4l.7-.9-1-2.2Z"/></svg>{{message}}</a>
+          <div class="channel-list" role="group" aria-label="{{follow}}">{{socials}}</div>
+        </div>
+      </section>
+  </main>
+  <footer><div class="shell">{{brandHeader}}<span lang="tr">Aykan İnal</span></div></footer>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const picker = document.getElementById('contact-lang');
+      window.EngellektuelSitePrefs.bindLanguagePicker(picker, option => {
+        location.assign(option.dataset.path + location.hash);
+      });
+    });
+  </script>
+</body></html>

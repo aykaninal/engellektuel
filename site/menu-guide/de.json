@@ -1,0 +1,26 @@
+{
+  "title": "Anleitung zum Menü für Barrierefreiheit",
+  "intro": "Mit dem Menü können Sie Schrift vergrößern, beim Lesen einer Zeile folgen oder die Farben anpassen. Probieren Sie eine Einstellung direkt auf dieser Seite aus.",
+  "openLabel": "Menü hier ausprobieren",
+  "startTitle": "Wie verwende ich das Menü?",
+  "steps": [
+    "Wählen Sie das „e“ von Engellektuel in der Ecke der Seite oder drücken Sie Alt + U.",
+    "Das Menü öffnet sich im Reiter „{quick}“. Wählen Sie eines der acht Profile oder passen Sie unter „{settings}“ einzelne Werkzeuge an. Den Link „{guide}“ finden Sie in jedem Reiter oben neben Alt + U.",
+    "Schließen Sie das Menü mit dem Kreuz oder mit Esc. Ihre Einstellungen bleiben auf der Seite aktiv."
+  ],
+  "tasksTitle": "Was möchten Sie tun?",
+  "questions": [
+    "Wie kann ich den Text vergrößern und leichter lesen?",
+    "Wie kann ich Farben und Kontrast ändern?",
+    "Wie bleibe ich beim Lesen in der Zeile oder reduziere ablenkende Bewegungen?",
+    "Wie finde ich Links, Überschriften, den Mauszeiger oder das mit der Tastatur ausgewählte Element?",
+    "Wie lasse ich mir Text vorlesen oder prüfe die Beschriftungen der Seite?"
+  ],
+  "profilesTitle": "Voreingestellte Profile",
+  "profilesIntro": "Ein Profil aktiviert mehrere Einstellungen. Es kann jeweils ein Profil aktiv sein. Wählen Sie es erneut, um es auszuschalten. Ihre vorherigen Einstellungen und Ihre manuellen Änderungen bleiben erhalten.",
+  "navTitle": "Seitennavigation",
+  "navText": "Wählen Sie im Reiter „{navigation}“ eine Überschrift, einen Seitenbereich, einen Link oder ein Bild mit Beschreibung. Der Tastaturfokus wechselt zum gewählten Element. Bedeckt das Menü fast den ganzen Bildschirm, schließt es sich automatisch.",
+  "resetTitle": "Zur ursprünglichen Ansicht zurückkehren",
+  "resetText": "Wählen Sie im Menü „{reset}“, um zur Standardansicht zurückzukehren.",
+  "contentsLabel": "In dieser Anleitung"
+}

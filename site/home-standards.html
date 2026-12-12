@@ -1,0 +1,39 @@
+<section class="eng-standards" id="standartlar" tabindex="-1" aria-labelledby="home-standards-title">
+  <div class="egstd-wrap">
+    <header class="egstd-head">
+      <h2 id="home-standards-title">{{title}}</h2>
+      <div><p>{{intro}}</p><a class="egstd-link" href="{{standardsDetailUrl}}">{{detailLink}}</a></div>
+    </header>
+    <div class="egstd-grid">
+      <article class="egstd-wcag">
+        <div class="egstd-key"><img src="{{keyArtUrl}}" alt="" width="960" height="640" loading="lazy" decoding="async"></div>
+        <div class="egstd-feature-copy">
+          <h3><small dir="ltr">WCAG 2.2</small>{{wcagTitle}}</h3>
+          <p>{{wcagText}}</p>
+          <a class="egstd-try" href="{{focusDemoUrl}}">{{focusLink}}</a>
+        </div>
+      </article>
+      <article class="egstd-side egstd-aria">
+        <div class="egstd-side-copy"><h3><small dir="ltr">WAI-ARIA</small>{{ariaTitle}}</h3><p>{{ariaText}}</p></div>
+        <div class="egstd-reader">
+          <div class="egstd-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <details class="egstd-menu">
+            <summary><span>{{menuLabel}}</span><span class="egstd-indicator" aria-hidden="true"></span></summary>
+            <p>{{menuItem}}</p>
+          </details>
+          <span class="egstd-state" aria-hidden="true"><span class="egstd-closed">{{menuClosed}}</span><span class="egstd-open">{{menuOpen}}</span></span>
+        </div>
+      </article>
+      <article class="egstd-side egstd-en">
+        <div class="egstd-side-copy"><h3><small dir="ltr">EN 301 549</small>{{enTitle}}</h3><p>{{enText}}</p></div>
+        <div class="egstd-pages" aria-hidden="true">
+          <div class="egstd-sheet"><b dir="ltr">§ 9</b><span class="egstd-field">{{formLabel}}</span><i></i><span class="egstd-submit">{{formAction}}</span></div>
+        </div>
+      </article>
+    </div>
+    <div class="egstd-publisher">
+      <a href="https://www.w3.org/"><img src="{{w3cMarkUrl}}" width="52" height="52" alt="World Wide Web Consortium (W3C)" loading="lazy" decoding="async"></a>
+      <p>{{publisherNote}}</p>
+    </div>
+  </div>
+</section>

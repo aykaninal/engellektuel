@@ -1,0 +1,26 @@
+{
+  "title": "Erişilebilirlik menüsü kullanım rehberi",
+  "intro": "Yazıyı büyütmek, okuduğunuz satırı takip etmek veya renkleri değiştirmek için menüyü kullanabilirsiniz. İstediğiniz ayarı bu sayfada deneyin.",
+  "openLabel": "Menüyü burada dene",
+  "startTitle": "Menüyü nasıl kullanırım?",
+  "steps": [
+    "Sayfanın köşesindeki erişilebilirlik düğmesine basın. Varsayılan simge Engellektuel’in “e” logosudur. Klavyede Alt + U da menüyü açar.",
+    "“{quick}” sekmesinde ihtiyacınıza uygun profili seçin. Profilin açtığı ayarları “{settings}” sekmesinde görebilir ve tek tek değiştirebilirsiniz. Menünün üstünde, Alt + U kısayolunun yanındaki “{guide}” bağlantısını her sekmeden açabilirsiniz.",
+    "Menüyü çarpı düğmesiyle veya Esc tuşuyla kapatın. Seçimleriniz sayfada etkin kalır."
+  ],
+  "tasksTitle": "Ne yapmak istiyorsunuz?",
+  "questions": [
+    "Yazıyı nasıl büyütürüm?",
+    "Renkleri ve kontrastı nasıl değiştiririm?",
+    "Okuduğum satırı nasıl takip ederim?",
+    "Bağlantıları ve imleci nasıl belirginleştiririm?",
+    "Metni nasıl dinlerim? Etiketleri nasıl kontrol ederim?"
+  ],
+  "profilesTitle": "Hazır profiller",
+  "profilesIntro": "Bir profil birkaç ayarı birlikte uygular. Aynı anda bir profil kullanabilirsiniz. Profili kapatmak için tekrar seçin. Önceki tercihleriniz geri gelir ve elle yaptığınız değişiklikler korunur.",
+  "navTitle": "Sayfa gezginini nasıl kullanırım?",
+  "navText": "“{navigation}” sekmesinden bir başlık, sayfa bölgesi, bağlantı veya açıklamalı görsel seçin. Klavye odağı seçtiğiniz öğeye gider. Menü ekranın çoğunu kaplıyorsa otomatik kapanır.",
+  "resetTitle": "Başlangıç görünümüne dönün",
+  "resetText": "Varsayılan görünüme dönmek için menüde “{reset}” düğmesine basın.",
+  "contentsLabel": "Rehberdeki bölümler"
+}

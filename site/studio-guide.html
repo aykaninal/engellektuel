@@ -1,0 +1,32 @@
+<main id="main" tabindex="-1">
+  <article class="guide" aria-labelledby="guide-title">
+    <header class="guide-mast">
+      <div class="studio-shell">
+        <div><a class="guide-parent" href="{{cookiePath}}">{{navCookies}}</a>
+        <h1 id="guide-title">{{title}}</h1></div>
+        <p class="guide-intro">{{description}}</p>
+      </div>
+    </header>
+    <div class="studio-shell guide-layout">
+      <nav class="guide-index" aria-labelledby="guide-title">
+        <ul>{{guideIndex}}</ul>
+      </nav>
+      <div class="guide-body">
+        {{guideSections}}
+        <section class="guide-steps" aria-labelledby="guide-steps">
+          <h2 id="guide-steps">{{stepsTitle}}</h2>
+          <ol>{{guideSteps}}</ol>
+        </section>
+        <div class="guide-actions">
+          <a class="studio-secondary" href="{{scannerPath}}">{{scannerTitle}}</a>
+          <a class="studio-primary" href="{{cookiePath}}#cookie-demo-title">{{demoLabel}}</a>
+          <a class="studio-secondary" href="/panel?lang={{code}}&amp;view=add">{{setupLabel}}</a>
+        </div>
+        <section class="guide-sources" aria-labelledby="guide-sources">
+          <h2 id="guide-sources">{{sourcesLabel}}</h2>
+          <ul>{{guideSources}}</ul>
+        </section>
+      </div>
+    </div>
+  </article>
+</main>

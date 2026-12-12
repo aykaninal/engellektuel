@@ -1,0 +1,26 @@
+{
+  "title": "Accessibility menu guide",
+  "intro": "Use the menu to enlarge text, follow a line as you read or change the colors. Try a setting on this page to see how it feels.",
+  "openLabel": "Try the menu here",
+  "startTitle": "How do I use the menu?",
+  "steps": [
+    "Select the Engellektuel “e” in the corner of the page, or press Alt + U.",
+    "The menu opens on “{quick}”. Choose one of eight profiles, or open “{settings}” to adjust individual tools. From any tab, open “{guide}” next to Alt + U at the top of the menu.",
+    "Close the menu with the close button or Esc. Your choices stay active on the page."
+  ],
+  "tasksTitle": "What would you like to do?",
+  "questions": [
+    "How can I enlarge the text and make it easier to read?",
+    "How can I change the colors and contrast?",
+    "How can I follow one line or reduce distracting movement?",
+    "How can I spot links, headings, my pointer or the item I reach with the keyboard?",
+    "How can I listen to the text or check the labels on this page?"
+  ],
+  "profilesTitle": "Ready-to-use profiles",
+  "profilesIntro": "A profile applies several settings together. Use one profile at a time. Select it again to turn it off. Your earlier preferences return, including any adjustments you made by hand.",
+  "navTitle": "Navigate page",
+  "navText": "In “{navigation}”, choose a heading, page region, link or image with a description. Keyboard focus moves to that item. If the menu covers most of the screen, it closes automatically.",
+  "resetTitle": "Restore the original view",
+  "resetText": "Select “{reset}” in the menu to return to the default view.",
+  "contentsLabel": "In this guide"
+}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="{{htmlLang}}" dir="{{direction}}">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fafaf8"><meta name="description" content="{{description}}">
+  <title>{{title}} · Engellektuel</title>
+  <link rel="canonical" href="{{origin}}{{path}}">
+  {{alternates}}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/brand.css"><link rel="stylesheet" href="/services.css"><link rel="stylesheet" href="/engellektuel-flags.css">
+  <script defer src="/engellektuel-flags.js"></script>
+  <script defer src="/erisim-dugmesi.js" data-language="{{htmlLang}}"></script>
+</head>
+<body class="service-page {{service}}">
+  <a class="skip" href="#main">{{skip}}</a>
+  <header class="topbar"><div class="shell nav service-nav">
+    {{brandHeader}}
+    <nav aria-label="{{nav}}">
+      <a href="{{accessPath}}"{{currentAccess}}>{{navAccessibility}}</a>
+      <a href="{{cookiePath}}"{{currentCookies}}>{{navCookies}}</a>
+      <a href="{{contactPath}}">{{navContact}}</a>
+    </nav>
+    <div class="nav-tools">
+      <a class="owner-nav" href="/panel?lang={{code}}">{{ownerNav}}</a>
+      <div class="language-field"><select id="service-language" dir="auto" aria-label="{{language}}">{{languageOptions}}</select></div>
+    </div>
+  </div></header>
+  <main id="main" tabindex="-1">
+    <section class="service-hero" aria-labelledby="title"><div class="shell service-hero-inner">
+      <div class="service-intro">
+        <h1 id="title">{{title}}</h1>
+        <p>{{description}}</p>
+        <div class="service-actions">
+          <a class="button main-action" href="/hizmetleri-dene.html?{{demoQuery}}">{{demoLabel}} <span aria-hidden="true" class="forward-arrow">→</span></a>
+          <a class="button secondary" href="/panel?lang={{code}}&amp;view=add">{{add}}</a>
+        </div>
+      </div>
+      <aside class="service-example" aria-labelledby="example-title">
+        <svg class="service-glyph" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{{serviceIcon}}</svg>
+        <h2 id="example-title">{{exampleTitle}}</h2><p>{{exampleText}}</p>
+      </aside>
+    </div></section>
+    <div class="shell service-content">
+      <section class="service-use" aria-labelledby="use-title">
+        <h2 id="use-title">{{useHeading}}</h2>
+        <div class="service-list">{{useCases}}</div>
+      </section>
+      <aside class="service-setup" aria-labelledby="setup-title">
+        <h2 id="setup-title">{{setupHeading}}</h2>
+        <ol>
+          <li><h3>{{stepSiteTitle}}</h3><p>{{stepSiteText}}</p></li>
+          <li><h3>{{stepServiceTitle}}</h3><p>{{stepServiceText}}</p></li>
+          <li><h3>{{stepInstallTitle}}</h3><p>{{stepInstallText}}</p></li>
+        </ol>
+        <a class="button main-action" href="/panel?lang={{code}}&amp;view=add">{{getSiteCode}}</a>
+        <a class="install-link" href="/{{code}}.html#kurulum">{{goSetup}}</a>
+      </aside>
+    </div>
+  </main>
+  <footer><div class="shell"><a href="/{{code}}.html">{{home}}</a><a href="{{contactPath}}">{{navContact}}</a></div></footer>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const select = document.getElementById('service-language');
+      window.EngellektuelSitePrefs.bindLanguagePicker(select, option => {
+        location.assign(option.dataset.path + location.hash);
+      });
+    });
+  </script>
+</body>
+</html>

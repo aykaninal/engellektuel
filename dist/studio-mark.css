@@ -1,0 +1,25 @@
+@font-face {
+  font-family: "Rubik";
+  src: url("/engellektuel-rubik-bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+:root { --studio-heading: "Rubik", "Segoe UI", Arial, sans-serif; }
+.studio-brand { display: inline-flex; align-items: center; justify-content: flex-start; inline-size: clamp(205px, 17vw, 245px); max-inline-size: 100%; min-block-size: 44px; flex: 0 1 auto; text-decoration: none; border-radius: 3px; }
+.studio-brand img { display: block; inline-size: 100%; block-size: auto; }
+.studio-brand:focus-visible { outline: 3px solid #3449dc; outline-offset: 5px; }
+@media(max-width:560px){ .studio-brand { inline-size:clamp(158px,50vw,200px); } }
+
+.studio-arrow { display: inline-block; inline-size: 1em; block-size: 1em; flex: none; vertical-align: -.12em; }
+[dir="rtl"] .studio-arrow { transform: scaleX(-1); }
+
+@media screen {
+  html:has([data-sticky-mast]) { scroll-padding-block-start: calc(var(--eg-header-height, 5.25rem) + .75rem); }
+  body > header[data-sticky-mast] {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 5;
+    background-color: #fff;
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "choices": {
+    "size": [
+      "Mətnin ölçüsü",
+      "Standart",
+      "125%",
+      "150%",
+      "200%"
+    ],
+    "line": [
+      "Sətirarası məsafə",
+      "Standart",
+      "1,7 dəfə",
+      "2 dəfə",
+      "2,4 dəfə"
+    ],
+    "spacing": [
+      "Hərflərarası məsafə",
+      "Standart",
+      "Az",
+      "Orta",
+      "Geniş"
+    ],
+    "font": [
+      "Şrift",
+      "Saytın şrifti",
+      "Çərtiksiz",
+      "Çərtikli",
+      "Sabit enli"
+    ],
+    "align": [
+      "Mətnin düzülüşü",
+      "Saytın seçimi",
+      "Sola",
+      "Mərkəzə",
+      "Sağa"
+    ],
+    "contrast": [
+      "Kontrast",
+      "Saytın rəngləri",
+      "Açıq fon",
+      "Tünd fon"
+    ],
+    "cursor": [
+      "Siçan kursoru",
+      "Saytın kursoru",
+      "İri tünd",
+      "İri ağ"
+    ],
+    "images": [
+      "Şəkilləri gizlət"
+    ],
+    "motion": [
+      "Hərəkəti dayandır"
+    ],
+    "tooltip": [
+      "İzahedici ipucları"
+    ],
+    "magnify": [
+      "Mətn böyüdücüsü"
+    ],
+    "guide": [
+      "Oxu xətti"
+    ],
+    "mask": [
+      "Oxu maskası"
+    ],
+    "links": [
+      "Keçidləri vurğula"
+    ],
+    "focus": [
+      "Klaviatura fokusunu vurğula"
+    ],
+    "mute": [
+      "Medianın səsini söndür"
+    ],
+    "targets": [
+      "Böyük klik sahələri"
+    ],
+    "reader": [
+      "Oxu görünüşü"
+    ],
+    "colorFilter": [
+      "Rəng korluğu filtri",
+      "Söndürülüb",
+      "Protanopiya (qırmızı)",
+      "Deyteranopiya (yaşıl)",
+      "Tritanopiya (mavi və sarı)"
+    ],
+    "mono": [
+      "Boz çalarlar"
+    ],
+    "saturation": [
+      "Rəng doyması",
+      "Standart",
+      "Zəif",
+      "Canlı"
+    ],
+    "brightness": [
+      "Parlaqlıq",
+      "Standart",
+      "Zəif",
+      "Parlaq"
+    ],
+    "strength": [
+      "Kontrast səviyyəsi",
+      "Standart",
+      "Orta",
+      "Güclü"
+    ],
+    "autoNight": [
+      "Avtomatik gecə rejimi"
+    ],
+    "headingHighlight": [
+      "Başlıqları vurğula"
+    ],
+    "hoverHighlight": [
+      "Kursorun altındakı elementi vurğula"
+    ],
+    "textColor": [
+      "Mətnin rəngi",
+      "Saytın seçimi",
+      "Tünd mürəkkəb rəngi",
+      "Ağ",
+      "Mavi",
+      "Bənövşəyi",
+      "Tünd yaşıl",
+      "Krem rəngi"
+    ],
+    "headingColor": [
+      "Başlıqların rəngi",
+      "Saytın seçimi",
+      "Tünd mürəkkəb rəngi",
+      "Ağ",
+      "Mavi",
+      "Bənövşəyi",
+      "Tünd yaşıl",
+      "Krem rəngi"
+    ],
+    "backgroundColor": [
+      "Fonun rəngi",
+      "Saytın seçimi",
+      "Tünd mürəkkəb rəngi",
+      "Ağ",
+      "Mavi",
+      "Bənövşəyi",
+      "Tünd yaşıl",
+      "Krem rəngi"
+    ]
+  },
+  "profiles": [
+    "Oxu rejimi",
+    "Zəif görmə dəstəyi",
+    "Diqqəti cəmləmə",
+    "Yüksək görünürlük",
+    "Hərəkəti azalt",
+    "Klaviatura ilə naviqasiya",
+    "Rahat klikləmə",
+    "Disleksiya üçün oxu",
+    "Rəngləri ayırd etməyə dəstək"
+  ],
+  "profileHelp": [
+    "Oxu görünüşündə abzasların sətirləri qısalır, araları açılır və sadə şrift seçilir. İzahı olan elementə yaxınlaşanda ipucu görünür. Animasiyalar da dayandırılır.",
+    "Mətni 150%-ə qədər böyüdür və tünd fonda göstərir. Açıq haşiyəli iri kursoru ekranda izləmək asanlaşır.",
+    "Oxuduğunuz zolağın kənarlarını qaraldır, hərəkəti azaldır və səhifədəki medianın səsini kəsir. Növbəti sətrə toxunaraq zolağın yerini dəyişin.",
+    "Açıq rəngli, yüksək kontrastlı fondan istifadə edir, başlıqları və keçidləri vurğulayır.",
+    "Səhifədəki animasiyaları və oynayan videoları dayandırır, keçid effektlərini söndürür.",
+    "Keçidlərin altından xətt çəkir. Tab düyməsi ilə irəlilədikcə çərçivə hansı elementdə olduğunuzu göstərir.",
+    "Kursoru və düymələr kimi elementlərin basılan sahəsini böyüdür. Tab düyməsi ilə keçəndə cari elementin ətrafında haşiyə görünür.",
+    "Sadə şrift seçir, hərflər və sətirlər arasındakı məsafəni artırır. Mətnin yazı istiqaməti qorunur.",
+    "Keçidlərə və klaviatura ilə seçilən elementə haşiyə çəkir. Üç rəng filtrini növbə ilə sınayıb sizə uyğun olanı seçə bilərsiniz."
+  ],
+  "copy": {
+    "quickProfilesHint": "Ayarları tətbiq etmək üçün profil seçin. Hər ayarı Ayarlar bölməsində dəyişə bilərsiniz.",
+    "quickProfilesTitle": "Hazır profillər",
+    "tabHelp": "Kömək",
+    "tabQuickProfiles": "Sürətli ayarlar",
+    "quick": "Sürətli ayarlar",
+    "contrastSettings": "Kontrast",
+    "contrastTheme": "Fon mövzusu",
+    "helpSections": "Bölməni açın və ya bağlayın",
+    "panelHeading": "Əlçatanlıq ayarları",
+    "colorFilterHint": "Bir filtr seçin. Səhifənin rəngləri dərhal dəyişir.",
+    "languageTitle": "Menyunun dilini seçin",
+    "languageHint": "Menyu brauzerinizin dilində açılır. Burada başqa dil seçə bilərsiniz.",
+    "languageBack": "Dil seçimini bağla",
+    "tabProfiles": "Profillər",
+    "tabSettings": "Ayarlar",
+    "tabNavigate": "Səhifə bələdçisi",
+    "profileIntro": "Profil seçin, sonra ayarları özünüzə uyğunlaşdırın.",
+    "keyboardHelp": "Klaviatura qısayolları",
+    "helpToggle": "Menyunu aç və ya bağla",
+    "helpClose": "Menyunu bağla",
+    "helpNext": "Seçimlər arasında irəli və ya geri keç",
+    "helpTabs": "Vərəqlər arasında sol və sağ oxlarla keçin. Home ilk vərəqə, End isə sonuncuya aparır.",
+    "navHeadings": "Başlıqlar",
+    "navRegions": "Səhifə bölmələri",
+    "navLinks": "Keçidlər",
+    "navLevel": "Başlıq səviyyəsi {level}",
+    "navNoRegions": "Bu səhifədə keçid üçün bölmə tapılmadı.",
+    "navNoLinks": "Bu səhifədə adı olan keçid tapılmadı.",
+    "navMore": "Daha çox göstər",
+    "navMain": "Əsas məzmun",
+    "navHeader": "Səhifənin üst hissəsi",
+    "navFooter": "Səhifənin alt hissəsi",
+    "navNavigation": "Naviqasiya menyusu",
+    "navAside": "Əlavə məzmun",
+    "navSearch": "Axtarış",
+    "decrease": "Azalt",
+    "increase": "Artır",
+    "title": "Əlçatanlıq menyusu",
+    "launch": "Əlçatanlıq menyusunu aç",
+    "close": "Menyunu bağla",
+    "profiles": "Hazır profillər",
+    "type": "Mətn və məzmun",
+    "read": "Oxu və naviqasiya",
+    "tools": "Səhifə alətləri",
+    "colors": "Rənglər",
+    "nightHint": "Cihaz tünd rejimə keçəndə səhifəyə də tünd fon tətbiq olunur. Kontrast üçün özünüz rəng sxemi seçmisinizsə, həmin seçim qüvvədə qalır.",
+    "reset": "Ayarları sıfırla",
+    "refreshed": "İlkin ayarlar bərpa edildi.",
+    "off": "Sönülü",
+    "on": "Açıq",
+    "default": "Standart görünüş",
+    "active": "Aktiv ayarların sayı: {count}",
+    "language": "Menyunun dili",
+    "headings": "Başlığa keç",
+    "scan": "Etiketləri yoxla",
+    "speech": "Mətni səsləndir",
+    "stop": "Səsləndirməni dayandır",
+    "empty": "Bu səhifədə səsləndirilə bilən mətn tapılmadı.",
+    "nosound": "Mətni səsləndirmək üçün brauzerinizdə uyğun səs olmalıdır.",
+    "speaking": "Səsləndirmə başladı.",
+    "finished": "Səsləndirmə tamamlandı.",
+    "stopped": "Səsləndirmə dayandırıldı.",
+    "zeroHeadings": "Səhifədə görünən başlıq tapılmadı.",
+    "scanIntro": "Bu səhifədə ad və etiketlərin ilkin yoxlanışı",
+    "altIssue": "Alternativ mətn atributu olmayan şəkillər",
+    "controlIssue": "Adı müəyyən edilməyən forma sahələri",
+    "buttonIssue": "Adı müəyyən edilməyən düymələr və ya keçidlər",
+    "scanHint": "Nəticələr səhifəni əl ilə yoxlamağa kömək edir.",
+    "closeResult": "Nəticəni bağla",
+    "statement": "Əlçatanlıq haqqında məlumat",
+    "feedback": "Rəy göndər",
+    "guideLink": "Menyu bələdçisi",
+    "opensInNewTab": "Yeni vərəqdə açılır",
+    "poweredBy": "Engellektuel.com tərəfindən təqdim olunur",
+    "presetOff": "Profil söndürüldü.",
+    "readHint": "Oxu xəttini və ya maskanı hərəkət etdirmək üçün istədiyiniz sətrə toxunun, kursoru hərəkət etdirin və ya Alt düyməsini basılı saxlayaraq yuxarı və ya aşağı oxu basın.",
+    "bubbleHint": "Böyüdücü və ya ipucundan istifadə etmək üçün səhifədəki mətnə toxunun, kursoru üzərinə gətirin və ya klaviatura ilə həmin elementə keçin.",
+    "automatic": "Avtomatik · Brauzerin dilindən istifadə et",
+    "aiLabel": "Cihazdakı süni intellektlə etiket təklifləri",
+    "aiBusy": "Təkliflər hazırlanır…",
+    "aiError": "Cihazdakı model təklif hazırlaya bilmədi.",
+    "toolsGuide": "Bu ayarlar nə üçündür?",
+    "nightPurpose": "Gecə istifadə etdiyiniz rəng rejiminə uyğun oxuyun.",
+    "customColors": "Fərdi rənglər",
+    "navImages": "Təsviri olan şəkillər",
+    "navNoImages": "Bu səhifədə təsviri olan şəkil tapılmadı.",
+    "customColorHint": "Mətnin və ya başlıqların rəngi fona yaxındır. Daha rahat oxumaq üçün açıq və ya tünd rəng sınayın.",
+    "navigationCategory": "Nə tapmaq istəyirsiniz?",
+    "navigationHint": "Səhifədə istədiyiniz yerə keçmək üçün siyahıdan bir element seçin."
+  },
+  "toolHelp": {
+    "size": "Artı düyməsi ilə səhifədəki mətni ilkin ölçüsünün iki mislinədək böyüdün. Kiçiltmək üçün mənfi düyməsindən istifadə edin. Bütün səhifəni böyütmək üçün brauzerin miqyas ayarından istifadə edin.",
+    "font": "Saytın şriftini, çərtiksiz, çərtikli və ya sabit enli şrifti seçə bilərsiniz. Hansının rahat oxunduğunu eyni abzasda müqayisə edin.",
+    "line": "Artı düyməsi ilə sətirlərin arasını açın. Mənfi düyməsi ilə aralığı tədricən əvvəlki ölçüyə qaytara bilərsiniz.",
+    "align": "Abzasları və başlıqları sola, mərkəzə və ya sağa düzün. Saytın əvvəlki düzülüşünə də qayıda bilərsiniz.",
+    "spacing": "Artı düyməsi hərflərin arasını açır. Sözlər çox seyrək görünürsə, mənfi düyməsi ilə məsafəni azaldın.",
+    "magnify": "Mətnə toxunun və ya kursoru üzərinə gətirin. Mətnin bir hissəsi böyüdülmüş şəkildə ayrıca pəncərədə görünür.",
+    "contrast": "Açıq fonda tünd mətn və ya tünd fonda açıq mətn seçin. Əvvəlki rənglərə qayıtmaq üçün saytın rənglərini seçin.",
+    "strength": "Səhifənin açıq və tünd sahələri arasındakı fərqi artırır. Orta və ya güclü səviyyəni sınayın.",
+    "mono": "Səhifəni boz çalarlarda göstərir. Söndürəndə rəngli görünüş bərpa olunur.",
+    "saturation": "Səhifədəki rəngləri solğunlaşdırın və ya daha canlı edin. Standart seçim ilkin rəng doymasını bərpa edir.",
+    "brightness": "Səhifənin görünüşünü tündləşdirin və ya işıqlandırın. Bu seçim yalnız səhifənin məzmununa təsir edir.",
+    "colorFilter": "Ayarlarda rəng filtrini aktivləşdirin və üç filtrdən birini seçin.",
+    "reader": "Əsas mətndə uzun sətirləri qısaldır və sətirlər arasını açır. Beləcə bir sətirdən digərinə keçmək asanlaşır.",
+    "guide": "Oxuduğunuz sətri üfüqi xətlə işarələyir. Xətti kursorla, ekrana toxunaraq və ya Alt ilə yuxarı və aşağı oxlara basaraq hərəkət etdirin.",
+    "mask": "Üfüqi oxu zolağının kənarlarını qaraldır. Zolağın yerini dəyişmək üçün istədiyiniz sətrə toxunun və ya Alt ilə yuxarı və aşağı oxlara basın.",
+    "speech": "Seçdiyiniz mətni səsləndirir. Mətn seçilməyibsə, əsas məzmunu oxuyur. Dayandırmaq üçün yenidən basın.",
+    "mute": "Səhifədəki audio və video pleyerlərin səsini kəsir. Söndürəndə hər pleyerin əvvəlki səs vəziyyəti bərpa olunur.",
+    "motion": "Səhifənin animasiyalarını və oynayan videoları dayandırır. Keçid effektlərini və rəvan sürüşdürməni də söndürür.",
+    "images": "Mətndəki şəkilləri görünməz edir, səhifədə tutduqları yer isə qalır. Yenidən basanda şəkillər görünür.",
+    "focus": "Klaviatura ilə keçdiyiniz elementi nəzərəçarpan haşiyə ilə göstərir. Tab düyməsinə basaraq növbəti elementi izləyin.",
+    "links": "Keçidlərin altından xətt çəkir və ətrafına haşiyə əlavə edir. Beləcə onları adi mətndən rəngə baxmadan da seçə bilərsiniz.",
+    "cursor": "İri tünd və ya iri ağ ox seçin. Hər iki kursorun fərqli rəngdə haşiyəsi var. İstəsəniz, saytın kursoruna qayıda bilərsiniz.",
+    "targets": "Düymələrin, menyudakı keçidlərin və bir çox forma sahəsinin basılan hissəsini genişləndirir.",
+    "tooltip": "İzahı olan şəklə və ya idarəetmə elementinə toxunanda, yaxud üzərinə keçəndə saytın verdiyi izah görünür.",
+    "scan": "Şəkillərdə alternativ mətn atributunu, forma sahələrində, düymələrdə və keçidlərdə isə adın olub-olmadığını yoxlayır. Nəticəni görmək üçün basın.",
+    "headingHighlight": "Oxuyarkən hər bölmənin başlanğıcını asan tapmaq üçün səhifədəki başlıqları vurğulayır.",
+    "hoverHighlight": "Kursoru keçidin, düymənin və ya forma sahəsinin üzərinə aparın. İşarə etdiyiniz element daha aydın görünəcək.",
+    "textColor": "Mətnin rəngini başlıqların və fonun rəngindən ayrıca seçin. «Saytın seçimi» mətnin əvvəlki rəngini bərpa edir.",
+    "headingColor": "Başlıqların rəngini ayrıca seçərək onları abzaslardan fərqləndirə bilərsiniz. İstəsəniz, başlıqların əvvəlki rənginə qayıdın.",
+    "backgroundColor": "Səhifə üçün fon rəngi seçin. Mətn və başlıq rənglərini ayrıca dəyişərək rahat oxunan rəng birləşməsi yarada bilərsiniz."
+  },
+  "profilePurpose": [
+    "Uzun mətnləri daha rahat oxuyun",
+    "Tünd fonda daha böyük mətn",
+    "Oxuduğunuz sətri önə çıxarın",
+    "Başlıqları və keçidləri vurğulayın",
+    "Animasiyaları və videoları dayandırın",
+    "Klaviatura fokusunu izləyin",
+    "Göstəricini və klik sahələrini böyüdün",
+    "Hərf və sətir aralığını artırın",
+    "Rənglə işarələnən məlumatı ayırd edin."
+  ]
+}

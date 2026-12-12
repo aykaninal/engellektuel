@@ -1,0 +1,19 @@
+/* Only enqueued for the two managed service pages and their block editors. */
+.wp-block-heading:where(#wcag, #aria, #en, #kvkk, #gdpr, #lgpd)::before {
+    content: "";
+    display: inline-block;
+    inline-size: 1.55em;
+    block-size: 1.55em;
+    margin-inline-end: .48em;
+    vertical-align: -.39em;
+    background: var(--eng-reference-tile, #3e4164) var(--eng-reference-icon) center / 65% no-repeat;
+    border-radius: .42em;
+}
+.wp-block-heading:where(#kvkk, #gdpr, #lgpd) { --eng-reference-tile: #4e413f; }
+.wp-block-heading#wcag { --eng-reference-icon: url("images/reference-wcag.svg"); }
+.wp-block-heading#aria { --eng-reference-icon: url("images/reference-aria.svg"); }
+.wp-block-heading#en { --eng-reference-icon: url("images/reference-en.svg"); }
+.wp-block-heading#kvkk { --eng-reference-icon: url("images/reference-kvkk.svg"); }
+.wp-block-heading#kvkk::before { inline-size: 1.8em; block-size: 1.2em; vertical-align: -.18em; background-color: transparent; background-size: contain; border-radius: 0; }
+.wp-block-heading#gdpr { --eng-reference-icon: url("images/reference-gdpr.svg"); }
+.wp-block-heading#lgpd { --eng-reference-icon: url("images/reference-lgpd.svg"); }

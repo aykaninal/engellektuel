@@ -1,0 +1,58 @@
+{
+  "title": "What happens on your site when a visitor rejects cookies?",
+  "intro": "Someone visits your online shop. They want to put an item in their cart and carry on browsing, without seeing ads for it on other sites later. Cookie preferences let them decide about advertising while still using the cart.",
+  "linkLabel": "A guide to cookies for site owners",
+  "demoLabel": "Make a choice and see a sample dashboard entry",
+  "setupLabel": "Add cookie preferences to my site",
+  "sourcesLabel": "Official sources",
+  "sections": [
+    {
+      "title": "How is a shopping cart different from an ad?",
+      "body": [
+        "A cookie is a small piece of information a site stores in a visitor’s browser. A shop might use one to remember what is in the cart as the visitor moves between pages. An advertising tool might record which products someone views so it can show them ads later. Start by finding out which tools your site uses and what each one does.",
+        "When you add a visitor counter, a map or an advertising tool to your site, check what information it uses. If your site uses optional tools, managing preferences in one place makes it easier to respect a visitor’s choice and look it up later."
+      ]
+    },
+    {
+      "title": "What can visitors choose?",
+      "body": [
+        "When a visitor has no saved choice for the current policy, Engellektuel starts with all four optional categories off. Visitors can accept all, reject all, or choose separately for functional, analytics, performance and advertising cookies. Cookies that are necessary for the site to work have their own category.",
+        "For example, a visitor can let you measure how people use your pages while leaving advertising off. They can reopen cookie preferences later and withdraw permission for analytics, too."
+      ]
+    },
+    {
+      "title": "How do choices take effect on your site?",
+      "body": [
+        "Connect your analytics and advertising scripts to their categories in Engellektuel. Once a visitor allows analytics, the connected analytics script can run. The connected advertising script waits for permission. An older advertising script placed directly in your theme may still run on its own. Whoever sets up your site needs to connect that script as well.",
+        "When someone withdraws permission, the connected script stays off the next time the page loads. Check the tool’s own settings to see how to clear cookies it has already stored on the device."
+      ]
+    },
+    {
+      "title": "What can the site owner see?",
+      "body": [
+        "Select your site in the dashboard and open the decision history. Each entry shows when the server received the choice, the categories the visitor allowed, the policy version and the receipt ID. If a visitor allows analytics in the morning and withdraws permission in the afternoon, the history shows both decisions once they arrive. The summary counts the last decision received for that receipt under the current policy version.",
+        "The history shows no name for a guest. The receipt ID lets you match related choices made in the same browser. If you also connect your site’s membership system, a new choice can appear with a username when your site confirms who is signed in."
+      ]
+    }
+  ],
+  "stepsTitle": "Try it on your site",
+  "steps": [
+    "Add your site in the dashboard and select Cookie consent. Enter the link to the page that explains which cookies your site uses. If you do not have that page yet, write it based on the tools your site actually uses.",
+    "Add the code Engellektuel gives you to the template used across your site, or use the WordPress plugin. Connect your analytics and advertising tools to the relevant consent categories.",
+    "Open your site in a private browser window and reject all optional cookies. With the person who set up the tools, check that no analytics or advertising requests start. Then allow analytics only and compare what happens on the page with the entry in the dashboard."
+  ],
+  "sources": [
+    {
+      "label": "KVKK · Guide to cookie practices",
+      "url": "https://kvkk.gov.tr/SharedFolderServer/CMSFiles/fb193dbb-b159-4221-8a7b-3addc083d33f.pdf#page=4"
+    },
+    {
+      "label": "GDPR · Article 7, conditions for consent",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/"
+    },
+    {
+      "label": "European Data Protection Board · Guidelines on Article 5(3) of the ePrivacy Directive",
+      "url": "https://www.edpb.europa.eu/system/files/documents/2024-10/edpb_guidelines_202302_technical_scope_art_53_eprivacydirective_v2_en_0.pdf"
+    }
+  ]
+}

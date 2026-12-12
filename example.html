@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="tr" dir="ltr" data-engellektuel-site>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Engellektuel deneme sayfası</title>
+  <link rel="stylesheet" href="engellektuel-flags.css">
+  <script defer src="engellektuel-flags.js"></script>
+  <style>
+    body{margin:0;background:#f8f8f7;color:#252538;font:18px/1.6 system-ui,sans-serif}
+    main{margin:6vh auto;padding:0 1.2em;max-width:43em}
+    h1{line-height:1.15;color:#3e3494}p{max-width:60ch}
+    select{font:inherit;color:inherit;background:#fff;padding:.3em .6em;border:1px solid #76768c;border-radius:.35em}
+    a{color:#4436a0}
+    :focus-visible{outline:3px solid #5948b8;outline-offset:3px}
+  </style>
+  <script defer src="erisim-dugmesi.js"></script>
+</head>
+<body>
+  <main id="icerik">
+    <h1 data-copy="title">Engellektuel deneme sayfası</h1>
+    <select id="page-language" aria-label="Sayfanın dili">
+      <option value="tr" lang="tr">Türkçe</option>
+      <option value="en" lang="en">English</option>
+      <option value="ru" lang="ru">Русский</option>
+      <option value="de" lang="de">Deutsch</option>
+      <option value="fr" lang="fr">Français</option>
+      <option value="el" lang="el">Ελληνικά</option>
+      <option value="az" lang="az">Azərbaycanca</option>
+      <option value="tk" lang="tk">Türkmençe</option>
+      <option value="ar" lang="ar" dir="rtl">العربية</option>
+      <option value="fa" lang="fa" dir="rtl">فارسی</option>
+      <option value="zh" lang="zh-Hans">简体中文</option>
+    </select>
+    <p data-copy="intro">Sağ alt köşedeki erişilebilirlik menüsünü açın veya Alt + U tuşlarına basın. Metin boyutunu ve satır aralığını değiştirerek aşağıdaki duyuruyu en rahat okuyabildiğiniz biçimi bulun.</p>
+    <h2 id="demo-notice" tabindex="-1" data-copy="noticeTitle">Örnek kütüphane duyurusu</h2>
+    <p data-copy="notice">Cumartesi günkü okuma buluşması saat 11.00’de başlayacak. Buluşma programını kütüphanenin girişindeki danışma masasından alabilirsiniz.</p>
+    <p><a href="#icerik" data-copy="back">Sayfa başına dön</a></p>
+  </main>
+  <script>
+    (function () {
+      'use strict';
+      const messages = {
+        "tr": {
+          "title": "Engellektuel deneme sayfası",
+          "language": "Sayfanın dili",
+          "intro": "Sağ alt köşedeki erişilebilirlik menüsünü açın veya Alt + U tuşlarına basın. Metin boyutunu ve satır aralığını değiştirerek aşağıdaki duyuruyu en rahat okuyabildiğiniz biçimi bulun.",
+          "noticeTitle": "Örnek kütüphane duyurusu",
+          "notice": "Cumartesi günkü okuma buluşması saat 11.00’de başlayacak. Buluşma programını kütüphanenin girişindeki danışma masasından alabilirsiniz.",
+          "back": "Sayfa başına dön",
+          "cookieTitle": "Çerez seçimlerini deneyin",
+          "cookieIntro": "Önce “Neye izin vereceğimi seç” düğmesine basın. İstediğiniz seçenekleri açıp kaydedin.",
+          "cookieNoticeTitle": "Bu önizleme hakkında",
+          "cookieNotice": "Bu sayfada yaptığınız seçimler sunucuya gönderilmez. Sayfayı yenilediğinizde deneme yeniden başlar."
+        },
+        "en": {
+          "title": "Engellektuel demo page",
+          "language": "Page language",
+          "intro": "Open the accessibility menu in the bottom-right corner or press Alt + U. Try different text sizes and line spacing to find a comfortable way to read the notice below.",
+          "noticeTitle": "Sample library notice",
+          "notice": "Saturday’s reading group starts at 11 a.m. You can pick up a copy of the programme at the information desk by the library entrance.",
+          "back": "Back to the top",
+          "cookieTitle": "Try the cookie controls",
+          "cookieIntro": "Choose what to allow, switch on the options you want and save.",
+          "cookieNoticeTitle": "About this preview",
+          "cookieNotice": "Your choices on this page stay in the preview. Reload the page to start again."
+        },
+        "ru": {
+          "title": "Демонстрационная страница Engellektuel",
+          "language": "Язык страницы",
+          "intro": "Откройте меню специальных возможностей в правом нижнем углу или нажмите Alt + U. Попробуйте изменить размер текста и межстрочный интервал, чтобы объявление ниже было удобнее читать.",
+          "noticeTitle": "Пример объявления библиотеки",
+          "notice": "В субботу встреча читательского клуба начнётся в 11:00. Программу встречи можно взять на стойке информации у входа в библиотеку.",
+          "back": "К началу страницы",
+          "cookieTitle": "Попробуйте настроить cookie",
+          "cookieIntro": "Откройте настройки, включите нужные категории и сохраните свой выбор.",
+          "cookieNoticeTitle": "Об этой демонстрации",
+          "cookieNotice": "Ваш выбор не отправляется на сервер. Обновите страницу, чтобы начать заново."
+        },
+        "de": {
+          "title": "Engellektuel – Demoseite",
+          "language": "Seitensprache",
+          "intro": "Öffnen Sie das Menü für Barrierefreiheit unten rechts oder drücken Sie Alt + U. Probieren Sie verschiedene Schriftgrößen und Zeilenabstände aus, bis Sie den folgenden Hinweis gut lesen können.",
+          "noticeTitle": "Beispiel für einen Aushang in der Bibliothek",
+          "notice": "Der Lesekreis beginnt am Samstag um 11 Uhr. Das Programm erhalten Sie am Informationsschalter beim Eingang der Bibliothek.",
+          "back": "Zum Seitenanfang",
+          "cookieTitle": "Cookie-Auswahl ausprobieren",
+          "cookieIntro": "Öffnen Sie die Auswahl, schalten Sie die gewünschten Optionen ein und speichern Sie.",
+          "cookieNoticeTitle": "Über diese Vorschau",
+          "cookieNotice": "Ihre Auswahl wird nicht an einen Server gesendet. Laden Sie die Seite neu, um von vorn zu beginnen."
+        },
+        "fr": {
+          "title": "Page de démonstration d’Engellektuel",
+          "language": "Langue de la page",
+          "intro": "Ouvrez le menu d’accessibilité en bas à droite ou appuyez sur Alt + U. Essayez différentes tailles de texte et différents interlignes pour lire confortablement l’annonce ci-dessous.",
+          "noticeTitle": "Exemple d’annonce de bibliothèque",
+          "notice": "Le club de lecture se réunit samedi à 11 h. Le programme est disponible au bureau d’accueil, à l’entrée de la bibliothèque.",
+          "back": "Retour en haut de la page",
+          "cookieTitle": "Essayez les réglages des cookies",
+          "cookieIntro": "Ouvrez les réglages, activez les options souhaitées et enregistrez vos choix.",
+          "cookieNoticeTitle": "À propos de cet aperçu",
+          "cookieNotice": "Vos choix ne sont pas envoyés au serveur. Rechargez la page pour recommencer."
+        },
+        "el": {
+          "title": "Δοκιμάστε το Engellektuel",
+          "language": "Γλώσσα σελίδας",
+          "intro": "Ανοίξτε το μενού προσβασιμότητας κάτω δεξιά ή πατήστε Alt + U. Αλλάξτε το μέγεθος των γραμμάτων και την απόσταση ανάμεσα στις γραμμές, ώστε να διαβάζετε άνετα την παρακάτω ανακοίνωση.",
+          "noticeTitle": "Ανακοίνωση της βιβλιοθήκης",
+          "notice": "Η λέσχη ανάγνωσης συναντιέται το Σάββατο στις 11:00. Θα βρείτε το πρόγραμμα στο γραφείο πληροφοριών, στην είσοδο της βιβλιοθήκης.",
+          "back": "Επιστροφή στην αρχή της σελίδας",
+          "cookieTitle": "Δοκιμάστε τις ρυθμίσεις για τα cookie",
+          "cookieIntro": "Ανοίξτε τις ρυθμίσεις, ενεργοποιήστε τις κατηγορίες που θέλετε και αποθηκεύστε τις επιλογές σας.",
+          "cookieNoticeTitle": "Σχετικά με τη δοκιμή",
+          "cookieNotice": "Οι επιλογές σας ισχύουν μόνο για αυτή τη δοκιμή. Δεν αποστέλλονται σε διακομιστή. Για να ξεκινήσετε ξανά, ανανεώστε τη σελίδα."
+        },
+        "az": {
+          "title": "Engellektuel sınaq səhifəsi",
+          "language": "Səhifənin dili",
+          "intro": "Sağ aşağı küncdəki əlçatanlıq menyusunu açın və ya Alt + U düymələrini basın. Aşağıdakı elanı rahat oxumaq üçün mətnin ölçüsünü və sətirlər arasındakı məsafəni dəyişib sınayın.",
+          "noticeTitle": "Kitabxana elanı nümunəsi",
+          "notice": "Şənbə günü oxu klubunun görüşü saat 11:00-da başlayacaq. Görüşün proqramını kitabxananın girişindəki məlumat masasından əldə edə bilərsiniz.",
+          "back": "Səhifənin əvvəlinə qayıt",
+          "cookieTitle": "Kuki seçimlərini sınayın",
+          "cookieIntro": "Seçimləri açın, istədiyiniz kateqoriyaları aktivləşdirin və yadda saxlayın.",
+          "cookieNoticeTitle": "Bu nümunə haqqında",
+          "cookieNotice": "Seçimləriniz serverə göndərilmir. Yenidən başlamaq üçün səhifəni yeniləyin."
+        },
+        "tk": {
+          "title": "Engellektuel synag sahypasy",
+          "language": "Sahypanyň dili",
+          "intro": "Aşaky sag burçdaky elýeterlilik menýusyny açyň ýa-da Alt + U düwmelerine basyň. Aşakdaky bildirişi arkaýyn okamak üçin tekstiň ululygyny we setir aralygyny üýtgedip görüň.",
+          "noticeTitle": "Kitaphana bildirişiniň nusgasy",
+          "notice": "Şenbe güni kitap okaýjylaryň duşuşygy sagat 11:00-da başlanar. Duşuşygyň maksatnamasyny kitaphananyň girelgesindäki maglumat bölüminden alyp bilersiňiz.",
+          "back": "Sahypanyň başyna dolan",
+          "cookieTitle": "Kuki sazlamalaryny synap görüň",
+          "cookieIntro": "Sazlamalary açyň, islän görnüşleriňizi işjeňleşdiriň we saýlawyňyzy ýatda saklaň.",
+          "cookieNoticeTitle": "Bu nusga barada",
+          "cookieNotice": "Saýlawlaryňyz serwere iberilmeýär. Täzeden başlamak üçin sahypany täzeläň."
+        },
+        "ar": {
+          "title": "صفحة تجربة Engellektuel",
+          "language": "لغة الصفحة",
+          "intro": "افتح قائمة إمكانية الوصول في أسفل اليمين أو اضغط على Alt + U. جرّب أحجامًا مختلفة للنص ومسافات مختلفة بين السطور حتى تجد الإعداد الأنسب لك لقراءة الإعلان التالي.",
+          "noticeTitle": "نموذج لإعلان في مكتبة",
+          "notice": "يبدأ لقاء نادي القراءة يوم السبت الساعة الحادية عشرة صباحًا. يمكنك الحصول على برنامج اللقاء من مكتب الاستعلامات عند مدخل المكتبة.",
+          "back": "العودة إلى أعلى الصفحة",
+          "cookieTitle": "جرّب إعدادات ملفات الارتباط",
+          "cookieIntro": "افتح الإعدادات وفعّل الخيارات التي تريدها ثم احفظ اختيارك.",
+          "cookieNoticeTitle": "عن هذه المعاينة",
+          "cookieNotice": "لا تُرسل اختياراتك إلى الخادم. أعد تحميل الصفحة للبدء من جديد."
+        },
+        "fa": {
+          "title": "صفحهٔ آزمایشی Engellektuel",
+          "language": "زبان صفحه",
+          "intro": "منوی دسترس‌پذیری را در گوشهٔ پایین سمت راست باز کنید یا کلیدهای Alt + U را فشار دهید. اندازهٔ متن و فاصلهٔ سطرها را تغییر دهید تا بتوانید اطلاعیهٔ زیر را راحت‌تر بخوانید.",
+          "noticeTitle": "نمونهٔ اطلاعیهٔ کتابخانه",
+          "notice": "نشست کتاب‌خوانی روز شنبه ساعت ۱۱ صبح آغاز می‌شود. می‌توانید برنامهٔ نشست را از میز اطلاعات در ورودی کتابخانه دریافت کنید.",
+          "back": "بازگشت به ابتدای صفحه",
+          "cookieTitle": "تنظیمات کوکی‌ها را امتحان کنید",
+          "cookieIntro": "تنظیمات را باز کنید، گزینه‌های دلخواه را فعال کنید و انتخابتان را ذخیره کنید.",
+          "cookieNoticeTitle": "دربارهٔ این پیش‌نمایش",
+          "cookieNotice": "انتخاب‌های شما به سرور ارسال نمی‌شوند. برای شروع دوباره، صفحه را تازه‌سازی کنید."
+        },
+        "zh": {
+          "title": "Engellektuel 体验页面",
+          "language": "页面语言",
+          "intro": "打开右下角的无障碍菜单，或按 Alt + U。试试不同的字号和行距，找到让您能轻松阅读下方通知的设置。",
+          "noticeTitle": "图书馆通知示例",
+          "notice": "周六的读书会将于上午 11 点开始。您可以在图书馆入口处的服务台领取活动安排。",
+          "back": "返回页首",
+          "cookieTitle": "试用 Cookie 设置",
+          "cookieIntro": "打开设置，启用所需选项，然后保存选择。",
+          "cookieNoticeTitle": "关于此预览",
+          "cookieNotice": "您的选择不会发送到服务器。刷新页面即可重新开始。"
+        }
+      };
+      const picker = document.getElementById('page-language');
+      let syncFlag;
+      function supported(code) {
+        const base = String(code || '').toLowerCase().split(/[-_]/)[0];
+        return Object.prototype.hasOwnProperty.call(messages, base) ? base : '';
+      }
+      const url = new URL(location.href);
+      const cookiePreview = url.searchParams.has('cerez');
+      const cookieCopy = {title:'cookieTitle', intro:'cookieIntro', noticeTitle:'cookieNoticeTitle', notice:'cookieNotice'};
+      function show(code) {
+        document.documentElement.lang = code === 'zh' ? 'zh-Hans' : code;
+        document.documentElement.dir = ['fa','ar'].includes(code) ? 'rtl' : 'ltr';
+        document.title = messages[code][cookiePreview ? 'cookieTitle' : 'title'];
+        for (const node of document.querySelectorAll('[data-copy]')) {
+          const key = node.dataset.copy;
+          node.textContent = messages[code][cookiePreview && cookieCopy[key] || key];
+        }
+        picker.value = code;
+        picker.setAttribute('aria-label', messages[code].language);
+        syncFlag?.();
+      }
+      const browserLanguage = (navigator.languages || [navigator.language]).map(supported).find(Boolean);
+      show(supported(url.searchParams.get('lang')) || browserLanguage || 'tr');
+      document.addEventListener('DOMContentLoaded', () => {
+        syncFlag = window.EngFlagPicker?.(picker, {
+          getLanguage: () => picker.value,
+          getLabel: () => messages[picker.value].language,
+        });
+      }, {once:true});
+      if (cookiePreview) {
+        const consent = document.createElement('script');
+        consent.src = 'engellektuel-consent.js';
+        consent.dataset.preview = 'true';
+        consent.dataset.privacy = '#demo-notice';
+        document.head.appendChild(consent);
+      }
+      picker.addEventListener('change', () => {
+        show(picker.value);
+        const next = new URL(location.href);
+        next.searchParams.set('lang', picker.value);
+        try { history.replaceState(null, '', next.href); } catch (_) { /* Local file previews may disallow history changes. */ }
+      });
+    })();
+  </script>
+</body>
+</html>

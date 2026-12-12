@@ -1,0 +1,26 @@
+{
+  "title": "Əlçatanlıq menyusundan istifadə bələdçisi",
+  "intro": "Mətni böyüdə, səhifənin rənglərini dəyişə və ya oxuduğunuz sətri izləyə bilərsiniz. Sizə lazım olan seçimdən başlayın.",
+  "openLabel": "Menyunu burada sınayın",
+  "startTitle": "Necə başlayım?",
+  "steps": [
+    "Menyunu açmaq üçün səhifənin kənarındakı «e» düyməsinə və ya klaviaturada Alt + U düymələrinə basın.",
+    "Menyu «{quick}» bölməsində açılır. Səkkiz profildən birini seçin və ya alətləri ayrı-ayrılıqda tənzimləmək üçün «{settings}» bölməsinə keçin. Hər bölmədə “{guide}” keçidini menyunun yuxarısında, Alt + U qısayolunun yanında tapa bilərsiniz.",
+    "Menyunu bağlayıb seçdiyiniz ayarlarla səhifədən istifadə etməyə davam edin."
+  ],
+  "tasksTitle": "Nə etmək istəyirsiniz?",
+  "questions": [
+    "Mətni necə böyüdə və oxumağı asanlaşdıra bilərəm?",
+    "Rəngləri necə dəyişə və kontrastı necə artıra bilərəm?",
+    "Oxuduğum sətri necə izləyə və diqqətimi yayındıran təsirləri necə azalda bilərəm?",
+    "Başlıqları, keçidləri, düymələri və siçan göstəricisini necə daha asan görə bilərəm?",
+    "Mətni necə dinləyə və düymələrlə xanalarda etiket olub-olmadığını necə yoxlaya bilərəm?"
+  ],
+  "profilesTitle": "Hazır profillər",
+  "profilesIntro": "Profil bir neçə ayarı birlikdə tətbiq edir. Hər dəfə bir profildən istifadə edə bilərsiniz. Profili söndürmək üçün onu yenidən seçin. Əvvəlki seçimləriniz bərpa olunur, əl ilə etdiyiniz dəyişikliklər saxlanılır.",
+  "navTitle": "Səhifədə istədiyim yerə necə keçim?",
+  "navText": "“{navigation}” bölməsində başlıq, səhifə sahəsi, keçid və ya təsviri olan şəkil seçin. Klaviatura fokusu seçdiyiniz elementə keçir. Menyu ekranın çox hissəsini tutursa, avtomatik bağlanır.",
+  "resetTitle": "İlkin ayarları necə bərpa edim?",
+  "resetText": "İlkin görünüşə qayıtmaq üçün menyuda «{reset}» düyməsini seçin.",
+  "contentsLabel": "Bələdçinin məzmunu"
+}

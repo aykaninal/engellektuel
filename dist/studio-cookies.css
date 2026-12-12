@@ -1,0 +1,30 @@
+.cookie-demo {padding-block:clamp(2.4rem,5.7vw,5.2rem);background:#f2f6fd;}
+.cookie-demo-head {display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:.6rem 2rem;align-items:end;margin-block-end:1.45rem;}
+.cookie-demo-head h2,.cookie-install h2 {font-size:clamp(1.85rem,3.65vw,3.35rem);}
+.cookie-demo-head p,.cookie-install p,.cookie-visitor p {max-inline-size:58ch;color:var(--muted);}
+.cookie-panes {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;}
+.cookie-panes section {min-inline-size:0;padding:clamp(1.3rem,3.8vw,3rem);border-radius:1.45rem;}
+.cookie-visitor {background:#fff;border:1px solid #d5dfeb;}
+.cookie-owner {background:#101b31;color:#fff;}
+.cookie-icon {display:grid;place-items:center;width:2.9rem;height:2.9rem;margin-block-end:1.4rem;border-radius:.9rem;background:#edf3ff;color:#3449dc;}
+.cookie-icon svg {width:1.55rem;height:1.55rem;}
+.cookie-icon circle {fill:#edf3ff;}
+.cookie-owner .cookie-icon {background:#2a3854;color:#ccd5ff;}
+.cookie-panes h3 {font-size:clamp(1.35rem,2vw,1.85rem);letter-spacing:-.033em;}
+.cookie-panes p {margin-block:.65rem 1.3rem;}
+.cookie-choice {color:#dbe5ff;}
+.cookie-owner dl {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem 1.2rem;}
+.cookie-owner dl > div {border-top:1px solid #46556b;padding-block-start:.45rem;}
+.cookie-owner dl .cookie-time {grid-column:1/-1;}
+.cookie-owner dt {color:#c3cfe1;font-size:.92rem;}
+.cookie-owner dd {margin:0;font-weight:650;}
+.cookie-owner [data-allowed="true"] {color:#b4efd6;}
+.cookie-resources {margin-block-start:1rem;}
+.cookie-install {display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);align-items:start;gap:1.8rem 6vw;padding-block:clamp(3rem,7vw,6.3rem);border-bottom:1px solid var(--rule);}
+.cookie-install p {margin-block:.85rem;}
+.cookie-methods {display:grid;gap:.8rem;}
+.cookie-methods article {padding:1.15rem 1.5rem;background:#f3f6fc;border-radius:1rem;}
+.cookie-methods h3 {font-size:1.35rem;}
+.cookie-methods p {margin-block:.4rem;}
+@media(max-width:47rem){.cookie-demo-head,.cookie-panes,.cookie-install{grid-template-columns:minmax(0,1fr);}}
+@media(forced-colors:active){.cookie-owner,.cookie-visitor,.cookie-methods article{border:1px solid CanvasText;}}

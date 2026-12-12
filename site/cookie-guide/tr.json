@@ -1,0 +1,58 @@
+{
+  "title": "Ziyaretçi çerezleri reddettiğinde sitenizde ne olur?",
+  "intro": "Bir ziyaretçi dükkânınızın internet sitesine geldi. Sepetine bir ürün eklemek istiyor ama daha sonra başka sitelerde o ürünün reklamını görmek istemiyor. Çerez yönetimi, bu iki isteğe ayrı ayrı karşılık vermenizi sağlar.",
+  "linkLabel": "Site sahipleri için çerez rehberi",
+  "demoLabel": "Bir seçim yapıp paneldeki örneğini görün",
+  "setupLabel": "Siteme çerez tercihlerini ekle",
+  "sourcesLabel": "Resmî kaynaklar",
+  "sections": [
+    {
+      "title": "Sepet ile reklamın farkı ne?",
+      "body": [
+        "Çerez, bir sitenin ziyaretçinin tarayıcısında sakladığı küçük bir kayıttır. Örneğin bir mağaza, sayfalar arasında dolaşırken sepetinizdeki ürünleri hatırlamak için çerez kullanabilir. Bir reklam aracı ise hangi ürünlere baktığınızı daha sonra reklam göstermek için kaydedebilir. Sitenizde hangi aracın ne yaptığını ve hangi amaçla çalıştığını belirlemek ilk adımdır.",
+        "Sitenize yeni bir ziyaretçi sayacı, harita ya da reklam aracı eklerken hangi bilgileri kullandığını kontrol edin. İsteğe bağlı araçlarınız varsa, tercihleri tek yerden yönetmek hem ziyaretçinin seçimini uygulamanızı hem de sonradan o seçime bakabilmenizi kolaylaştırır."
+      ]
+    },
+    {
+      "title": "Ziyaretçi neyi seçer?",
+      "body": [
+        "Ziyaretçinin geçerli bir tercihi yoksa Engellektuel isteğe bağlı dört kategoriyi kapalı gösterir. Ziyaretçi işlevsel, analiz, performans ve reklam çerezlerinin tümünü kabul edebilir, tümünü reddedebilir veya bunları tek tek seçebilir. Sitenin çalışması için gerçekten gerekli çerezler ayrı gösterilir.",
+        "Örneğin ziyaretçiniz sayfaların nasıl kullanıldığını ölçmenize izin verip reklamı kapalı bırakabilir. Daha sonra çerez tercihlerini yeniden açarak ölçüm iznini de geri alabilir."
+      ]
+    },
+    {
+      "title": "Bu seçim sitenizde nasıl uygulanır?",
+      "body": [
+        "Ölçüm ve reklam kodlarını Engellektuel’de ilgili kategoriye bağlayın. Böylece analiz için izin verildiğinde ölçüm kodu çalışabilir, reklam için izin verilmedikçe bağlı reklam kodu bekler. Temanıza doğrudan eklenmiş eski bir reklam kodu ise kendi kendine çalışmaya devam edebilir. Kurulumu yapan kişinin o kodu da bağlaması gerekir.",
+        "Bir izin geri alındığında ilgili bağlı kod sonraki yüklemede durur. Daha önce cihaza yazılmış çerezlerin temizlenmesi için kullandığınız aracın ayarlarını da kontrol edin."
+      ]
+    },
+    {
+      "title": "Site sahibi hangi kaydı görür?",
+      "body": [
+        "Panelde sitenizi seçip karar geçmişini açın. Kararın sunucuya ulaştığı zaman, izin verilen kategoriler, politika sürümü ve kayıt kimliği burada görünür. Örneğin sabah analize izin veren bir ziyaretçi öğleden sonra bundan vazgeçerse geçmişte iki işlem görürsünüz. Özet, güncel politika sürümünde o kayıt için sunucuya en son ulaşan tercihi sayar.",
+        "Misafir kaydında ziyaretçinin adı görünmez. Kayıt kimliği aynı tarayıcıdaki ilgili tercihleri bulmanıza yarar. Sitenizin üyelik sistemi ayrıca bağlanmışsa, oturumu doğrulanmış üyenin yeni kararı kullanıcı adıyla görülebilir."
+      ]
+    }
+  ],
+  "stepsTitle": "Sitenizde ilk denemeyi yapın",
+  "steps": [
+    "Panelden sitenizi ekleyin ve Çerez izinleri hizmetini seçin. Sitenizde kullandığınız çerezleri açıklayan sayfanın bağlantısını girin. Henüz böyle bir sayfanız yoksa önce kullandığınız araçlara göre hazırlayın.",
+    "Engellektuel’in verdiği kodu sitenizin ortak şablonuna ekleyin veya WordPress eklentisini kullanın. Ölçüm ve reklam araçlarını ilgili izin kategorilerine bağlayın.",
+    "Sitenizi gizli bir pencerede açıp tümünü reddedin. Kurulumu yapan kişiyle birlikte ölçüm ve reklam isteklerinin başlamadığını kontrol edin. Ardından yalnızca analize izin verip sonucu ve paneldeki kaydı karşılaştırın."
+  ],
+  "sources": [
+    {
+      "label": "KVKK · Çerez Uygulamaları Hakkında Rehber",
+      "url": "https://kvkk.gov.tr/SharedFolderServer/CMSFiles/fb193dbb-b159-4221-8a7b-3addc083d33f.pdf#page=4"
+    },
+    {
+      "label": "GDPR · Madde 7, rızanın koşulları",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/"
+    },
+    {
+      "label": "Avrupa Veri Koruma Kurulu · ePrivacy Direktifi madde 5(3) rehberi",
+      "url": "https://www.edpb.europa.eu/system/files/documents/2024-10/edpb_guidelines_202302_technical_scope_art_53_eprivacydirective_v2_en_0.pdf"
+    }
+  ]
+}

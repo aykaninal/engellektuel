@@ -1,0 +1,58 @@
+{
+  "title": "Saýta giren adam köke faýllaryny ret etse näme bolýar?",
+  "intro": "Bir müşderi internet dükanyňyza girdi. Ol bir harydy sebedine goşmak isleýär, ýöne soň başga saýtlarda şol harydyň mahabatyny görmek islemeýär. Köke faýllaryny dolandyrmak arkaly müşderiniň bu iki islegini aýratynlykda göz öňünde tutup bilersiňiz.",
+  "linkLabel": "Saýt eýeleri üçin köke faýllary barada gollanma",
+  "demoLabel": "Saýlap görüň we netijesini panelde görüň",
+  "setupLabel": "Saýtyma köke sazlamalaryny goş",
+  "sourcesLabel": "Resmi çeşmeler",
+  "sections": [
+    {
+      "title": "Sebet bilen mahabatyň näme tapawudy bar?",
+      "body": [
+        "Köke faýly — saýtyň ulanyjynyň brauzerinde saklaýan kiçijik ýazgysy. Mysal üçin, internet dükany bir sahypadan beýlekisine geçeniňizde sebediňizdäki harytlary ýatda saklamak üçin köke faýlyny ulanyp biler. Mahabat guraly bolsa soň size mahabat görkezmek üçin haýsy harytlara seredendigiňizi ýazga alyp biler. Ilki bilen saýtyňyzda haýsy gurallaryň bardygyny, olaryň näme edýändigini we näme maksat bilen ulanylýandygyny anyklaň.",
+        "Saýtyňyza girýänleriň sanyny hasaplaýan guraly, kartany ýa-da mahabat guralyny goşanyňyzda, onuň haýsy maglumatlary ulanýandygyny barlaň. Meýletin gurallar bar bolsa, sazlamalary bir ýerden dolandyrmak ulanyjynyň saýlawyny berjaý etmegi we gerek wagty degişli ýazgyny tapmagy aňsatlaşdyrýar."
+      ]
+    },
+    {
+      "title": "Saýta giren adam nämäni saýlaýar?",
+      "body": [
+        "Saýta giren adamyň güýjüni saklaýan saýlawy ýok bolsa, Engellektuel hökmany bolmadyk dört topary öçük görkezýär. Ulanyjy goşmaça funksiýalar, seljeriş, öndürijilik we mahabat üçin ulanylýan köke faýllarynyň hemmesini kabul edip, hemmesini ret edip ýa-da her topary aýratyn saýlap biler. Saýtyň işlemegi üçin hakykatdan zerur bolan köke faýllary aýratyn görkezilýär.",
+        "Mysal üçin, ulanyjy sahypalaryň nähili ulanylýandygyny ölçemäge rugsat berip, mahabaty öçük goýup biler. Soňra ol köke sazlamalaryny täzeden açyp, ölçemek üçin beren rugsadyny hem yzyna alyp biler."
+      ]
+    },
+    {
+      "title": "Bu saýlaw saýtyňyzda nähili güýje girýär?",
+      "body": [
+        "Ölçeg we mahabat kodlaryny Engellektuel-de degişli topara birikdiriň. Seljerişe rugsat berlende ölçeg kody işläp biler. Birikdirilen mahabat kody bolsa mahabata rugsat berilýänçä garaşýar. Saýtyň dizaýn şablonyna öň göni goşulan mahabat kody özbaşdak işlemegini dowam etdirip biler. Gurnamany ýerine ýetirýän adam şol kody hem degişli topara birikdirmeli.",
+        "Rugsat yzyna alnanda, sahypa indiki gezek ýüklenende degişli topara birikdirilen kod işlemeýär. Enjamda öň saklanan köke faýllaryny aýyrmak üçin ulanýan guralyňyzyň sazlamalaryny hem barlaň."
+      ]
+    },
+    {
+      "title": "Saýtyň eýesi haýsy ýazgyny görýär?",
+      "body": [
+        "Panelde saýtyňyzy saýlaň we kararlaryň taryhyny açyň. Şol ýerde kararyň serwere gelip ýeten wagty, rugsat berlen toparlar, düzgünnamanyň wersiýasy we ýazgynyň belgisi görünýär. Mysal üçin, bir adam irden seljerişe rugsat berip, günortandan soň rugsadyny yzyna alsa, taryhda iki hereketi görersiňiz. Jemleýji hasabatda düzgünnamanyň häzirki wersiýasy üçin şol ýazga degişli saýlawlaryň serwere iň soňky gelip ýeteni hasaba alynýar.",
+        "Myhman hökmünde giren adamyň ady ýazgyda görünmeýär. Ýazgynyň belgisi şol bir brauzerde edilen degişli saýlawlary tapmaga kömek edýär. Saýtyňyzyň agzalyk ulgamyny hem birikdiren bolsaňyz, hasabyna girendigi tassyklanan agzanyň täze karary ulanyjy ady bilen görünip biler."
+      ]
+    }
+  ],
+  "stepsTitle": "Saýtyňyzda ilkinji synagy geçiriň",
+  "steps": [
+    "Panelde saýtyňyzy goşuň we «Köke rugsatlary» hyzmatyny saýlaň. Saýtyňyzda ulanylýan köke faýllaryny düşündirýän sahypanyň salgysyny giriziň. Şeýle sahypaňyz entek ýok bolsa, ilki ony ulanýan gurallaryňyza görä taýýarlaň.",
+    "Engellektuel-iň beren koduny saýtyň ähli sahypalary üçin umumy şablona goşuň ýa-da WordPress goşundysyny ulanyň. Ölçeg we mahabat gurallaryny degişli rugsat toparlaryna birikdiriň.",
+    "Saýtyňyzy brauzeriň gizlin penjiresinde açyň we hökmany bolmadyk köke faýllarynyň hemmesini ret ediň. Gurnamany ýerine ýetiren adam bilen bilelikde ölçeg we mahabat talaplarynyň iberilmeýändigini barlaň. Soňra diňe seljerişe rugsat beriň we netijäni paneldäki ýazgy bilen deňeşdiriň."
+  ],
+  "sources": [
+    {
+      "label": "KVKK · Köke faýllaryny ulanmak boýunça gollanma",
+      "url": "https://kvkk.gov.tr/SharedFolderServer/CMSFiles/fb193dbb-b159-4221-8a7b-3addc083d33f.pdf#page=4"
+    },
+    {
+      "label": "GDPR · 7-nji madda, razylyk bermegiň şertleri",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/"
+    },
+    {
+      "label": "Ýewropanyň Maglumatlary Goramak Geňeşi · ePrivacy direktiwasynyň 5-nji maddasynyň 3-nji bendi boýunça gollanma",
+      "url": "https://www.edpb.europa.eu/system/files/documents/2024-10/edpb_guidelines_202302_technical_scope_art_53_eprivacydirective_v2_en_0.pdf"
+    }
+  ]
+}
