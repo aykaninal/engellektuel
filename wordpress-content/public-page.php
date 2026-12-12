@@ -34,6 +34,8 @@ while (have_posts()) {
     wp_link_pages();
 }
 $content = ob_get_clean();
+$theme_header = public_block_template_part_content('header');
+$theme_footer = public_block_template_part_content('footer');
 $index = '';
 if ($heading_filter !== null) {
     remove_filter('render_block_core/heading', $heading_filter, 20);
@@ -73,7 +75,11 @@ remove_action('wp_footer', 'the_block_template_skip_link');
 <body <?php body_class('eng-public eng-public-layout'); ?>>
 <?php wp_body_open(); ?>
 <a class="eng-public-skip" href="#eng-public-main"><?php echo esc_html($spec['skip'] ?? __('Skip to content')); ?></a>
-<?php $language_picker = edition_switcher($page, $key, $lang, true); require __DIR__ . '/public-header.php'; ?>
+<?php if (null !== $theme_header) : ?>
+    <?php echo $theme_header; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- rendered WordPress blocks. ?>
+<?php else : ?>
+    <?php $language_picker = edition_switcher($page, $key, $lang, true); require __DIR__ . '/public-header.php'; ?>
+<?php endif; ?>
 <main class="eng-public-main" id="eng-public-main" tabindex="-1">
     <div class="eng-public-content<?php echo $article ? ' eng-article' : ''; echo $index ? ' eng-article-indexed' : ''; ?>">
         <?php if ($needs_title && $title !== '') : ?>
@@ -83,7 +89,11 @@ remove_action('wp_footer', 'the_block_template_skip_link');
         <?php echo $content; ?>
     </div>
 </main>
-<?php require __DIR__ . '/public-footer.php'; ?>
+<?php if (null !== $theme_footer) : ?>
+    <?php echo $theme_footer; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- rendered WordPress blocks. ?>
+<?php else : ?>
+    <?php require __DIR__ . '/public-footer.php'; ?>
+<?php endif; ?>
 <?php wp_footer(); ?>
 </body>
 </html>

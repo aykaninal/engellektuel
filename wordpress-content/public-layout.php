@@ -38,6 +38,33 @@ function public_brand($home, $lang) {
         esc_url(plugins_url($logo, __FILE__)) . '"></a>';
 }
 
+/**
+ * Return a site's editable block-theme template part, or null for classic themes
+ * and themes that do not provide that part. The generated PHP frame remains the
+ * compatibility fallback in those cases.
+ */
+function public_block_template_part_content($slug) {
+    if (!function_exists('wp_is_block_theme') || !wp_is_block_theme()
+        || !function_exists('get_block_template') || !function_exists('do_blocks')) {
+        return null;
+    }
+    $part = get_block_template(get_stylesheet() . '//' . $slug, 'wp_template_part');
+    if (!$part || !isset($part->content)) {
+        return null;
+    }
+    return do_blocks($part->content);
+}
+
+add_shortcode('engellektuel_language_switcher', static function () {
+    $layout = $GLOBALS['engellektuel_public_page'] ?? null;
+    if (!is_array($layout) || !isset($layout['key'], $layout['lang'])) {
+        return '';
+    }
+    return '<div class="eng-public-language">' . edition_switcher(
+        get_queried_object(), $layout['key'], $layout['lang'], true
+    ) . '</div>';
+});
+
 function public_nav_items($links, $current) {
     $html = '<ul>';
     foreach ($links as $key => $link) {
