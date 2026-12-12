@@ -99,7 +99,7 @@ export function siteOwnerMessage(row) {
   const icon = ['brand','person','eye'].includes(row.launcher_icon) ? row.launcher_icon : 'brand';
   const iconAttr = row.service_mode === 'cookies' ? '' : ' data-icon="' + icon + '"';
   const relay = row.member_enabled && row.service_mode !== 'accessibility' ? ' data-member-endpoint="/.well-known/engellektuel/member-consent"' : '';
-  const snippet = '<script src="https://engellektuel.com/?eng_embed=' + encodeURIComponent(row.site_key) + '" data-service="' +
+  const snippet = '<script defer src="https://engellektuel.com/menu.js" data-eng-site="' + encodeURIComponent(row.site_key) + '" data-service="' +
     row.service_mode + '"' + iconAttr + relay + ' crossorigin="anonymous" referrerpolicy="origin"></script>';
   const body = [greeting, intro, t.service+' · '+service, instruction, ...(wordpress ? [] : [snippet]), button+'\n'+panel.href].join('\n\n');
   const html = '<!doctype html><html lang="'+lang+'" dir="'+(['ar','fa'].includes(lang)?'rtl':'ltr')+'"><meta charset="utf-8"><body><main>'+

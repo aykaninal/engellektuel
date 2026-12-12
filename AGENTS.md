@@ -7,3 +7,6 @@
 - Node 24, Python 3.12 gereklidir. README, TESTING ve DEPLOYMENT yönergelerine uyun.
 - Çeviri anahtarlarını mevcut JSON dosyalarıyla uyumlu tutun. Yerelleştirme mimarisi ROADMAP kararı alınmadan değiştirilmez.
 - GitHub Actions sadece derleme ve test yapar. Yayın, ücretli servis veya üretim sırrı eklemeyin.
+## WordPress güncellemeleri
+
+Sonraki site ve eklenti güncellemelerinde önce GitHub main dalını ve açık PR'leri inceleyin. wordpress-tracking/README.md ile versions.json kayıtlarını referans alın. İlgili teslim paketini scripts/wp-track.py ile karşılaştırın. Farkları açıklamadan eski derlemeyi temel almayın. Değişiklikte dosya kayıtlarını, sürüm tablosunu ve CHANGELOG.md dosyasını birlikte güncelleyin.
