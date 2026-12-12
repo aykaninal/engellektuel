@@ -40,3 +40,9 @@ python3 scripts/wp-track.py --center Engellektuel-Merkez-1.2.0.zip --site Engell
 ```
 
 Parametresiz kontrol yalnızca kayıt yapısını ve site ile eklenti arasındaki eşleşmeyi doğrular. ZIP verildiğinde dosyalar diske çıkarılmadan karşılaştırılır. Site içindeki eklenti için iç dosya listesinin ve sürümün sıralanmış JSON özet değeri kullanılır. Böylece sıkıştırma tarihi değişse bile aynı içerik tanınır. Üye kayıtlarını, özel bağlantı anahtarlarını ve sunucu ayarlarını eklemeyin.
+
+## WordPress.org için ayrı test paketi
+
+Engellektuel-WordPress-1.12.7.zip yalnızca dizin adayıdır. Site paketindeki 1.12.6 değişmedi. GPLv2 veya sonrası lisansı, yerel betikler, isteğe bağlı tanıtım bağlantıları ve mobil çerez bildirimi düzeltmesi eklendi. WordPress 6.2.6 üzerinde yükseltme ve 6.5.5 üzerinde temiz kurulum PHP 8.3 ile sınandı. Resmî Plugin Check ve güncel WordPress sürümünde doğrulama bekliyor.
+
+SHA-256 `4a626f5a2c56e22eafdd6b2d2108efcb4d508f991aab74f892e1cf7a08c84970`
