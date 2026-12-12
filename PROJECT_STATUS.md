@@ -2,8 +2,9 @@
 
 ## Başlangıç
 - Ürün: Engellektüel, package.json sürümü 1.8.0
-- Başlangıç commit'i: 8573aa6bc67c9ce664e229fa7c4f069022e30070 (kaynak görüntüsü)
-- GitHub'daki doğrulanmış kaynak kaydı mevcut. Ayrı v1.8.0 etiketi doğrulanana kadar etiketli kabul etmeyin.
+- Başlangıç etiketi: [v1.8.0](https://github.com/aykaninal/engellektuel/releases/tag/v1.8.0)
+- Etiketin hedef commit'i: 47ef402479d94287702bed78c5020a64c4958cda
+- Etiket GitHub Release üzerinden oluşturulmuş; bu kayıt canlı siteyi yayımlamaz.
 
 ## Modüller
 - Erişilebilirlik menüsü ve gömülebilir bileşen: kaynak, paketleme ve testler mevcut.
