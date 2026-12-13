@@ -1,5 +1,6 @@
 # Proje durumu
 
+WordPress site 9.15.0, merkez 1.2.1 ve müşteri 1.14.0 için [devam notunu](DEVAM.md) okuyun.
 ## Başlangıç
 - Ürün: Engellektüel, package.json sürümü 1.8.0
 - Başlangıç commit'i: 8573aa6bc67c9ce664e229fa7c4f069022e30070 (kaynak görüntüsü)

@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#eff3fa">
+  <title>Üye girişi · Engellektuel</title>
+  <link rel="stylesheet" href="/engellektuel-site-prefs.css">
+  <script src="/engellektuel-site-prefs.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/studio-mark.css">
+  <script defer src="/central-ui/header-height.js"></script>
+  <link rel="stylesheet" href="/central-ui/panel.css">
+  <link rel="stylesheet" href="/site-navigation.css">
+  <link rel="stylesheet" href="/footer-social.css">
+  <link rel="stylesheet" href="/engellektuel-flags.css">
+  <script defer src="/engellektuel-flags.js"></script>
+  <script defer src="/central-ui/words.js"></script>
+  <script defer src="/central-ui/member-words.js"></script>
+  <script defer src="/central-ui/member-forms.js"></script>
+  <script defer src="/central-ui/password-recovery.js"></script>
+  <script defer src="/central-ui/wordpress-download.js"></script>
+  <script defer src="/central-ui/panel.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#workspace" data-word="skip">İçeriğe geç</a>
+<header data-sticky-mast class="top">
+  <div class="frame top-inner">
+    <a class="studio-brand" id="home-link" href="/tr.html" data-label="home" aria-label="Engellektuel ana sayfası">
+      <img id="panel-brand-image" src="/studio-logo.svg" alt="Engellektuel">
+    </a>
+    <nav class="panel-nav" data-site-nav="primary" aria-label="Ana menü"><a data-nav-page="home" href="/tr.html">Ana sayfa</a><a data-nav-page="accessibility" href="/erisilebilirlik-tr.html">Erişilebilirlik</a><a data-nav-page="cookies" href="/cerez-izinleri-tr.html">Çerez izinleri</a><a data-nav-page="standards" href="/tr.html#standartlar">Standartlar</a><a data-nav-page="demo" class="nav-demo" href="/hizmetleri-dene.html?lang=tr">Demo</a><a data-nav-page="contact" href="/iletisim.html">İletişim</a></nav>
+    <div class="top-end">
+      <div class="languages">
+        <select id="language" dir="auto" aria-label="Dil" data-label="language">
+          <option value="tr" lang="tr">Türkçe</option><option value="en" lang="en">English</option><option value="ru" lang="ru">Русский</option>
+          <option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="el" lang="el">Ελληνικά</option><option value="az" lang="az">Azərbaycanca</option>
+          <option value="tk" lang="tk">Türkmençe</option><option value="ar" lang="ar">العربية</option><option value="fa" lang="fa">فارسی</option><option value="zh" lang="zh-Hans">简体中文</option>
+        </select>
+      </div>
+      <button type="button" id="member-logout" class="quiet-link logout" data-word="signOut" hidden></button>
+      
+    </div>
+  </div>
+</header>
+<main id="workspace" class="frame" tabindex="-1">
+  <p class="feedback error" id="logout-error" role="alert" hidden></p>
+  <noscript><p>Paneli kullanmak için JavaScript'i etkinleştirin. Enable JavaScript to use the panel.</p></noscript>
+  <section id="boot" class="boot" aria-live="polite">
+    <p id="boot-status" data-word="loading">Panel yükleniyor…</p>
+    <button id="boot-retry" type="button" class="button secondary" hidden data-word="tryAgain"></button>
+  </section>
+  <section id="welcome" class="welcome" aria-labelledby="welcome-title" hidden>
+    <div class="welcome-copy" id="login-view">
+      <h1 id="welcome-title" data-word="memberLogin">Üye girişi</h1>
+      <p class="intro" data-word="loginHint"></p>
+      <p id="session-notice" class="feedback error" role="status" data-word="unauthorized" hidden></p>
+      <p id="reset-success" class="recovery-status" role="status" tabindex="-1" data-word="resetSuccess" hidden></p>
+      <form method="post" id="login-form" class="member-login">
+        <label><span data-word="emailAddress"></span><input id="login-email" name="email" type="email" autocomplete="username" dir="ltr" required maxlength="254"></label>
+        <label><span data-word="accountPassword"></span><input id="login-password" name="password" type="password" autocomplete="current-password" required maxlength="128"></label>
+        <button type="button" id="open-forgot" class="recovery-link" data-word="forgotPassword"></button>
+        <p id="login-error" class="feedback error" role="alert" hidden></p>
+        <div class="actions"><button class="button primary" type="submit" data-word="memberLogin"></button><button id="open-register" type="button" class="button secondary" data-word="memberRegister"></button></div>
+      </form>
+      
+      <p class="privacy-note"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 3 8 3v5c0 5-3.5 8.3-8 10-4.5-1.7-8-5-8-10V6z"/><path d="m8 12 2.5 2.5 5-5"/></svg><span data-word="privacy"></span></p>
+    </div>
+    <div class="welcome-copy" id="recovery-view" hidden>
+      <h1 id="recovery-heading" tabindex="-1"></h1>
+      <p class="intro" id="recovery-help" data-word="recoveryHelp"></p>
+      <p id="recovery-status" class="recovery-status" role="status" tabindex="-1" data-word="recoverySent" hidden></p>
+      <p id="recovery-error" class="feedback error" role="alert" tabindex="-1" hidden></p>
+      <form method="post" id="forgot-form" class="member-login" hidden>
+        <label><span data-word="emailAddress"></span><input id="forgot-email" name="email" type="email" autocomplete="username" inputmode="email" dir="ltr" maxlength="254" required></label>
+        <button class="button primary" type="submit" data-word="sendResetLink"></button>
+      </form>
+      <form method="post" id="reset-form" class="member-login" hidden>
+        <label><span data-word="newPassword"></span><input id="reset-password" name="password" type="password" autocomplete="new-password" aria-describedby="reset-hint" minlength="10" maxlength="128" required>
+          <small id="reset-hint" class="field-help" data-word="passwordHelp"></small></label>
+        <label><span data-word="confirmPassword"></span><input id="reset-confirm" name="confirmation" type="password" autocomplete="new-password" minlength="10" maxlength="128" required></label>
+        <button class="button primary" type="submit" data-word="resetSave"></button>
+      </form>
+      <button type="button" id="retry-forgot" class="button primary" data-word="sendResetLink" hidden></button>
+      <button type="button" id="recovery-back" class="recovery-link" data-word="backToLogin"></button>
+    </div>
+    <aside class="welcome-art" aria-labelledby="path-title">
+      <div class="path-card">
+        <h2 id="path-title" data-word="setupSteps"></h2>
+        <ol class="setup-path">
+          <li><span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18 5-5 5-13 0-18Z"/></svg></span><span data-word="addSite"></span></li>
+          <li><span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7h7m5 0h6M3 17h3m5 0h10"/><circle cx="12.5" cy="7" r="2.5"/><circle cx="8.5" cy="17" r="2.5"/></svg></span><span data-word="chooseTools"></span></li>
+          <li><span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5m-3-14-4 18"/></svg></span><span data-word="placeCode"></span></li>
+        </ol>
+        <a id="welcome-demo" class="setup-link" href="/hizmetleri-dene.html?lang=tr" data-word="installDemo"></a>
+      </div>
+    </aside>
+  </section>
+  <section id="account-editor" class="member-editor card" aria-labelledby="member-heading" hidden>
+    <header class="member-editor-head"><h1 id="member-heading" tabindex="-1"></h1><p id="member-help"></p></header>
+    <form method="post" id="member-form">
+      <fieldset><legend data-word="personalDetails"></legend>
+        <div class="member-grid">
+          <label><span data-word="firstName"></span><input name="firstName" autocomplete="given-name" maxlength="100" required dir="auto"></label>
+          <label><span data-word="lastName"></span><input name="lastName" autocomplete="family-name" maxlength="100" required dir="auto"></label>
+          <label><span data-word="birthDate"></span><input name="birthDate" type="date" autocomplete="bday" required></label>
+          <label><span data-word="gender"></span><select name="gender" class="service-select" required><option value="" data-word="selectChoice"></option><option value="female" data-word="genderFemale"></option><option value="male" data-word="genderMale"></option><option value="other" data-word="genderOther"></option><option value="unspecified" data-word="genderUnspecified"></option></select></label>
+          <label><span data-word="phoneOptional"></span><input name="phone" type="tel" autocomplete="tel" maxlength="40" dir="ltr"></label>
+        </div>
+      </fieldset>
+      <fieldset><legend data-word="accountDetails"></legend>
+        <div class="member-grid">
+          <label><span data-word="accountType"></span><select name="accountType" class="service-select" required><option value="individual" data-word="individualAccount"></option><option value="corporate" data-word="corporateAccount"></option></select></label>
+          <label id="company-wrap" hidden><span data-word="companyRequired"></span><input name="companyName" maxlength="180" autocomplete="organization" dir="auto" disabled></label>
+          <label><span data-word="emailAddress"></span><input name="email" type="email" maxlength="254" autocomplete="username" dir="ltr" required></label>
+          <label><span id="account-password-label" data-word="accountPassword"></span><input name="password" type="password" autocomplete="new-password" minlength="10" maxlength="128" aria-describedby="account-password-hint"><small id="account-password-hint" class="field-help" data-word="passwordHelp"></small></label>
+          <label id="register-confirm-wrap" hidden><span data-word="confirmPassword"></span><input name="registrationRepeat" type="password" autocomplete="new-password" dir="ltr"></label><label id="old-password-wrap" hidden><span data-word="currentPassword"></span><input name="currentPassword" type="password" autocomplete="current-password" maxlength="128" aria-describedby="credentials-hint"></label>
+        </div>
+        <p class="field-help" id="credentials-hint" hidden></p>
+      </fieldset>
+      <fieldset id="member-site-fields"><legend data-word="firstSite"></legend>
+        <div class="member-grid">
+          <label><span data-word="siteAddress"></span><input name="origin" inputmode="url" data-address-example="domain" placeholder="Örnek: __CONTACT_HANDLE__.com.tr" autocomplete="url" autocapitalize="off" spellcheck="false" maxlength="1700" required dir="ltr" aria-describedby="first-origin-help"><small id="first-origin-help" class="field-help" data-word="originHelp"></small></label>
+          <label><span data-word="serviceTitle"></span><select name="serviceMode" class="service-select"><option value="accessibility" data-word="serviceAccess"></option><option value="cookies" data-word="serviceCookies"></option><option value="both" data-word="serviceBoth"></option></select></label>
+          <label><span data-word="methodLabel"></span><select name="installMethod" class="service-select"><option value="manual" data-word="methodManual"></option><option value="wordpress" data-word="methodWp"></option></select></label>
+          <label id="registration-notice-wrap" hidden><span data-word="notice"></span><input name="privacyUrl" type="url" autocomplete="url" autocapitalize="off" data-address-example="policy" placeholder="https://www.engellektuel.com/cerez-politikasi/" dir="ltr" disabled></label>
+        </div>
+      </fieldset>
+      <p class="field-help signup-support" id="signup-support" data-word="signupSupportNote"></p>
+      <p id="member-form-error" class="feedback error" role="alert" hidden></p>
+      <div class="actions"><button type="submit" class="button primary" id="member-save"></button><button type="button" class="button secondary" id="member-back"></button></div>
+    </form>
+  </section>
+  <section id="dashboard" hidden aria-labelledby="dash-title">
+    <div class="dash-head"><div class="dash-ident"><h1 id="dash-title" tabindex="-1" data-word="title"></h1><p class="account" id="account-line" hidden><span data-word="sessionLabel"></span> <bdi id="account-name"></bdi></p><button type="button" id="open-profile" class="setup-link" data-word="editProfile"></button></div>
+    <div class="sitebar" id="sitebar">
+      <label class="site-picker" id="site-picker-wrap" hidden><span data-word="sites"></span><select id="site-picker" dir="ltr"></select></label>
+      <button id="add" class="button primary add-button" type="button" data-word="addSite"></button>
+      <button id="open-removal" class="button secondary" type="button" aria-expanded="false" aria-controls="removal-card" data-word="removeSite"></button>
+      </div>
+    </div>
+      <section id="removal-card" class="card" aria-labelledby="removal-title" hidden>
+        <h2 id="removal-title" tabindex="-1"><span data-word="removeSite"></span> <bdi id="remove-origin" dir="ltr"></bdi></h2>
+        <div class="install-content">
+          <p id="last-site-warning" data-word="lastSiteHint"></p>
+          <form id="remove-form" hidden>
+            <p id="removal-hint" data-word="removalHint"></p>
+            <label><span data-word="removalReason"></span><select class="service-select" id="remove-reason" required><option value="" data-word="selectChoice"></option><option value="slow" data-word="reasonSlow"></option><option value="alternative" data-word="reasonAlternative"></option><option value="dislike" data-word="reasonDislike"></option><option value="other" data-word="reasonOther"></option></select></label>
+            <label><span id="remove-note-label" data-word="removalNoteOptional"></span><textarea id="remove-note" rows="3" maxlength="1000" dir="auto"></textarea></label>
+            <p class="feedback error" id="removal-error" role="alert" hidden></p>
+            <div class="actions"><button type="submit" class="button remove-button" data-word="removeSite" aria-describedby="removal-hint"></button><button type="button" class="button secondary" id="cancel-remove" data-word="cancel"></button></div>
+          </form>
+        </div>
+      </section>
+    <div id="general-error" class="feedback error" hidden role="alert"><span></span> <button type="button" data-word="tryAgain"></button></div>
+    <section id="site-editor" class="card editor" hidden aria-labelledby="edit-heading">
+      <div class="editor-intro">
+        <span class="editor-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="2.5" y="4" width="19" height="16" rx="2.5"/><path d="M2.5 8.5h19M6 6.3h.1m2.5 0h.1M8 14h8m-4-4v8"/></svg></span>
+        <h2 id="edit-heading"></h2>
+        <p id="edit-hint"></p>
+      </div>
+      <form id="site-form" novalidate>
+        <div class="form-grid">
+          <div id="origin-label" class="field">
+            <label for="site-origin" data-word="siteAddress"></label>
+            <input type="text" inputmode="url" id="site-origin" data-address-example="domain" placeholder="Örnek: __CONTACT_HANDLE__.com.tr" required dir="ltr" autocomplete="url" spellcheck="false" autocapitalize="off" aria-describedby="origin-help">
+            <p class="field-help" id="origin-help" data-word="originHelp"></p>
+          </div>
+          <div class="field" id="service-field">
+            <label for="service-mode" data-word="serviceTitle"></label>
+            <select id="service-mode" class="service-select"><option value="accessibility" selected data-word="serviceAccess"></option><option value="both" data-word="serviceBoth"></option><option value="cookies" data-word="serviceCookies"></option></select>
+          </div>
+          <div class="field" id="add-method-field"><label for="add-method" data-word="methodLabel"></label><select id="add-method" class="service-select"><option value="manual" data-word="methodManual"></option><option value="wordpress" data-word="methodWp"></option></select></div>
+          <div class="notice-field" id="notice-fields">
+            <label for="notice-url"><span data-word="notice"></span></label>
+            <input type="url" id="notice-url" data-address-example="policy" placeholder="https://www.engellektuel.com/cerez-politikasi/" required dir="ltr" autocomplete="url" aria-describedby="notice-help">
+            <p class="field-help" id="notice-help" data-word="noticeHelp"></p>
+            <div class="notice-tools" id="notice-tools">
+              <button class="button secondary" type="button" id="find-notice" aria-controls="notice-results" data-word="findNotice"></button>
+              <button class="button secondary" type="button" id="check-notice" aria-controls="notice-results" data-word="checkNotice"></button>
+            </div>
+            <div id="notice-results">
+              <p class="field-help" id="notice-status" role="status" aria-live="polite" aria-atomic="true"></p>
+              <div class="notice-candidate" id="notice-candidate" hidden>
+                <a id="notice-review" target="_blank" rel="noopener noreferrer"><span data-word="noticeOpen"></span><bdi id="notice-address" dir="ltr"></bdi></a>
+                <button class="button secondary" type="button" id="use-notice" aria-describedby="notice-address" data-word="noticeUse" hidden disabled></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="actions editor-actions"><button id="site-submit" class="button primary" type="submit" data-word="save"></button><button class="button secondary" type="button" id="cancel-edit" data-word="cancel"></button></div>
+        <p class="feedback error" role="alert" tabindex="-1" id="form-error" hidden></p>
+      </form>
+    </section>
+    <section id="empty" class="card empty" hidden aria-labelledby="empty-heading">
+      <div class="empty-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="10.5" cy="10.5" r="8"/><path d="M2.5 10.5h15.8M10.5 2.5c-3 3.1-4.6 9-.8 15.8m.8-15.8c2.5 2.6 3.7 6.4 2.9 10.1m4.9 1.2v7.4m-3.7-3.7H22"/></svg></div>
+      <div><h2 id="empty-heading" data-word="emptyTitle"></h2><p data-word="emptyText"></p><button id="empty-add" class="button primary add-button" type="button" data-word="addSite"></button></div>
+    </section>
+    <section id="site-detail" hidden aria-labelledby="selected-name">
+      <header class="site-overview">
+        <div class="detail-head">
+          <div class="site-identity">
+            <p class="badge" id="install-status"></p>
+            <h2 id="selected-name" dir="auto"></h2>
+            <bdi id="selected-origin" class="site-address-line" dir="ltr"></bdi>
+            <dl class="site-meta">
+              <div><dt data-word="activeService"></dt><dd id="selected-service"></dd></div>
+              <div><dt data-word="siteAddedOn"></dt><dd><time id="selected-date"></time></dd></div>
+            </dl>
+          </div>
+          <div class="actions"><button type="button" id="edit" class="button surface-button" data-word="editPolicy"></button><button type="button" id="refresh" class="button surface-button" data-word="refresh"></button></div>
+        </div>
+        <div class="actions panel-scan-links"><a id="owner-access-scan" class="scan-link"></a><a id="owner-cookie-scan" class="scan-link"></a></div>
+      </header>
+      <div role="tablist" id="site-views" class="view-nav" aria-labelledby="selected-name">
+        <button type="button" role="tab" id="setup-tab" aria-controls="setup-pane" aria-selected="true" data-word="setupTab"></button>
+        <button type="button" role="tab" id="reports-tab" aria-controls="reports-pane" aria-selected="false" tabindex="-1" data-word="reportsTab"></button>
+      </div>
+      <div id="setup-pane" role="tabpanel" aria-labelledby="setup-tab" tabindex="0">
+      <details id="install-card" class="card install">
+        <summary><span id="install-title" data-word="installTitle"></span></summary>
+        <div class="install-content">
+          <p id="create-install-note" class="saved-note" hidden role="status" data-word="siteCreated"></p>
+          <form id="installation-form" novalidate>
+            <p id="install-hint" data-word="installHint"></p>
+            <fieldset id="installation-services" aria-describedby="install-hint">
+              <legend data-word="installServiceLegend"></legend>
+              <div class="service-grid">
+                <label class="service-option"><input type="radio" name="installService" id="install-mode-accessibility" value="accessibility" checked><span data-word="installAccessOnly"></span></label>
+                <label class="service-option"><input type="radio" name="installService" id="install-mode-both" value="both"><span data-word="installBothServices"></span></label>
+                <label class="service-option"><input type="radio" name="installService" id="install-mode-cookies" value="cookies"><span data-word="installCookiesOnly"></span></label>
+              </div>
+            </fieldset>
+            <fieldset id="launcher-options">
+              <legend data-word="installIconLegend"></legend>
+              <div class="launcher-grid">
+                <label class="launcher-option">
+                  <input type="radio" id="launcher-brand" name="launcherIcon" value="brand" checked>
+                  <span class="launcher-mark" aria-hidden="true"><img src="/engellektuel-simge.png" width="32" height="32" alt=""></span>
+                  <span data-word="launcherBrand"></span>
+                </label>
+                <label class="launcher-option">
+                  <input type="radio" id="launcher-person" name="launcherIcon" value="person">
+                  <span class="launcher-mark" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="4.4" r="2"/><path d="M3 8.5c6.2 2.2 11.8 2.2 18 0M12 10v5m0-1-5 7m5-7 5 7"/></svg></span>
+                  <span data-word="launcherPerson"></span>
+                </label>
+                <label class="launcher-option">
+                  <input type="radio" id="launcher-eye" name="launcherIcon" value="eye">
+                  <span class="launcher-mark" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.5"/></svg></span>
+                  <span data-word="launcherEye"></span>
+                </label>
+              </div>
+            </fieldset>
+            <div class="notice-field" id="install-notice-field" hidden>
+              <label for="install-notice" data-word="notice"></label>
+              <input type="url" id="install-notice" data-address-example="policy" placeholder="https://www.engellektuel.com/cerez-politikasi/" dir="ltr" autocomplete="url" aria-describedby="install-notice-hint" aria-errormessage="install-error">
+              <p class="field-help" id="install-notice-hint" data-word="installNoticeHint"></p>
+            </div>
+            <div class="field method-picker"><label for="installation-method" data-word="methodLabel"></label><select id="installation-method" class="service-select"><option value="manual" data-word="methodManual"></option><option value="wordpress" data-word="methodWp"></option></select></div>
+            <div id="method-manual">
+              <label id="embed-label" for="embed" data-word="installCodeLabel"></label>
+            <div class="snippet"><textarea rows="3" id="embed" readonly spellcheck="false" dir="ltr"></textarea><button type="submit" id="copy-code" class="button primary" data-word="installSaveCopy"></button></div>
+            </div>
+            <div class="install-wp" id="method-wordpress" hidden>
+              <button type="button" id="install-wordpress" class="button primary" aria-describedby="install-wp-hint"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true" focusable="false"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-word="installWpDownload"></span></button>
+              <p id="install-wp-hint" data-word="installWpHint"></p>
+            </div>
+            <p id="install-feedback" role="status" aria-atomic="true"></p>
+            <p id="install-error" class="feedback error" role="alert" hidden></p>
+          </form>
+          <h3 id="install-where" data-word="installWhere"></h3>
+          <div class="install-platforms" id="manual-instructions">
+            <details><summary data-word="installOtherTitle"></summary><p data-word="installPasteHint"></p></details>
+          </div>
+          <section class="gate-guide" id="gated-tags" aria-labelledby="gate-heading" hidden>
+            <h3 id="gate-heading" data-word="gateTitle"></h3>
+            <p data-word="installCookiePlacement"></p>
+            <p data-word="installCookieBinding"></p>
+            <p data-word="installWpGates"></p>
+            <details class="gate"><summary data-word="installGateExamples"></summary><p data-word="gateText"></p><pre dir="ltr"><code>&lt;script type="text/plain" data-eng-consent="functional" data-src="/functional.js"&gt;&lt;/script&gt;
+&lt;script type="text/plain" data-eng-consent="analytics" data-src="/analytics.js"&gt;&lt;/script&gt;
+&lt;script type="text/plain" data-eng-consent="performance" data-src="/performance.js"&gt;&lt;/script&gt;
+&lt;script type="text/plain" data-eng-consent="marketing" data-src="/marketing.js"&gt;&lt;/script&gt;</code></pre></details>
+          </section>
+          <div class="install-verify">
+            <p id="install-check" data-word="installCheckHint"></p>
+            <a class="button secondary" id="install-demo" target="_blank" rel="noopener noreferrer" data-word="installDemo"></a>
+            <a class="button secondary" id="open-installed-site" target="_blank" rel="noopener noreferrer" data-word="openOwnSite"></a>
+          </div>
+
+        </div>
+      </details>
+      <details id="member-card" class="card install">
+        <summary><span data-word="memberTitle"></span> <span class="member-status" id="member-state"></span></summary>
+        <div class="install-content">
+          <p data-word="memberHint"></p>
+          <p><a id="member-guide" href="/uye-baglantisi-tr.html" data-word="memberGuide"></a></p>
+          <button type="button" class="button secondary" id="member-toggle"></button>
+          <p id="member-error" class="feedback error" role="alert" hidden></p>
+          <div id="member-setup" hidden>
+            <p data-word="memberRelayHint"></p>
+            <pre dir="ltr"><code>data-member-endpoint="/.well-known/engellektuel/member-consent"</code></pre>
+          </div>
+          <div id="member-key-box" hidden>
+            <label for="member-secret" data-word="memberKey"></label>
+            <input id="member-secret" readonly dir="ltr" spellcheck="false" autocomplete="off" aria-describedby="member-key-hint">
+            <p id="member-key-hint" data-word="memberKeyHint"></p>
+            <button type="button" class="button secondary" id="member-hide" data-word="memberHide"></button>
+          </div>
+        </div>
+      </details>
+
+      </div>
+      <div id="reports-pane" role="tabpanel" aria-labelledby="reports-tab" tabindex="0" hidden>
+      <section id="summary" class="summary" aria-labelledby="summary-title"><h3 id="summary-title" data-word="decisions"></h3><p class="caption" data-word="summaryHint"></p>
+        <dl class="metrics">
+          <div class="metric accepted"><dt data-word="accepted"></dt><dd id="count-accepted">—</dd></div>
+          <div class="metric rejected"><dt data-word="rejected"></dt><dd id="count-rejected">—</dd></div>
+          <div class="metric custom"><dt data-word="custom"></dt><dd id="count-custom">—</dd></div>
+          <div class="metric withdrawn"><dt data-word="withdrawn"></dt><dd id="count-withdrawn">—</dd></div>
+        </dl>
+      </section>
+      <section id="history-card" class="card history" aria-labelledby="history-title">
+        <div class="history-head"><h3 id="history-title" data-word="history"></h3><button type="button" class="button secondary" id="download" data-word="csv"></button></div>
+        <form id="filters" class="filters"><label><span data-word="action"></span><select id="filter-action"><option value="" data-word="all"></option><option value="accepted" data-word="accepted"></option><option value="rejected" data-word="rejected"></option><option value="custom" data-word="custom"></option><option value="withdrawn" data-word="withdrawn"></option></select></label><label><span data-word="from"></span><input id="filter-from" type="date"></label><label><span data-word="to"></span><input id="filter-to" type="date"></label><button type="submit" class="button secondary" data-word="filter"></button></form>
+        <p id="report-error" class="feedback error" role="alert" hidden></p>
+        <p id="table-status" role="status" class="table-status"></p>
+        <div class="table-wrap" role="region" data-label="history" tabindex="0" id="table-wrap" hidden><table><thead><tr><th scope="col" data-word="date"></th><th scope="col" data-word="memberUsername"></th><th scope="col" data-word="action"></th><th scope="col" data-word="functional"></th><th scope="col" data-word="analytics"></th><th scope="col" data-word="performance"></th><th scope="col" data-word="marketing"></th><th scope="col" data-word="policy"></th><th scope="col" data-word="receipt"></th></tr></thead><tbody id="rows"></tbody></table></div>
+        <div id="pager" class="pager" hidden><button type="button" id="prev" class="button secondary" data-word="prev"></button><span id="page"></span><button type="button" id="next" class="button secondary" data-word="next"></button></div>
+      </section>
+      </div>
+    </section>
+    <p role="status" id="live" class="feedback"></p>
+  </section>
+</main>
+<footer class="site-footer panel-footer">
+  <div class="frame site-footer-inner">
+    <a class="studio-brand" data-nav-page="home" href="/tr.html" data-label="home" aria-label="Engellektuel ana sayfası"><img src="/studio-logo.svg" alt="Engellektuel"></a>
+    <nav class="site-footer-nav" data-site-nav="primary" aria-label="Alt menü"><a data-nav-page="home" href="/tr.html">Ana sayfa</a><a data-nav-page="accessibility" href="/erisilebilirlik-tr.html">Erişilebilirlik</a><a data-nav-page="cookies" href="/cerez-izinleri-tr.html">Çerez izinleri</a><a data-nav-page="standards" href="/tr.html#standartlar">Standartlar</a><a data-nav-page="demo" class="nav-demo" href="/hizmetleri-dene.html?lang=tr">Demo</a><a data-nav-page="contact" href="/iletisim.html">İletişim</a></nav>
+    <div class="eg-footer-channels" data-footer-social-group role="group" aria-label="İletişim"><a class="eg-footer-whatsapp" data-footer-social="whatsapp" href="https://wa.me/__CONTACT_NUMBER__" rel="noreferrer" aria-label="WhatsApp’tan yaz" title="WhatsApp’tan yaz"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3 20.5l1.3-4.8a8.5 8.5 0 1 1 16.2-4Z"/><path d="M8.2 7.3c-.6.2-1 1-1 1.7 0 1.2 1.2 3.1 2.8 4.6 1.5 1.4 3.2 2.2 4.6 2.3.8 0 1.8-.5 2-1.3l.1-.7-2.4-1.2-1 1c-1.4-.6-2.4-1.5-3.2-2.9l.7-.9-1-2.5Z" fill="currentColor" stroke="none"/></svg><span>WhatsApp</span></a><a class="eg-footer-network" data-footer-social="linkedin" href="https://tr.linkedin.com/in/__CONTACT_HANDLE__" rel="noreferrer" aria-label="LinkedIn’de takip et" title="LinkedIn’de takip et"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.5 10.5v6m4-6v6m0-3c0-3.7 5-4.2 5-.2v3.2"/><circle cx="7.5" cy="7.3" r=".6" fill="currentColor"/></svg></a><a class="eg-footer-network" data-footer-social="instagram" href="https://www.instagram.com/__CONTACT_HANDLE__/" rel="noreferrer" aria-label="Instagram’da takip et" title="Instagram’da takip et"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".7" fill="currentColor"/></svg></a><a class="eg-footer-network" data-footer-social="youtube" href="https://www.youtube.com/@__CONTACT_HANDLE__" rel="noreferrer" aria-label="YouTube’da takip et" title="YouTube’da takip et"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor" stroke-width="1"/></svg></a><a class="eg-footer-network" data-footer-social="x" href="https://x.com/__CONTACT_HANDLE__" rel="noreferrer" aria-label="X’te takip et" title="X’te takip et"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 4 12.5 16H20L7.5 4H4Zm0 16L18.5 4"/></svg></a></div>
+  </div>
+</footer>
+<script type="application/json" id="panel-navigation-data">{"tr":{"examples":{"domain":"Örnek: __CONTACT_HANDLE__.com.tr","policy":"Örnek: https://__CONTACT_HANDLE__.com.tr/cookies"},"menu":"Ana menü","footerNav":"Alt menü","links":[["home","/tr.html","Ana sayfa"],["accessibility","/erisilebilirlik-tr.html","Erişilebilirlik"],["cookies","/cerez-izinleri-tr.html","Çerez izinleri"],["standards","/tr.html#standartlar","Standartlar"],["demo","/hizmetleri-dene.html?lang=tr","Demo"],["contact","/iletisim.html","İletişim"]],"social":{"group":"İletişim","whatsapp":"WhatsApp’tan yaz","linkedin":"LinkedIn’de takip et","instagram":"Instagram’da takip et","youtube":"YouTube’da takip et","x":"X’te takip et"}},"en":{"examples":{"domain":"Example: __CONTACT_HANDLE__.com.tr","policy":"Example: https://__CONTACT_HANDLE__.com.tr/cookies"},"menu":"Main navigation","footerNav":"Footer navigation","links":[["home","/en.html","Home"],["accessibility","/erisilebilirlik-en.html","Accessibility"],["cookies","/cerez-izinleri-en.html","Cookie consent"],["standards","/en.html#standartlar","Standards"],["demo","/hizmetleri-dene.html?lang=en","Demo"],["contact","/iletisim-en.html","Contact"]],"social":{"group":"Contact","whatsapp":"Message on WhatsApp","linkedin":"Follow on LinkedIn","instagram":"Follow on Instagram","youtube":"Follow on YouTube","x":"Follow on X"}},"de":{"examples":{"domain":"Beispiel: __CONTACT_HANDLE__.com.tr","policy":"Beispiel: https://__CONTACT_HANDLE__.com.tr/cookies"},"menu":"Hauptnavigation","footerNav":"Fußzeilennavigation","links":[["home","/de.html","Startseite"],["accessibility","/erisilebilirlik-de.html","Barrierefreiheit"],["cookies","/cerez-izinleri-de.html","Cookie-Einwilligung"],["standards","/de.html#standartlar","Standards"],["demo","/hizmetleri-dene.html?lang=de","Demo"],["contact","/iletisim-de.html","Kontakt"]],"social":{"group":"Kontakt","whatsapp":"Auf WhatsApp schreiben","linkedin":"Auf LinkedIn folgen","instagram":"Auf Instagram folgen","youtube":"Auf YouTube folgen","x":"Auf X folgen"}},"ru":{"examples":{"domain":"Пример: __CONTACT_HANDLE__.com.tr","policy":"Пример: https://__CONTACT_HANDLE__.com.tr/cookies"},"menu":"Основная навигация","footerNav":"Меню внизу страницы","links":[["home","/ru.html","Главная"],["accessibility","/erisilebilirlik-ru.html","Доступность"],["cookies","/cerez-izinleri-ru.html","Согласие на cookie"],["standards","/ru.html#standartlar","Стандарты"],["demo","/hizmetleri-dene.html?lang=ru","Демо"],["contact","/iletisim-ru.html","Контакты"]],"social":{"group":"Контакты","whatsapp":"Написать в WhatsApp","linkedin":"Подписаться в LinkedIn","instagram":"Подписаться в Instagram","youtube":"Подписаться на YouTube","x":"Подписаться в X"}},"fr":{"examples":{"domain":"Exemple : __CONTACT_HANDLE__.com.tr","policy":"Exemple : https://__CONTACT_HANDLE__.com.tr/cookies"},"menu":"Navigation principale","footerNav":"Menu de pied de page","links":[["home","/fr.html","Accueil"],["accessibility","/erisilebilirlik-fr.html","Accessibilité"],["cookies","/cerez-izinleri-fr.html","Consentement aux cookies"],["standards","/fr.html#standartlar","Normes"],["demo","/hizmetleri-dene.html?lang=fr","Démo"],["contact","/iletisim-fr.html","Contact"]],"social":{"group":"Contact","whatsapp":"Écrire sur WhatsApp","linkedin":"Suivre sur LinkedIn","instagram":"Suivre sur Instagram","youtube":"Suivre sur YouTube","x":"Suivre sur X"}},"az":{"examples":{"domain":"Nümunə: __CONTACT_HANDLE__.com.tr","policy":"Nümunə: https://__CONTACT_HANDLE__.com.tr/cookies"},"menu":"Əsas naviqasiya","footerNav":"Alt menyu","links":[["home","/az.html","Ana səhifə"],["accessibility","/erisilebilirlik-az.html","Əlçatanlıq"],["cookies","/cerez-izinleri-az.html","Kuki icazələri"],["standards","/az.html#standartlar","Standartlar"],["demo","/hizmetleri-dene.html?lang=az","Demo"],["contact","/iletisim-az.html","Əlaqə"]],"social":{"group":"Əlaqə","whatsapp":"WhatsApp-da yazın","linkedin":"LinkedIn-də izləyin","instagram":"Instagram-da izləyin","youtube":"YouTube-da izləyin","x":"X-də izləyin"}},"tk":{"examples":{"domain":"Mysal: __CONTACT_HANDLE__.com.tr","policy":"Mysal: https://__CONTACT_HANDLE__.com.tr/cookies"},"menu":"Esasy menýu","footerNav":"Aşaky menýu","links":[["home","/tk.html","Baş sahypa"],["accessibility","/erisilebilirlik-tk.html","Elýeterlilik"],["cookies","/cerez-izinleri-tk.html","Köke rugsatlary"],["standards","/tk.html#standartlar","Standartlar"],["demo","/hizmetleri-dene.html?lang=tk","Demo"],["contact","/iletisim-tk.html","Habarlaşmak"]],"social":{"group":"Habarlaşmak","whatsapp":"WhatsApp arkaly ýazyň","linkedin":"LinkedIn-de yzarlaň","instagram":"Instagram-da yzarlaň","youtube":"YouTube-da yzarlaň","x":"X-de yzarlaň"}},"ar":{"examples":{"domain":"مثال: __CONTACT_HANDLE__.com.tr","policy":"مثال: https://__CONTACT_HANDLE__.com.tr/cookies"},"menu":"التنقل الرئيسي","footerNav":"قائمة تذييل الصفحة","links":[["home","/ar.html","الرئيسية"],["accessibility","/erisilebilirlik-ar.html","إمكانية الوصول"],["cookies","/cerez-izinleri-ar.html","أذونات ملفات تعريف الارتباط"],["standards","/ar.html#standartlar","المعايير"],["demo","/hizmetleri-dene.html?lang=ar","عرض توضيحي"],["contact","/iletisim-ar.html","تواصل معنا"]],"social":{"group":"تواصل معنا","whatsapp":"راسلنا عبر WhatsApp","linkedin":"تابع على LinkedIn","instagram":"تابع على Instagram","youtube":"تابع على YouTube","x":"تابع على X"}},"fa":{"examples":{"domain":"مثال: __CONTACT_HANDLE__.com.tr","policy":"مثال: https://__CONTACT_HANDLE__.com.tr/cookies"},"menu":"پیمایش اصلی","footerNav":"فهرست پایین صفحه","links":[["home","/fa.html","صفحهٔ اصلی"],["accessibility","/erisilebilirlik-fa.html","دسترس‌پذیری"],["cookies","/cerez-izinleri-fa.html","اجازهٔ استفاده از کوکی‌ها"],["standards","/fa.html#standartlar","استانداردها"],["demo","/hizmetleri-dene.html?lang=fa","دمو"],["contact","/iletisim-fa.html","تماس با ما"]],"social":{"group":"تماس با ما","whatsapp":"پیام در واتساپ","linkedin":"دنبال کردن در LinkedIn","instagram":"دنبال کردن در Instagram","youtube":"دنبال کردن در YouTube","x":"دنبال کردن در X"}},"zh":{"examples":{"domain":"示例：__CONTACT_HANDLE__.com.tr","policy":"示例：https://__CONTACT_HANDLE__.com.tr/cookies"},"menu":"主导航","footerNav":"页脚导航","links":[["home","/zh.html","首页"],["accessibility","/erisilebilirlik-zh.html","无障碍访问"],["cookies","/cerez-izinleri-zh.html","Cookie 许可"],["standards","/zh.html#standartlar","标准"],["demo","/hizmetleri-dene.html?lang=zh","演示"],["contact","/iletisim-zh.html","联系我们"]],"social":{"group":"联系我们","whatsapp":"通过 WhatsApp 发消息","linkedin":"在 LinkedIn 上关注","instagram":"在 Instagram 上关注","youtube":"在 YouTube 上关注","x":"在 X 上关注"}},"el":{"examples":{"domain":"Παράδειγμα: __CONTACT_HANDLE__.com.tr","policy":"Παράδειγμα: https://__CONTACT_HANDLE__.com.tr/cookies"},"menu":"Κύρια πλοήγηση","footerNav":"Μενού υποσέλιδου","links":[["home","/el.html","Αρχική"],["accessibility","/erisilebilirlik-el.html","Προσβασιμότητα"],["cookies","/cerez-izinleri-el.html","Συγκατάθεση για cookies"],["standards","/el.html#standartlar","Πρότυπα"],["demo","/hizmetleri-dene.html?lang=el","Επίδειξη"],["contact","/iletisim-el.html","Επικοινωνία"]],"social":{"group":"Επικοινωνία","whatsapp":"Στείλτε μήνυμα στο WhatsApp","linkedin":"Ακολουθήστε με στο LinkedIn","instagram":"Ακολουθήστε με στο Instagram","youtube":"Ακολουθήστε με στο YouTube","x":"Ακολουθήστε με στο X"}}}</script>
+</body>
+</html>

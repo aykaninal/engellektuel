@@ -1,0 +1,31 @@
+# Engellektüel • Devam notu
+
+13 Aralık 2026 • feat/engellektuel-site-915 • main tabanı 7262ec9
+
+Önce AGENTS.md, bu dosya, PROJECT_STATUS.md ve en son açık PR ile commit geçmişini karşılaştırın. Bu dalın main ile birleştiğini veya canlıya yüklendiğini varsaymayın. Yeni bir sürüm varsa onu esas alın. Mevcut özellikleri yeniden yazmayın.
+
+## Nerede kaldık?
+
+- wordpress-suite/engellektuel-v9 9.15.0 site paketidir. Üst menü, dil seçimi, logo ve sloganlar, alt bilgi, üye paneli ve ortak genişlikler at/common.js, at/common.css ve at/skip.css içindedir. Onaylı üst menüyü koruyun.
+- home.html ana sayfadır. Eğitim ve simülatör kartları 2/3 ve 1/3 oranındadır. at/sim.js içinde vapur, üyelik ve alışveriş senaryoları vardır.
+- Eğitim 12 dil, 6 ders ve 20 sorudur. Başarı eşiği 16 doğrudur. training.php, at/course.js, at/bank.php, at/certificate.html ve üye arşivini birlikte inceleyin. Sertifikada sınav puanı yoktur.
+- Sayfalar menüsünde Engellektüel İletişim ile Alt Bilgi ve Sayfalar düzenleyicileri vardır. Sosyal simgeler, alt bağlantılar ve dil metinleri düzenlenebilir. Hakkımda ve iki politika için Türkçe kaynak bulunur. Diğer çeviriler ve politika yayını ayrıca kontrol edilmelidir. Yönetici notlarını yayımlamayın.
+- wordpress-suite/engellektuel-cloud 1.2.1 merkez hizmetidir. wordpress-suite/erisim-dugmesi 1.14.0 müşteri eklentisidir. Çerez yönetiminin yeni kurulumda kapalı kalmasını koruyun. Kök dizindeki eski WordPress derleme süreci bu üç paketi üretmez.
+
+## Sıradaki iş
+
+Ana sayfada Eklenti indir bölümünün mevcut görünümü beğenilmedi. guest.html içindeki gölge DOM stilinde son main kenar boşluğu kuralı masaüstü hizalamasını geçersiz kılıyor. Yeni açık renkli iki sütunlu Sitenize ekleyin taslağı onay bekliyor. Uygulamadan önce taslağı teyit edin. Başlık, rehber ve kartları mobilde ve 12 dilde kontrol edin. İndirme paketlerini sessizce değiştirmeyin. Site ZIP dosyasındaki eski 1.12.6 kopyaları ile 1.14.0 müşteri paketinin hangi kanallarda sunulduğunu ayrıca inceleyin.
+
+Canlı HTTPS, merkezi hesap bağlantısı, e-posta teslimi ve gerçek kurulumun durumu ayrıca doğrulanmalı. Eğitim istatistiklerinin toplu raporlanmasını üretimde doğrulanmış saymayın. WordPress veri tabanı bu depoya dahil değildir.
+
+## Yeniden paketleme
+
+Engellektuel-915-Kaynak-Paketleri.zip dosyasını proje sahibinin dosyalarından alın ve depo dışında açın. İçindeki üç ZIP'i açmadan aynı klasörde tutun. Görseller, yerleşik medya, indirilebilir arşivler ve iletişim değerleri bu kaynaklardan tamamlanır. Ham şablonları doğrudan WordPress'e yüklemeyin.
+
+```sh
+python3 wordpress-suite/package.py /path/to/inputs /path/to/output
+```
+
+sources.json girdi özetlerini tutar. Şablonlarda __CONTACT_ ve __MEDIA_ alanlarını koruyun. 9.15.0 aktarımında üç arşivdeki 227 dosyanın içeriği birebir doğrulandı. Paketleme ZIP üst bilgilerini değiştirebilir. Merkez içindeki dağıtım ZIP'i kaynak arşivden gelir. Müşteri sürümü değişince bağımlı paket ve sürüm bilgileri de güncellenmelidir.
+
+Kök derleme, dil doğrulama ve 141 Node testi geçti. Bu testler paketlerin tüm davranışlarını kapsamaz. Yeni admin ekranının kaydetme, taslak, yayın, geri alma ve dil geçişleri yerel WordPress ve tarayıcı denemelerinde kontrol edildi. Bir sonraki değişiklikte bu dosyayı güncelleyin.
