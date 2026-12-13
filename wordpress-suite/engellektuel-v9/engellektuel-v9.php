@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Engellektüel V9 – Ana sayfa ve erişilebilirlik demosu
  * Description: Etkinleştirildiğinde ana sayfada V9 tanıtımını gösterir. Üyelik ve blog ayrı sayfalarda açılır. Tarama Engellektüel hizmetinde açılır. Kapatıldığında önceki görünüm geri gelir.
- * Version: 9.16.2
+ * Version: 9.16.3
  * Requires PHP: 7.4
  * Update URI: false
  */

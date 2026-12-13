@@ -1,5 +1,10 @@
 # Engellektüel • Devam notu
 
+## WordPress 9.16.3 · Profil açıklamaları
+
+Ana sayfa, ürün sayfası ve site paketinden dağıtılan yerel WordPress menüsü on profil kartında bağımsız bir soru işareti gösterir. Açıklama seçilen dilde açılır ve profil durumunu korur. Paketleme işlemi paylaşılan araç ile her iki müşteri ZIP kopyasına aynı düzeltmeyi uygular. İndirme adresleri korunur.
+
+
 ## WordPress 9.16.2 · Erişilebilirlik menüsü
 
 Ürün sayfası `?eng_v9=erisilebilirlik&dil=tr` adresinde çalışır. Şablon accessibility-product.php, dil metinleri at/product-locales.json dosyasındadır. Menüyü sayfada açma, hızlı ayarlar, on profil ve sayfa gezgini eklendi. Kurulum bağlantısı ana sayfadaki kurulum bölümünü açar. Yayına almak için site paketini WordPress yönetiminde güncelleyin.
