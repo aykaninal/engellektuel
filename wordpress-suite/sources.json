@@ -79,13 +79,17 @@
       "engellektuel-v9/member/account/studio-logo-zh.png": "7948084c9920c77bf3bf3e2164a372ff26304c810ef85748b053946991e78a80",
       "engellektuel-v9/member/account/studio-logo.png": "f93e6e7ecdf89de4d8e2be7ab7b62c924bb8d20e799d6d011e0f2cdf5ab476d7"
     },
-    "output": "Engellektuel-V9.16.1-WordPress.zip",
+    "output": "Engellektuel-V9.16.2-WordPress.zip",
     "add_files": [
+      "engellektuel-v9/accessibility-product.php",
       "engellektuel-v9/assets/engellektuel-header-logo.png",
       "engellektuel-v9/assets/engellektuel-header-static.png",
       "engellektuel-v9/at/approved-home.css",
       "engellektuel-v9/at/approved-home.js",
       "engellektuel-v9/at/home-blog.json",
+      "engellektuel-v9/at/product-locales.json",
+      "engellektuel-v9/at/product.css",
+      "engellektuel-v9/at/product.js",
       "engellektuel-v9/at/sim-locales.json",
       "engellektuel-v9/at/site-routes.json",
       "engellektuel-v9/home-ar.html",

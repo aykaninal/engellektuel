@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Engellektüel V9 – Ana sayfa ve erişilebilirlik demosu
  * Description: Etkinleştirildiğinde ana sayfada V9 tanıtımını gösterir. Üyelik ve blog ayrı sayfalarda açılır. Tarama Engellektüel hizmetinde açılır. Kapatıldığında önceki görünüm geri gelir.
- * Version: 9.16.1
+ * Version: 9.16.2
  * Requires PHP: 7.4
  * Update URI: false
  */
@@ -62,6 +62,7 @@ add_action( 'template_redirect', static function () {
     if(isset($map[$key])){
         $html=EngV94\page96($map[$key]);
         $canonical=home_url('/?eng_v9='.$key);
+        if($map[$key]==='service-accessibility')$canonical=EngV94\locale_url($canonical,$home_lang);
         if($key==='blog' && isset($_GET['sayfa']) && is_string($_GET['sayfa']) && absint($_GET['sayfa'])>1)$canonical=add_query_arg('sayfa',absint($_GET['sayfa']),$canonical);
     } elseif (isset($stories[$key])) {
         $ids=(array)get_option('eng95_ids',[]);

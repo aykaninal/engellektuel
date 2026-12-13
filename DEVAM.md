@@ -1,5 +1,10 @@
 # Engellektüel • Devam notu
 
+## WordPress 9.16.2 · Erişilebilirlik menüsü
+
+Ürün sayfası `?eng_v9=erisilebilirlik&dil=tr` adresinde çalışır. Şablon accessibility-product.php, dil metinleri at/product-locales.json dosyasındadır. Menüyü sayfada açma, hızlı ayarlar, on profil ve sayfa gezgini eklendi. Kurulum bağlantısı ana sayfadaki kurulum bölümünü açar. Yayına almak için site paketini WordPress yönetiminde güncelleyin.
+
+
 ## 13 Aralık 2026 · WordPress 9.16.1
 
 Tam simülatörün ilk HTML yanıtı, ekran okuyucu etiketleri, filtreler, doğrulama mesajları ve üç senaryo at/sim-locales.json üzerinden seçilen dilde sunulur. Her dil için üç görevin tamamı yerel WordPress üzerinde ziyaretçi olarak denendi. Blog bağlantılarında dil korunur; yazılar ile yönetimden yayımlanan politika metinleri kendi yayın dillerinde kalabilir.

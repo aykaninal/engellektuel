@@ -68,6 +68,11 @@ window.engScanHost = function (value) {
   id('minus').onclick = () => quantity(-1);
   const setup = id('setup'), platform = id('platform');
   id('installMenu').onclick = () => { setup.open = true; setup.querySelector('summary').focus(); };
+  function revealLinkedSetup() {
+    if (location.hash === '#setup') setup.open = true;
+  }
+  window.addEventListener('hashchange', revealLinkedSetup);
+  revealLinkedSetup();
   platform.onchange = () => {
     const link = id('getpackage');
     link.href = new URL(platform.value, link.href).href;
@@ -80,7 +85,7 @@ window.engScanHost = function (value) {
     const host = window.engScanHost(address.value);
     if (!host) { address.setCustomValidity(address.dataset.error); address.reportValidity(); return; }
     const cookie = id('kind').value === 'cookies';
-    const url = new URL((cookie ? 'cerez' : 'erisilebilirlik') + '-tarayici-' + document.documentElement.lang + '.html', 'https://erisim-dugmesi-aykan.aykaninal.chatgpt.site/');
+    const url = new URL((cookie ? 'cerez' : 'erisilebilirlik') + '-tarayici-' + document.documentElement.lang + '.html', 'https://erisim-dugmesi-aykan.__CONTACT_HANDLE__.chatgpt.site/');
     url.searchParams.set('site', host);
     if (!cookie) url.searchParams.set('start', '1');
     location.assign(url.href);

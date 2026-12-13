@@ -77,6 +77,10 @@ function archive96($lang='tr'){
 function page96($key){
  $lang = Footer\lang();
  $strings = json_decode(file_get_contents(__DIR__.'/at/site-routes.json'),true)[$lang];
+ if($key==='service-accessibility'){
+  require_once __DIR__.'/accessibility-product.php';
+  return accessibility_product($lang, $strings['contact']);
+ }
  if($key==='blog'){$title=$strings['blog'][0];$body=archive96($lang);}
  elseif(isset($strings[$key]) && is_array($strings[$key])) {
   [$title,$intro]=$strings[$key];
