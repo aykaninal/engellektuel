@@ -118,7 +118,8 @@
       "engellektuel-cloud/assets/brand123/tr.png": "4862389aa96c54e353fc942a3b4eb629c291f6834bb22f718df83c1b222cb2f5",
       "engellektuel-cloud/assets/brand123/zh.png": "417af1a3858e814d9a10404d379cb9f99299524c5c6ced1dec1403a373e4c86e",
       "engellektuel-cloud/package/engellektuel.zip": "a1fe6adabaa521e95f8aeb481cd3fa34b4f80ea4461a169f020b7c68347f843e"
-    }
+    },
+    "output": "Engellektuel-Merkez-1.2.2.zip"
   },
   "Engellektuel-WordPress-1.14.0.zip": {
     "sha256": "a1fe6adabaa521e95f8aeb481cd3fa34b4f80ea4461a169f020b7c68347f843e",

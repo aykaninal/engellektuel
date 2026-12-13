@@ -48,6 +48,8 @@ def build(folder, output):
                         data = re.sub(rb'__MEDIA_([0-9a-f]{64})__', lambda match: media[match[1]], data)
                     for key, value in replacements.items():
                         data = data.replace(key.encode(),value.encode())
+                if name == 'Engellektuel-Merkez-1.2.1.zip' and item == 'engellektuel-cloud/package/engellektuel.zip':
+                    data = (output/manifest[client_name]['output']).read_bytes()
                 if name == 'Engellektuel-V9.15.0-Site.zip':
                     data = site_asset(item, data)
                 elif name == 'Engellektuel-WordPress-1.14.0.zip':

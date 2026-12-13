@@ -1,7 +1,7 @@
 <?php
 namespace EngCloud;
 defined('ABSPATH') || exit;
-const CLIENT_VERSION='1.14.0';
+const CLIENT_VERSION='1.14.1';
 function labels(){
     return ['title'=>'Erişilebilirlik menüsü','reset'=>'Seçimleri temizle','increase'=>'Artır','decrease'=>'Azalt','navMore'=>'Daha fazla göster','guideLink'=>'Kullanım kılavuzu','profileTitle'=>'Profil seçimi','tabNavigate'=>'Sayfa gezgini'];
 }

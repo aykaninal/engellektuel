@@ -1,13 +1,13 @@
-ENGELLEKTÜEL | MERKEZ 1.2.1 VE WORDPRESS 1.14.0
+ENGELLEKTÜEL | MERKEZ 1.2.2 VE WORDPRESS 1.14.1
 Pilot kurulum ve geri dönüş
 
 1. MERKEZ
-Önce yedek alın. Engellektuel-Merkez-1.2.1.zip dosyasını yalnızca engellektuel.com üzerindeki WordPress yönetiminde Eklentiler > Yeni eklenti ekle > Eklenti yükle adımından kurup etkinleştirin. Bu paket V9.7.2 ana sayfa eklentisinin yanında çalışacak şekilde tasarlandı. V9 indirme sayfasındaki önceki ZIP dosyalarını değiştirmez. Merkez ZIP dosyasını müşteriye vermeyin.
+Önce yedek alın. Engellektuel-Merkez-1.2.2.zip dosyasını yalnızca engellektuel.com üzerindeki WordPress yönetiminde Eklentiler > Yeni eklenti ekle > Eklenti yükle adımından kurup etkinleştirin. Bu paket V9.7.2 ana sayfa eklentisinin yanında çalışacak şekilde tasarlandı. V9 indirme sayfasındaki önceki ZIP dosyalarını değiştirmez. Merkez ZIP dosyasını müşteriye vermeyin.
 
 Yönetim menüsünde Engellektüel SaaS bölümünü açın. Yeni veritabanı tablosunun adı WordPress ön eki ve eng_cloud_sites birleşimidir. Kamuya açık adres https://engellektuel.com/?eng_cloud_v1=menu JavaScript, https://engellektuel.com/?eng_cloud_v1=mark-tr ise PNG döndürmelidir. HTTPS ve sertifika zorunludur. POST isteklerini yönlendirmeyin. Alan adı yalnız www ile çalışıyorsa müşteri wp-config.php içinde ENGELLEKTUEL_USE_WWW sabitini true yapabilir. Önbellek katmanı eng_cloud_v1 parametresini dikkate almalı, POST yanıtlarını saklamamalı ve JS içeriğini değiştirmemelidir.
 
 2. MÜŞTERİ
-Önce bir HTTPS deneme sitesinde Engellektuel-WordPress-1.14.0.zip dosyasını yükleyin. Önceki 1.12.9 veya beta kurulumunun aynı klasördeki dosyalarını günceller. Eski hesap koduyla bağlı sitelerde önce eski bağlantıyı değerlendirin. Yeni bulut ile eski üyelik bağlantısı aynı anda çalışmaz. Eski merkezi raporlar bu sürüme taşınmaz.
+Önce bir HTTPS deneme sitesinde Engellektuel-WordPress-1.14.1.zip dosyasını yükleyin. Önceki 1.12.9 veya beta kurulumunun aynı klasördeki dosyalarını günceller. Eski hesap koduyla bağlı sitelerde önce eski bağlantıyı değerlendirin. Yeni bulut ile eski üyelik bağlantısı aynı anda çalışmaz. Eski merkezi raporlar bu sürüme taşınmaz.
 
 Engellektuel > Erişilebilirlik > Ücretsiz hizmeti etkinleştir. Kod veya hesap gerekmez. Bağlanmazsanız yerel menü çalışır. Bulut arayüzünde marka kalıcıdır. Yerel tanıtım seçeneği ayrı ve isteğe bağlıdır. Çerez yönetimi yeni kurulumda kapalıdır. Kayıtlı seçimler korunur. Açmak için Çerez yönetimi sekmesinden gizlilik sayfasını seçin, anahtarı açın ve kaydedin. Tercihler müşterinin WordPress veritabanında kalır. Mevcut analiz ve reklam betiklerinin izin beklediğini ayrıca doğrulayın.
 
@@ -25,7 +25,7 @@ Merkez 1.0.0 ve müşteri 1.13.0 ile bağlantı protokolü aynıdır. Önce merk
 Merkezdeki arama adres veya kurulum kimliği içinde arar. Sayaçlar aramaya göre güncellenir. Güncel etiketi son 24 saatte eşitlenen kurulumları belirtir. Bu bilgi anlık erişilebilirlik veya ziyaretçi sayısı ölçümü değildir.
 
 6. GÜNCELLEMELER
-Bu iki paket doğrudan dağıtım içindir. Merkez 1.2.1 ve müşteri 1.14.0 eski sürümlerin üzerine ilk kez elle kurulur. Güncelleme desteği olmayan eski müşterilere otomatik bildirim gitmez.
+Bu iki paket doğrudan dağıtım içindir. Merkez 1.2.2 ve müşteri 1.14.1 eski sürümlerin üzerine ilk kez elle kurulur. Güncelleme desteği olmayan eski müşterilere otomatik bildirim gitmez.
 
 Güncelleme yönetimi ekranı kaldırıldı. Önceden kaydedilmiş menü metinleri ve müşteri sürüm bildirimleri korundu.
 

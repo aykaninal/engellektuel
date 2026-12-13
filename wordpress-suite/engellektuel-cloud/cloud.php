@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Engellektüel Merkezi Hizmet
  * Description: Bağlı sitelerin görünüm profillerini ve hizmet arayüzünü yönetir. Sadece hizmet sunucusuna kurulur.
- * Version: 1.2.1
+ * Version: 1.2.2
  * Requires PHP: 7.4
  * Update URI: false
  */
@@ -107,7 +107,7 @@ add_action('admin_post_eng_cloud_update',function(){
     wp_safe_redirect(add_query_arg('saved',$ok?'1':'0',$return));exit;
 });
 add_action('admin_enqueue_scripts',function($hook){
-    if($hook==='toplevel_page_eng-cloud')wp_enqueue_style('eng-cloud-dashboard',plugins_url('assets/dashboard.css',__FILE__),[],'1.2.1');
+    if($hook==='toplevel_page_eng-cloud')wp_enqueue_style('eng-cloud-dashboard',plugins_url('assets/dashboard.css',__FILE__),[],'1.2.2');
 });
 function screen(){
     global $wpdb;

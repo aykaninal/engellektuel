@@ -1,5 +1,10 @@
 # Engellektüel • Devam notu
 
+## SaaS merkez güncellemesi 1.2.2
+
+Merkezin bildirdiği ve indirdiği müşteri eklentisi 1.14.1 sürümüdür. Paketleme işlemi aynı müşteri ZIP dosyasını siteye ve merkeze ekler. Engellektuel-Merkez-1.2.2.zip hizmeti sunan WordPress sitesine yüklenir. Sonraki eşitlemede 1.14.0 kullanan bağlı kurulum güncelleme bildirimi alır.
+
+
 ## WordPress 9.16.4 · Ana sayfa, üyelik ve kurulum
 
 Ürün tanıtımı gerçek menünün üst kısmını gösterir. Eğitim kartının metni üstten hizalanır. Altı platform ana sayfada ve üye panelinde görünür. Panel, kişiye özel kurulum için mevcut hizmet API’sini kullanır. Manuel platform tercihi site adresine göre bu tarayıcıda saklanır. WordPress indirmeleri 1.14.1 paketini kullanır. Bireysel kayıtta parola tekrarı ve iki alanda göster/gizle düğmeleri eklenmiştir. Dil metinleri at/install-locales.json içindedir.
