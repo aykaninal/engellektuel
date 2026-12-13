@@ -78,7 +78,7 @@ function cards($lang='tr'){
             $summary = $copy[2*$index+1];
         }
         $textLang = $translated ? $lang : ($article ? 'tr' : get_bloginfo('language'));
-        $html .= '<a href="'.esc_url($url).'">'.$cover.'<div class="eng-card-text" dir="auto" lang="'.esc_attr($textLang).'"><h3>'.esc_html($title).'</h3><p>'.esc_html($summary).'</p></div></a>';
+        $html .= '<a href="'.esc_url(locale_url($url,$lang)).'">'.$cover.'<div class="eng-card-text" dir="auto" lang="'.esc_attr($textLang).'"><h3>'.esc_html($title).'</h3><p>'.esc_html($summary).'</p></div></a>';
     }
     return $html.'</div>';
 }
@@ -87,7 +87,7 @@ function story95($slug,$id=0) {
     $title=$id?get_the_title($id):$a[0];
     $body=$id?apply_filters('the_content',get_post_field('post_content',$id)):content95($a);
     $labels=$id?wp_get_post_tags($id,['fields'=>'names']):tags95($slug);
-    $html='<main id="story95" tabindex="-1"><a href="'.esc_url(route96('blog')).'">← Blog</a><article><h1>'.esc_html($title).'</h1>'.cover95($id,$slug).'<div class="post95">'.$body.'</div></article>';
+    $html='<main id="story95" tabindex="-1"><a href="'.esc_url(locale_url(route96('blog'),Footer\lang())).'">← Blog</a><article lang="'.esc_attr(get_bloginfo('language')).'" dir="auto"><h1>'.esc_html($title).'</h1>'.cover95($id,$slug).'<div class="post95">'.$body.'</div></article>';
     if(!$labels && $slug)$labels=tags95($slug);
     if(!empty($labels)&&!is_wp_error($labels)){
         $html.='<div class="labels95"><b>Etiketler</b>';
@@ -106,7 +106,8 @@ function story95($slug,$id=0) {
         } else $html.='<p>Bu yazı yorumlara kapalı.</p>';
         $html.='</div>';
     }
-    $page=file_get_contents(__DIR__.'/blog-shell.html');
+    $lang=Footer\lang();
+    $page=str_replace('<html lang="tr" dir="ltr">','<html lang="'.esc_attr($lang).'" dir="'.(in_array($lang,['ar','fa'],true)?'rtl':'ltr').'">',file_get_contents(__DIR__.'/blog-shell.html'));
     $page=str_replace(['@@TITLE@@','@@DESCRIPTION@@','__ENG_HOME__/'],[esc_html($title),esc_attr(wp_trim_words(wp_strip_all_tags($body),24)),esc_url(home_url('/'))],$page);
     return str_replace('<!--story95-->',$html.'</main>',$page);
 }

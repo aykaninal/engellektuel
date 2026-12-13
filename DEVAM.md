@@ -1,5 +1,12 @@
 # Engellektüel • Devam notu
 
+## 13 Aralık 2026 · WordPress 9.16.1
+
+Tam simülatörün ilk HTML yanıtı, ekran okuyucu etiketleri, filtreler, doğrulama mesajları ve üç senaryo at/sim-locales.json üzerinden seçilen dilde sunulur. Her dil için üç görevin tamamı yerel WordPress üzerinde ziyaretçi olarak denendi. Blog bağlantılarında dil korunur; yazılar ile yönetimden yayımlanan politika metinleri kendi yayın dillerinde kalabilir.
+
+Canlı HTTP uçlarında önceki sürümün Türkçe simülatör hatası doğrulandı. HTTPS gerektiren eğitim ve üyelik hedeflerine bu oturumdan 503 yanıtı alındı. Yeni ZIP yönetimden kurulduktan sonra aynı ziyaretçi yolculuğunu canlıda tekrarlayın.
+
+
 ## 13 Aralık 2026 · WordPress 9.16.0
 
 Onaylanan ana sayfa ve header logosu site paketine işlendi. Önce wordpress-suite/engellektuel-v9 altındaki home.html, home-*.html, at/approved-home.js, at/approved-home.css ve at/common.js dosyalarını okuyun. Blog kartları WordPress yazılarını portal.php üzerinden alır.

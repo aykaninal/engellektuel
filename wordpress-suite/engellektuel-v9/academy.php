@@ -13,8 +13,9 @@ add_action('template_redirect',static function(){
  $base=__DIR__.'/at/';
  $lang=Training\language();
  $labels=Training\labels();
- $title=$route==='egitim'?$labels[$lang][0]:'Erişilebilirlik simülatörü';
- $canonical=esc_url(home_url('/?eng_v9='.$route));
+ $copy = $route === 'simulator' ? json_decode(file_get_contents($base.'sim-locales.json'), true)[$lang] : [];
+ $title = $route === 'egitim' ? $labels[$lang][0] : $copy['title'];
+ $canonical=esc_url(add_query_arg(['eng_v9'=>$route,'dil'=>$lang],home_url('/')));
  $meta='<link rel="canonical" href="'.$canonical.'"><meta property="og:url" content="'.$canonical.'">';
  if(!visible())$meta.='<meta name="robots" content="noindex,nofollow">';
  $page=strtr(file_get_contents($base.($route==='egitim'?'education.html':'app.html')),[
@@ -23,11 +24,16 @@ add_action('template_redirect',static function(){
    '@@RESUME@@'=>!empty($_COOKIE[Training\COOKIE])?'true':'false',
    '__ENG_ASSETS__/'=>esc_url(plugins_url('assets/',__FILE__)),
    '@@MODE@@'=>$route,'@@HOME@@'=>esc_url(home_url('/')),'@@TITLE@@'=>esc_html($title),
-   '@@SIM@@'=>esc_url(home_url('/?eng_v9=simulator')),'@@EDU@@'=>esc_url(home_url('/?eng_v9=egitim&dil='.$lang)),
+   '@@SIM@@'=>esc_url(home_url('/?eng_v9=simulator&dil='.$lang)),'@@EDU@@'=>esc_url(home_url('/?eng_v9=egitim&dil='.$lang)),
    '@@LOGO@@'=>esc_url(plugins_url('assets/55a582bfcc559da05494.png',__FILE__)),
    '<!--eng-meta-->'=>$meta,'@@STYLE@@'=>file_get_contents($base.'app.css'),
    '@@JS@@'=>file_get_contents($base.($route==='egitim'?'course.js':'sim.js'))
  ]);
+ if ($copy) {
+   $strings = ['@@SIM_COPY@@' => wp_json_encode($copy,JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_UNESCAPED_UNICODE)];
+   foreach ($copy as $key => $value) $strings['@@s:'.$key.'@@'] = esc_html($value);
+   $page = strtr($page,$strings);
+ }
  if(!headers_sent()){nocache_headers();header('Content-Type: text/html; charset=UTF-8');}
  if($_SERVER['REQUEST_METHOD']==='GET')echo finish96($page);
  exit;

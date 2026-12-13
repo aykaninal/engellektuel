@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="@@LANG@@" dir="@@DIR@@"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>@@TITLE@@ · Engellektüel</title>
 <!--eng-meta-->
 <style>@@STYLE@@#siteHead .wrap,#footer .wrap{width:min(1320px,94%);margin:auto}
@@ -44,102 +44,99 @@
 #siteHead #language{font-family:inherit;background:white;color:#133769;border:1px solid #748aad;border-radius:8px;padding:8px;max-width:100%}#mainNav [aria-current]{text-decoration:underline}#siteHead #mainNav>a[aria-current="page"]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px;color:#1449bd}
 @media(min-width:1221px){#siteHead #mainNav{gap:clamp(10px,1.1vw,17px);flex-wrap:wrap;justify-content:center}#siteHead #mainNav>a,#siteHead #mainNav summary{font-size:14px}#siteHead .wrap>a{flex:none}#siteHead img{width:clamp(184px,16vw,240px)}}
 </style></head><body>
-<a class="skip" href="#main">İçeriğe geç</a>
-<header id="siteHead"><div class="wrap"><a href="@@HOME@@"><img id="brandLogo" src="__ENG_ASSETS__/4862389aa96c54e353fc.png" alt="Engellektüel"></a>
-<nav id="mainNav"><details><summary id="navServices"></summary><div class="drop"><a data-nav="foot0a" href="@@nav-service-accessibility@@"></a><a data-nav="foot0b" href="@@nav-service-cookies@@"></a><a data-nav="foot0c" href="@@nav-service-both@@"></a></div></details><a href="@@EDU@@" data-t="11"></a><a href="@@SIM@@" data-t="10" aria-current="page"></a>
-<a href="@@nav-blog@@" id="navBlog"></a><a href="?eng_v9=kullanim-kilavuzu" id="navGuide"></a><a href="?eng_v9=iletisim" id="navContact"></a><a href="?eng_v9=demo" class="cta" id="navDemo"></a><a id="login" href="@@nav-login@@"></a><a id="signup" href="@@nav-register@@"></a></nav>
-<select id="language" dir="ltr"><option value="tr">Türkçe</option><option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="ru">Русский</option><option value="az">Azərbaycanca</option><option value="tk">Türkmençe</option><option value="ar">العربية</option><option value="fa">فارسی</option><option value="zh">中文</option><option value="el">Ελληνικά</option><option value="es">Español</option></select><button id="hamb" aria-expanded="false" aria-controls="mainNav" type="button">☰</button></div></header>
+<a class="skip" href="#main">@@s:skip@@</a>
+
 <main class="wrap" tabindex="-1" id="main">
-<noscript>Simülatör ve sınav için tarayıcınızda JavaScript'i etkinleştirin.</noscript>
+<noscript>@@s:noscript@@</noscript>
 <section id="sim">
-<div class="eyebrow">Uygulamalı deneyim</div>
-<h1>Erişilebilirlik simülatörü</h1>
-<p class="lead">Bir görev seçin. Önce kendi başınıza deneyin, sonra erişilebilirlik desteğini açıp farkı görün.</p>
+<div class="eyebrow">@@s:eyebrow@@</div>
+<h1>@@s:title@@</h1>
+<p class="lead">@@s:intro@@</p>
 <div class="workspace">
 <aside class="panel settings">
-<h2>Görünüm</h2><p class="fine" id="fxStatus" role="status">Filtre açık</p><fieldset id="choices"><legend class="sr">Görsel etki seçin</legend></fieldset>
-<div class="rangehead"><label for="strength">Etki düzeyi</label><output id="pct" for="strength"></output></div>
+<h2>@@s:appearance@@</h2><p class="fine" id="fxStatus" role="status">@@s:filterOn@@</p><fieldset id="choices"><legend class="sr">@@s:chooseFx@@</legend></fieldset>
+<div class="rangehead"><label for="strength">@@s:strength@@</label><output id="pct" for="strength"></output></div>
 <input type="range" min="0" max="100" step="5" value="100" id="strength">
-<button class="secondary" id="reset">Tümünü sıfırla</button>
+<button class="secondary" id="reset">@@s:reset@@</button>
 </aside>
 <div class="panel board" id="play">
-<div class="stageTabs"><button id="liveTab" aria-pressed="true" aria-controls="demoStage">Senaryolar</button><button id="compareTab" aria-pressed="false" aria-controls="comparison">Görselleri karşılaştır</button></div>
+<div class="stageTabs"><button id="liveTab" aria-pressed="true" aria-controls="demoStage">@@s:scenes@@</button><button id="compareTab" aria-pressed="false" aria-controls="comparison">@@s:compare@@</button></div>
 <div id="demoStage">
-<div class="stories" id="stories"><button>1 · Vapur bileti</button><button>2 · Üyelik formu</button><button>3 · E-market</button></div>
+<div class="stories" id="stories"><button>1 · @@s:ferry@@</button><button>2 · @@s:join@@</button><button>3 · @@s:market@@</button></div>
 <section class="brief" aria-labelledby="story"><div id="sender"></div><h2 id="story" tabindex="-1"></h2><p id="note"></p><strong id="walk"></strong></section>
-<div class="trialhead"><label id="aid"><input type="checkbox" id="help"><span id="aidName"></span></label><button class="secondary" id="toggleFx" aria-pressed="true">Filtreyi kapat</button></div>
+<div class="trialhead"><label id="aid"><input type="checkbox" id="help"><span id="aidName"></span></label><button class="secondary" id="toggleFx" aria-pressed="true">@@s:off@@</button></div>
 <div id="liveFrame"><div id="ferryScene">
 <div class="ferryTop">
-<strong class="operator"><svg aria-hidden="true" viewBox="0 0 32 32" width="31" height="31"><path fill="#ffb867" d="M15 2v18H2zm3 4 10 14H18Z"/><path d="M2 23h28l-5 6H8Z" fill="white"/></svg> Ada Hattı</strong>
+<strong class="operator"><svg aria-hidden="true" viewBox="0 0 32 32" width="31" height="31"><path fill="#ffb867" d="M15 2v18H2zm3 4 10 14H18Z"/><path d="M2 23h28l-5 6H8Z" fill="white"/></svg> @@s:operator@@</strong>
 <div class="drop">
-<button id="routes" aria-expanded="false" aria-controls="routeList"><span aria-hidden="true">☰</span> Rotalar <span aria-hidden="true">⌄</span></button>
-<div id="routeList" hidden><strong>Varış noktası</strong>
+<button id="routes" aria-expanded="false" aria-controls="routeList"><span aria-hidden="true">☰</span> @@s:routes@@ <span aria-hidden="true">⌄</span></button>
+<div id="routeList" hidden><strong>@@s:destination@@</strong>
 <button data-island="0" aria-pressed="true">Büyükada</button><button data-island="1" aria-pressed="false">Heybeliada</button><button data-island="2" aria-pressed="false">Burgazada</button>
 </div></div></div>
-<div class="ferryCover"><div><small>ADALAR SEFERLERİ</small><h2 id="destination">Kadıköy → Büyükada</h2><span id="duration">Yaklaşık 75 dakika</span></div><div id="view98"></div></div>
+<div class="ferryCover"><div><small>@@s:sailings@@</small><h2 id="destination">Kadıköy → Büyükada</h2><span id="duration">75 @@s:minutes@@</span></div><div id="view98"></div></div>
 <form id="booking" autocomplete="off" novalidate>
-<div class="dayline"><label>Yolculuk günü<select id="travelDay"><option value="">Gün seçin</option><option>Bugün</option><option>Yarın</option><option>Cumartesi</option></select></label>
-<div><span id="countLabel">Yolcu sayısı</span><div class="counter" role="group" aria-labelledby="countLabel">
-<button type="button" id="minus" aria-label="Yolcu azalt" disabled>−</button><output id="count">1</output><button type="button" id="plus" aria-label="Yolcu ekle">+</button></div></div></div>
-<fieldset id="times"><legend>Sefer saati</legend><div id="timeList"></div></fieldset>
+<div class="dayline"><label>@@s:day@@<select id="travelDay"><option value="">@@s:chooseDay@@</option><option>@@s:today@@</option><option>@@s:tomorrow@@</option><option>@@s:saturday@@</option></select></label>
+<div><span id="countLabel">@@s:passengers@@</span><div class="counter" role="group" aria-labelledby="countLabel">
+<button type="button" id="minus" aria-label="@@s:minusGuest@@" disabled>−</button><output id="count">1</output><button type="button" id="plus" aria-label="@@s:plusGuest@@">+</button></div></div></div>
+<fieldset id="times"><legend>@@s:departure@@</legend><div id="timeList"></div></fieldset>
 <p id="warning" role="alert"></p>
-<div class="bookbar"><span id="summary98" role="status">1 yolcu · Sefer seçilmedi</span><button type="submit">Yolculuğu kontrol et →</button></div>
+<div class="bookbar"><span id="summary98" role="status">@@s:noTrip@@</span><button type="submit">@@s:checkTrip@@</button></div>
 </form>
 </div>
 <section id="joinScene" hidden>
-<div class="joinBanner"><span aria-hidden="true">📚</span><div><small>KIYI KÜTÜPHANESİ</small><h2>Üyelik başvurusu</h2></div></div>
+<div class="joinBanner"><span aria-hidden="true">📚</span><div><small>@@s:library@@</small><h2>@@s:application@@</h2></div></div>
 <form id="joinDemo" autocomplete="off" novalidate>
-<div class="joinIntro"><span>Yalnızca örnek bilgileri kullanın.</span><button id="fillDemo" type="button" class="secondary">Örneği doldur</button></div>
+<div class="joinIntro"><span>@@s:useSample@@</span><button id="fillDemo" type="button" class="secondary">@@s:fill@@</button></div>
 <div class="joinGrid">
-<div><label for="demoName">Ad soyad</label><input id="demoName" required placeholder="Deniz Kaya" aria-describedby="nameErr"><span class="errorText" id="nameErr"></span></div>
-<div><label for="demoEmail">E-posta</label><input type="email" id="demoEmail" required placeholder="deniz@example.com" aria-describedby="mailErr"><span class="errorText" id="mailErr"></span></div>
+<div><label for="demoName">@@s:name@@</label><input id="demoName" required placeholder="Deniz Kaya" aria-describedby="nameErr"><span class="errorText" id="nameErr"></span></div>
+<div><label for="demoEmail">@@s:email@@</label><input type="email" id="demoEmail" required placeholder="deniz@example.com" aria-describedby="mailErr"><span class="errorText" id="mailErr"></span></div>
 </div>
-<fieldset id="formats"><legend>İlk ödünç alacağım içerik</legend>
-<label><input type="radio" name="kind" value="print" aria-describedby="kindErr"> Basılı kitap</label>
-<label><input type="radio" name="kind" value="audio" aria-describedby="kindErr"> Sesli kitap</label>
-<label><input type="radio" name="kind" value="digital" aria-describedby="kindErr"> E-kitap</label>
+<fieldset id="formats"><legend>@@s:format@@</legend>
+<label><input type="radio" name="kind" value="print" aria-describedby="kindErr"> @@s:print@@</label>
+<label><input type="radio" name="kind" value="audio" aria-describedby="kindErr"> @@s:audio@@</label>
+<label><input type="radio" name="kind" value="digital" aria-describedby="kindErr"> @@s:ebook@@</label>
 <span class="errorText" id="kindErr"></span></fieldset>
 <div id="joinError" role="alert"></div>
-<button type="submit">Üyeliği tamamla →</button>
+<button type="submit">@@s:submitForm@@</button>
 </form></section>
 <section id="shopScene" hidden>
-<div class="shopBanner"><h2>🌿 Mahalle Market</h2><button id="goCart">Sepetim (0)</button></div>
+<div class="shopBanner"><h2>🌿 @@s:shop@@</h2><button id="goCart">@@s:basket@@ (0)</button></div>
 <div class="marketInside">
 <div id="items"></div>
-<h3 tabindex="-1" id="bagTitle">Sepetim</h3>
+<h3 tabindex="-1" id="bagTitle">@@s:basket@@</h3>
 <div id="cartRows"></div>
-<div id="sumBox"><strong>Toplam</strong><strong id="total">0 TL</strong></div>
+<div id="sumBox"><strong>@@s:total@@</strong><strong id="total">0 TL</strong></div>
 <div id="shopNotice" role="status"></div>
-<button id="checkout">Alışverişi tamamla →</button>
+<button id="checkout">@@s:checkout@@</button>
 </div></section>
 </div><div id="ticket" hidden>
-<div class="success"><span aria-hidden="true">✓</span> Görev tamamlandı</div><h3 tabindex="-1" id="ticketHeading">Örnek biletiniz hazır</h3>
+<div class="success"><span aria-hidden="true">✓</span> @@s:success@@</div><h3 tabindex="-1" id="ticketHeading">@@s:success@@</h3>
 <p id="ticketText"></p><p id="lesson"></p>
-<div class="actions"><button id="editTrip" class="secondary">Seçimleri değiştir</button><button id="newTrip">Sonraki görev →</button></div>
+<div class="actions"><button id="editTrip" class="secondary">@@s:edit@@</button><button id="newTrip">@@s:next@@</button></div>
 </div>
-<p class="note98">Alıştırma ekranı · Gerçek üyelik, rezervasyon veya sipariş oluşturulmaz.</p>
+<p class="note98">@@s:disclaimer@@</p>
 </div>
 <div id="comparison" hidden>
-<div class="toolbar"><h2 id="sampleTitle">Örnek etkinlik sayfası</h2>
-<div class="upload"><button class="secondary" id="pick">↑ Ekran görüntüsü seç</button>
+<div class="toolbar"><h2 id="sampleTitle">@@s:sample@@</h2>
+<div class="upload"><button class="secondary" id="pick">@@s:upload@@</button>
 <input type="file" id="file" hidden accept="image/png,image/jpeg,image/webp">
-<button id="remove" class="plain" hidden>Görseli kaldır</button></div></div>
+<button id="remove" class="plain" hidden>@@s:removeImage@@</button></div></div>
 <div id="fileMessage" role="status"></div>
 <div class="pair">
-<figure><figcaption>Orijinal</figcaption><div class="frame" id="original"></div></figure>
-<figure><figcaption id="filteredLabel">Simülasyon</figcaption><div class="frame"><div id="filtered" aria-hidden="true"></div></div></figure>
+<figure><figcaption>@@s:original@@</figcaption><div class="frame" id="original"></div></figure>
+<figure><figcaption id="filteredLabel">@@s:simulation@@</figcaption><div class="frame"><div id="filtered" aria-hidden="true"></div></div></figure>
 </div>
 </div>
-<label id="better"><input type="checkbox" id="fix"> Saatlerin yanında “Müsait” ve “Dolu” yazsın</label>
+<label id="better"><input type="checkbox" id="fix"> @@s:showLabels@@</label>
 <div id="tip" class="tip" role="status"></div>
 </div></div>
-<div class="after"><p>Filtreler görsel etkileri yaklaşık olarak gösterir. Bir kişinin görme deneyimini birebir yansıtmaz. PNG, JPEG veya WebP seçebilirsiniz (en fazla 8 MB ve 16 megapiksel). Görüntü yalnızca tarayıcınızda işlenir.</p><a href="@@EDU@@">Eğitime geç →</a></div>
+<div class="after"><p>@@s:imageNote@@</p><a href="@@EDU@@">@@s:course@@</a></div>
 </section>
 </main>
-<footer id="footer"><div class="wrap"><div class="footgrid"><div class="footbrand"><img id="footerLogo" src="__ENG_ASSETS__/570a79cfac3dca80721e.png" alt="Engellektüel"><div class="footer-social" id="footerSocial" role="group" aria-label="Sosyal medya hesapları"><a href="https://tr.linkedin.com/in/__CONTACT_HANDLE__" data-social="linkedin" aria-label="LinkedIn'de takip edin" title="LinkedIn'de takip edin" rel="me noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.5 10.5v6m4-6v6m0-3c0-3.7 5-4.2 5-.2v3.2"/><circle cx="7.5" cy="7.3" r=".6" fill="currentColor"/></svg></a><a href="https://www.instagram.com/__CONTACT_HANDLE__/" data-social="instagram" aria-label="Instagram'da takip edin" title="Instagram'da takip edin" rel="me noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".7" fill="currentColor"/></svg></a><a href="https://www.youtube.com/@__CONTACT_HANDLE__" data-social="youtube" aria-label="YouTube'da takip edin" title="YouTube'da takip edin" rel="me noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg></a><a href="https://x.com/__CONTACT_HANDLE__" data-social="x" aria-label="X'te takip edin" title="X'te takip edin" rel="me noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 12.5 16H20L7.5 4H4Zm0 16L18.5 4"/></svg></a></div><a id="waContact" href="https://wa.me/__CONTACT_NUMBER__?text=Size%20engellektuel.com%E2%80%99dan%20yaz%C4%B1yorum." target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true" fill="currentColor"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M4 17.2a9.6 9.6 0 1 1 3.2 3L2 21.7Z"/><path d="M8 6.7c-.5 0-1.6 1.1-1.6 2.5 0 2.4 3.9 7.7 8.6 8.2 1.5.2 2.9-1 3-2.2 0-.4 0-.6-.4-.8l-2.4-1.1c-.4-.2-.6-.1-.8.2l-.9 1c-.2.3-.4.3-.8.1a8 8 0 0 1-3.5-3.3c-.2-.3-.1-.5.1-.7l.8-1c.1-.2.1-.4 0-.7l-.9-2c-.2-.4-.6-.3-1.2-.2Z"/></svg><span id="waText">WhatsApp ile iletişim</span></a></div><div class="footcol"><h3 id="footGroup0"></h3><a data-route96="service-accessibility" href="@@nav-service-accessibility@@" id="foot0a"></a><a data-route96="service-cookies" href="@@nav-service-cookies@@" id="foot0b"></a><a data-route96="service-both" href="@@nav-service-both@@" id="foot0c"></a></div><div class="footcol"><h3 id="footGroup1"></h3><a href="@@EDU@@" data-t="11"></a><a href="@@SIM@@" data-t="10"></a><a href="?eng_v9=demo" id="foot1a"></a><a data-route96="install" href="@@nav-install@@" id="foot1b"></a><a href="?eng_v9=kullanim-kilavuzu" target="_blank" rel="noopener noreferrer" id="foot1c"></a><a data-route96="blog" href="@@nav-blog@@" id="foot1d"></a></div><div class="footcol"><h3 id="footGroup2"></h3><a data-route96="about" href="@@nav-about@@" id="foot2a"></a><a href="?eng_v9=iletisim" id="foot2b"></a><a data-route96="privacy" href="@@nav-privacy@@" id="foot2c"></a><a data-route96="cookies" href="@@nav-cookies@@" id="foot2d"></a></div></div><div class="copyright"><span id="copyright"></span><span id="policy"></span></div></div></footer>
+
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="vision" color-interpolation-filters="sRGB"><feColorMatrix id="matrix" type="matrix"/></filter></defs></svg>
 <template id="scene"><div class="scene">
-<svg viewBox="0 0 360 163" role="img" aria-label="Denizde iki yelkenli, kıyıda çam ağaçları ve dağlar">
+<svg viewBox="0 0 360 163" role="img" aria-label="@@s:imageAlt@@">
 <rect width="360" height="163" fill="#ffcf8e"/><circle cx="245" cy="58" r="38" fill="#fff5c7"/>
 <path fill="#eb8062" d="M0 70L49 28 85 54 112 34 190 88 235 66 267 79 309 49 360 75V120H0"/>
 <path fill="#bf4f54" d="M0 63L65 79 120 61 161 91 238 97 305 70 360 42V115H0"/>
@@ -152,10 +149,11 @@
 <path fill="#fffcef" d="M152 58L115 122H152ZM157 74L178 122H157ZM277 90L262 118H277ZM280 101L290 118H280Z"/>
 <path fill="none" stroke="#593e51" stroke-width="2" stroke-linecap="round" d="M75 24l6 4 6-4m104 19l5 3 5-4m3-15l7 5 8-6"/>
 </svg>
-<div class="event"><small>HAFTA SONU ROTASI</small><h3>Adalar’da bir gün</h3><p>Vapur turu · 2 saat</p><div class="slots">
-<div><i></i>10.00 <b class="state">Müsait</b></div>
-<div><i></i>13.00 <b class="state">Dolu</b></div>
-<div><i></i>16.00 <b class="state">Müsait</b></div>
+<div class="event"><small>@@s:weekend@@</small><h3>@@s:islandDay@@</h3><p>@@s:tour@@</p><div class="slots">
+<div><i></i>10.00 <b class="state">@@s:available@@</b></div>
+<div><i></i>13.00 <b class="state">@@s:full@@</b></div>
+<div><i></i>16.00 <b class="state">@@s:available@@</b></div>
 </div></div></div></template>
-<script>const initial='@@MODE@@';@@JS@@</script>
+<script>const simCopy=@@SIM_COPY@@;
+@@JS@@</script>
 </body></html>

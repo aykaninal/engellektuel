@@ -1,0 +1,326 @@
+{
+  "tr": {
+    "blog": [
+      "Blog",
+      "Blogdan son yazılar"
+    ],
+    "install": [
+      "Sitene ekle",
+      "Hizmetinizi seçin, kurulum kodunu alın ve sitenizde etkinleştirin."
+    ],
+    "more": "Kullanım kılavuzu",
+    "contact": "İletişim",
+    "service-accessibility": [
+      "Erişilebilirlik menüsü",
+      "Ziyaretçileriniz yazıyı büyütebilir, kontrastı ayarlayabilir ve sayfada daha rahat gezinebilir."
+    ],
+    "service-cookies": [
+      "Çerez yönetimi",
+      "Ziyaretçileriniz çerezleri kabul edebilir, reddedebilir veya kategoriye göre seçebilir."
+    ],
+    "service-both": [
+      "Erişilebilirlik + Çerez yönetimi",
+      "Sitenizde hem erişilebilirlik menüsünü hem çerez tercih panelini kullanın."
+    ],
+    "previous": "Önceki sayfa",
+    "next": "Sonraki sayfa",
+    "empty": "Bu sayfada yazı yok."
+  },
+  "en": {
+    "blog": [
+      "Blog",
+      "Latest from the blog"
+    ],
+    "install": [
+      "Add to your site",
+      "Choose a service, get the setup code and enable it on your site."
+    ],
+    "more": "User guide",
+    "contact": "Contact",
+    "service-accessibility": [
+      "Accessibility menu",
+      "Visitors can enlarge text, adjust contrast and move around the page more comfortably."
+    ],
+    "service-cookies": [
+      "Cookie management",
+      "Visitors can accept, reject or choose cookies by category."
+    ],
+    "service-both": [
+      "Accessibility + Cookie management",
+      "Use both the accessibility menu and cookie preference panel on your site."
+    ],
+    "previous": "Previous page",
+    "next": "Next page",
+    "empty": "No posts on this page."
+  },
+  "de": {
+    "blog": [
+      "Blog",
+      "Neuigkeiten im Blog"
+    ],
+    "install": [
+      "Auf Ihrer Website einbinden",
+      "Dienst wählen, Installationscode abrufen und auf Ihrer Website aktivieren."
+    ],
+    "more": "Benutzerhandbuch",
+    "contact": "Kontakt",
+    "service-accessibility": [
+      "Menü für Barrierefreiheit",
+      "Besucher können Text vergrößern, den Kontrast anpassen und leichter navigieren."
+    ],
+    "service-cookies": [
+      "Cookie-Verwaltung",
+      "Besucher können Cookies akzeptieren, ablehnen oder nach Kategorien auswählen."
+    ],
+    "service-both": [
+      "Barrierefreiheit + Cookie-Verwaltung",
+      "Nutzen Sie das Menü für Barrierefreiheit und das Cookie-Präferenzfenster gemeinsam."
+    ],
+    "previous": "Vorherige Seite",
+    "next": "Nächste Seite",
+    "empty": "Auf dieser Seite gibt es keine Beiträge."
+  },
+  "fr": {
+    "blog": [
+      "Blog",
+      "Les dernières nouvelles du blog"
+    ],
+    "install": [
+      "Ajouter à votre site",
+      "Choisissez votre service, récupérez le code et activez-le sur votre site."
+    ],
+    "more": "Guide d’utilisation",
+    "contact": "Contact",
+    "service-accessibility": [
+      "Menu d’accessibilité",
+      "Vos visiteurs peuvent agrandir le texte, régler le contraste et naviguer plus facilement."
+    ],
+    "service-cookies": [
+      "Gestion des cookies",
+      "Vos visiteurs peuvent accepter, refuser ou choisir les cookies par catégorie."
+    ],
+    "service-both": [
+      "Accessibilité + gestion des cookies",
+      "Utilisez ensemble le menu d’accessibilité et le panneau de préférences cookies."
+    ],
+    "previous": "Page précédente",
+    "next": "Page suivante",
+    "empty": "Aucun article sur cette page."
+  },
+  "ru": {
+    "blog": [
+      "Блог",
+      "Последние записи блога"
+    ],
+    "install": [
+      "Добавить на сайт",
+      "Выберите услугу, получите код установки и включите её на сайте."
+    ],
+    "more": "Руководство",
+    "contact": "Контакты",
+    "service-accessibility": [
+      "Меню доступности",
+      "Посетители смогут увеличить текст, настроить контраст и удобнее перемещаться по странице."
+    ],
+    "service-cookies": [
+      "Управление cookie",
+      "Посетители смогут принять, отклонить или выбрать cookie по категориям."
+    ],
+    "service-both": [
+      "Доступность + управление cookie",
+      "Используйте меню доступности и панель настроек cookie вместе."
+    ],
+    "previous": "Предыдущая страница",
+    "next": "Следующая страница",
+    "empty": "На этой странице нет записей."
+  },
+  "az": {
+    "blog": [
+      "Bloq",
+      "Bloqdan son yazılar"
+    ],
+    "install": [
+      "Saytınıza əlavə edin",
+      "Xidmətinizi seçin, quraşdırma kodunu alın və saytınızda aktivləşdirin."
+    ],
+    "more": "İstifadəçi bələdçisi",
+    "contact": "Əlaqə",
+    "service-accessibility": [
+      "Əlçatanlıq menyusu",
+      "Ziyarətçilər mətni böyüdə, kontrastı tənzimləyə və səhifədə daha rahat hərəkət edə bilərlər."
+    ],
+    "service-cookies": [
+      "Kuki idarəetməsi",
+      "Ziyarətçilər kukiləri qəbul edə, rədd edə və ya kateqoriyalara görə seçə bilərlər."
+    ],
+    "service-both": [
+      "Əlçatanlıq + Kuki idarəetməsi",
+      "Saytınızda həm əlçatanlıq menyusundan, həm də kuki seçim panelindən istifadə edin."
+    ],
+    "previous": "Əvvəlki səhifə",
+    "next": "Növbəti səhifə",
+    "empty": "Bu səhifədə yazı yoxdur."
+  },
+  "tk": {
+    "blog": [
+      "Blog",
+      "Blogdaky soňky ýazgylar"
+    ],
+    "install": [
+      "Saýtyňyza goşuň",
+      "Hyzmaty saýlaň, gurnama koduny alyň we saýtyňyzda işlediň."
+    ],
+    "more": "Ulanyjy gollanmasy",
+    "contact": "Habarlaşmak",
+    "service-accessibility": [
+      "Elýeterlilik menýusy",
+      "Myhmanlar teksti ulaldyp, kontrasty sazlap we sahypada aňsat gezip biler."
+    ],
+    "service-cookies": [
+      "Cookie dolandyryşy",
+      "Myhmanlar cookie-leri kabul edip, ret edip ýa-da kategoriýa boýunça saýlap biler."
+    ],
+    "service-both": [
+      "Elýeterlilik + Cookie dolandyryşy",
+      "Saýtyňyzda elýeterlilik menýusyny we cookie saýlaw panelini bile ulanyň."
+    ],
+    "previous": "Öňki sahypa",
+    "next": "Indiki sahypa",
+    "empty": "Bu sahypada ýazgy ýok."
+  },
+  "ar": {
+    "blog": [
+      "المدونة",
+      "أحدث مقالات المدونة"
+    ],
+    "install": [
+      "أضفه إلى موقعك",
+      "اختر الخدمة واحصل على رمز الإعداد ثم فعّله على موقعك."
+    ],
+    "more": "دليل الاستخدام",
+    "contact": "اتصل بنا",
+    "service-accessibility": [
+      "قائمة إمكانية الوصول",
+      "يمكن للزوار تكبير النص وضبط التباين والتنقل في الصفحة بسهولة أكبر."
+    ],
+    "service-cookies": [
+      "إدارة ملفات تعريف الارتباط",
+      "يمكن للزوار القبول أو الرفض أو الاختيار حسب الفئة."
+    ],
+    "service-both": [
+      "إمكانية الوصول + إدارة ملفات تعريف الارتباط",
+      "استخدم قائمة إمكانية الوصول ولوحة تفضيلات ملفات تعريف الارتباط معًا."
+    ],
+    "previous": "الصفحة السابقة",
+    "next": "الصفحة التالية",
+    "empty": "لا توجد مقالات في هذه الصفحة."
+  },
+  "fa": {
+    "blog": [
+      "وبلاگ",
+      "تازه‌های وبلاگ"
+    ],
+    "install": [
+      "افزودن به سایت",
+      "خدمت را انتخاب کنید، کد راه‌اندازی را بگیرید و در سایت فعال کنید."
+    ],
+    "more": "راهنمای استفاده",
+    "contact": "تماس",
+    "service-accessibility": [
+      "منوی دسترس‌پذیری",
+      "بازدیدکنندگان می‌توانند متن را بزرگ کنند، کنتراست را تنظیم کنند و راحت‌تر در صفحه حرکت کنند."
+    ],
+    "service-cookies": [
+      "مدیریت کوکی",
+      "بازدیدکنندگان می‌توانند کوکی‌ها را بپذیرند، رد کنند یا بر اساس دسته انتخاب کنند."
+    ],
+    "service-both": [
+      "دسترس‌پذیری + مدیریت کوکی",
+      "منوی دسترس‌پذیری و پنل انتخاب کوکی را با هم در سایت خود به‌کار ببرید."
+    ],
+    "previous": "صفحهٔ قبل",
+    "next": "صفحهٔ بعد",
+    "empty": "در این صفحه نوشته‌ای نیست."
+  },
+  "zh": {
+    "blog": [
+      "博客",
+      "博客最新文章"
+    ],
+    "install": [
+      "添加到网站",
+      "选择服务、获取安装代码，然后在网站上启用。"
+    ],
+    "more": "使用指南",
+    "contact": "联系",
+    "service-accessibility": [
+      "无障碍菜单",
+      "访客可以放大文字、调整对比度，并更轻松地浏览页面。"
+    ],
+    "service-cookies": [
+      "Cookie 管理",
+      "访客可以接受、拒绝 Cookie，或按类别进行选择。"
+    ],
+    "service-both": [
+      "无障碍 + Cookie 管理",
+      "在网站上同时使用无障碍菜单和 Cookie 偏好设置面板。"
+    ],
+    "previous": "上一页",
+    "next": "下一页",
+    "empty": "本页暂无文章。"
+  },
+  "el": {
+    "blog": [
+      "Ιστολόγιο",
+      "Πρόσφατα άρθρα ιστολογίου"
+    ],
+    "install": [
+      "Προσθήκη στον ιστότοπό σας",
+      "Επιλέξτε υπηρεσία, λάβετε τον κώδικα εγκατάστασης και ενεργοποιήστε τον στον ιστότοπό σας."
+    ],
+    "more": "Οδηγός χρήσης",
+    "contact": "Επικοινωνία",
+    "service-accessibility": [
+      "Μενού προσβασιμότητας",
+      "Οι επισκέπτες μπορούν να μεγαλώσουν το κείμενο, να ρυθμίσουν την αντίθεση και να περιηγηθούν ευκολότερα."
+    ],
+    "service-cookies": [
+      "Διαχείριση cookies",
+      "Οι επισκέπτες μπορούν να αποδεχτούν, να απορρίψουν ή να επιλέξουν cookies ανά κατηγορία."
+    ],
+    "service-both": [
+      "Προσβασιμότητα + διαχείριση cookies",
+      "Χρησιμοποιήστε μαζί το μενού προσβασιμότητας και τον πίνακα προτιμήσεων cookies."
+    ],
+    "previous": "Προηγούμενη σελίδα",
+    "next": "Επόμενη σελίδα",
+    "empty": "Δεν υπάρχουν άρθρα σε αυτή τη σελίδα."
+  },
+  "es": {
+    "blog": [
+      "Blog",
+      "Últimos artículos"
+    ],
+    "install": [
+      "Instalación",
+      "Elige un servicio, copia el código y actívalo en tu sitio."
+    ],
+    "more": "Guía de uso",
+    "contact": "Contacto",
+    "service-accessibility": [
+      "Menú de accesibilidad",
+      "Amplía el texto, ajusta el contraste y facilita la navegación."
+    ],
+    "service-cookies": [
+      "Gestión de cookies",
+      "Permite aceptar, rechazar o elegir cookies por categoría."
+    ],
+    "service-both": [
+      "Accesibilidad y cookies",
+      "Combina el menú de accesibilidad con el panel de preferencias."
+    ],
+    "previous": "Página anterior",
+    "next": "Página siguiente",
+    "empty": "No hay entradas en esta página."
+  }
+}
