@@ -1,6 +1,7 @@
 """Build the WordPress.org candidate from the direct-distribution client ZIP."""
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
+import re
 import sys
 
 
@@ -26,7 +27,17 @@ def build(source, destination):
                 data = data.replace(old.encode(), (Path(__file__).with_name('sync-menu.inc').read_text().rstrip()).encode())
             if name == root + 'readme.txt':
                 data = Path(__file__).with_name('readme.txt').read_bytes()
-            result.writestr(name, data)
+            if not name.startswith(root):
+                raise ValueError('Unexpected package path: ' + name)
+            if name.endswith('.php'):
+                data = data.replace(b' * Text Domain: erisim-dugmesi', b' * Text Domain: engellektuel')
+                # The text domain and the legacy admin page/script handles are independent.
+                data = re.sub(
+                    rb"(esc_html__\(\s*'[^']*',\s*)'erisim-dugmesi'(\s*\))",
+                    rb"\1'engellektuel'\2",
+                    data,
+                )
+            result.writestr('engellektuel/' + name[len(root):], data)
 
 
 if __name__ == '__main__':
