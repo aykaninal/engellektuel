@@ -1,5 +1,9 @@
 # Engellektüel • Devam notu
 
+## Ortak menü ve WordPress 1.14.1
+
+Bağımsız WordPress istemcisi 1.14.1 sürümünde profil açıklamalarını içerir. HTML, Wix, Magento, Shopify ve XenForo kurulum kodu aynı menu.js yükleyicisini çağırır. Ortak dağıtım ZIP dosyasındaki menu-v1.js ve menu-v2.js alan adının kök dizinine yerleştirilir. Mevcut menu.js yükleyicisi üyelik ve çerez seçeneklerini yönetmeye devam eder.
+
 ## WordPress 9.16.3 · Profil açıklamaları
 
 Ana sayfa, ürün sayfası ve site paketinden dağıtılan yerel WordPress menüsü on profil kartında bağımsız bir soru işareti gösterir. Açıklama seçilen dilde açılır ve profil durumunu korur. Paketleme işlemi paylaşılan araç ile her iki müşteri ZIP kopyasına aynı düzeltmeyi uygular. İndirme adresleri korunur.

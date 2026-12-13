@@ -1,5 +1,6 @@
 """Rebuild the WordPress packages from reviewed sources and owner-held assets."""
 from profile_help import site_asset
+from menu_release import client_file, public_menu_archive
 
 import hashlib
 import json
@@ -46,6 +47,8 @@ def build(folder, output):
                         data = data.replace(key.encode(),value.encode())
                 if name == 'Engellektuel-V9.15.0-Site.zip':
                     data = site_asset(item, data)
+                elif name == 'Engellektuel-WordPress-1.14.0.zip':
+                    data = client_file(item, data)
                 new.writestr(item,data)
             for item in spec.get('add_files', []):
                 new.write(ROOT/item, item)
@@ -53,5 +56,8 @@ def build(folder, output):
             if result.testzip():
                 raise ValueError(name)
             print(name, len(result.namelist()))
+        if name == 'Engellektuel-V9.15.0-Site.zip':
+            public_menu_archive(dest, output)
+
 if __name__ == '__main__':
     build(Path(sys.argv[1]),Path(sys.argv[2]))
