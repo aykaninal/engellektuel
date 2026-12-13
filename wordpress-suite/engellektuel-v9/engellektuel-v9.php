@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Engellektüel V9 – Ana sayfa ve erişilebilirlik demosu
  * Description: Etkinleştirildiğinde ana sayfada V9 tanıtımını gösterir. Üyelik ve blog ayrı sayfalarda açılır. Tarama Engellektüel hizmetinde açılır. Kapatıldığında önceki görünüm geri gelir.
- * Version: 9.15.0
+ * Version: 9.16.0
  * Requires PHP: 7.4
  * Update URI: false
  */
@@ -33,7 +33,10 @@ add_action( 'template_redirect', static function () {
         return;
     }
     $demo = isset( $_GET['eng_v9'] ) && 'demo' === $_GET['eng_v9'];
-    $source = __DIR__ . ( $demo ? '/demo.html' : '/home.html' );
+    $home_lang = $_GET['dil'] ?? 'tr';
+    if (!in_array($home_lang, ['tr','en','ru','de','fr','es','az','tk','el','ar','fa','zh'], true)) $home_lang = 'tr';
+    $home_file = $home_lang === 'tr' ? '/home.html' : '/home-' . $home_lang . '.html';
+    $source = __DIR__ . ($demo ? '/demo.html' : $home_file);
     $contact = isset($_GET['eng_v9']) && $_GET['eng_v9'] === 'iletisim';
     if ( $contact || (isset( $_GET['eng_v9'] ) && 'kullanim-kilavuzu' === $_GET['eng_v9']) ) {
         $lang = $_GET['dil'] ?? 'tr';
@@ -72,8 +75,8 @@ add_action( 'template_redirect', static function () {
         $canonical = home_url('/?eng_v9='.($contact?'iletisim':'kullanim-kilavuzu').'&dil='.$lang);
         /* Guide metadata is included in the shared header. */
     } elseif (!$demo) {
-        $html = str_replace('<!--eng-posts-->', EngV94\cards(), $html);
-        $html = EngV94\guest97($html);
+        $html = str_replace('<!--eng-posts-->', EngV94\cards($home_lang), $html);
+        if ($home_lang !== 'tr') $canonical = add_query_arg('dil', $home_lang, $canonical);
     }
     $meta = '<link rel="canonical" href="'.esc_url($canonical).'"><meta property="og:url" content="'.esc_url($canonical).'">';
     if (!EngV94\visible()) $meta .= '<meta name="robots" content="noindex,nofollow">';

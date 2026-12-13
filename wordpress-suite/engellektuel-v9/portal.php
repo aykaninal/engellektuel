@@ -53,20 +53,33 @@ function cover95($id,$slug,$n=0) {
 function recent95() {
     return get_posts(['numberposts'=>3,'post_status'=>'publish','post_type'=>'post','has_password'=>false,'suppress_filters'=>false,'orderby'=>['date'=>'DESC','ID'=>'ASC']]);
 }
-function cards(){
+function cards($lang='tr'){
     $items=[];$ids=(array)get_option('eng95_ids',[]);
     foreach(recent95() as $post){
         if($post->post_status!=='publish'||$post->post_password!==''||!get_permalink($post)) continue;
         $slug=array_search($post->ID,$ids,true);
-        $items[]=[get_permalink($post),get_the_title($post),wp_trim_words(wp_strip_all_tags(strip_shortcodes($post->post_excerpt ?: $post->post_content)),24),cover95($post->ID,$slug,count($items))];
+        $items[]=[get_permalink($post),get_the_title($post),wp_trim_words(wp_strip_all_tags(strip_shortcodes($post->post_excerpt ?: $post->post_content)),24),cover95($post->ID,$slug,count($items)),$slug];
     }
     foreach(articles() as $slug=>$a){
         if(count($items)>=3) break;
         if(isset($ids[$slug])) continue;
-        $items[]=[home_url('/?eng_v9='.$slug),$a[0],$a[1],cover95(0,$slug)];
+        $items[]=[home_url('/?eng_v9='.$slug),$a[0],$a[1],cover95(0,$slug),$slug];
     }
-    $html='<div class="v94posts" lang="tr" dir="ltr">';
-    foreach($items as $i) $html.='<a href="'.esc_url($i[0]).'">'.$i[3].'<div class="eng-card-text"><h3>'.esc_html($i[1]).'</h3><p>'.esc_html($i[2]).'</p></div></a>';
+    $source = articles();
+    $translations = $lang === 'tr' ? [] : json_decode(file_get_contents(__DIR__.'/at/home-blog.json'), true);
+    $copy = $translations[$lang] ?? [];
+    $html = '<div class="v94posts">';
+    foreach ($items as [$url,$title,$summary,$cover,$slug]) {
+        $article = $source[$slug] ?? null;
+        $index = array_search($slug, array_keys($source), true);
+        $translated = $article && $copy && $index !== false && $title === $article[0] && $summary === $article[1];
+        if ($translated) {
+            $title = $copy[2*$index];
+            $summary = $copy[2*$index+1];
+        }
+        $textLang = $translated ? $lang : ($article ? 'tr' : get_bloginfo('language'));
+        $html .= '<a href="'.esc_url($url).'">'.$cover.'<div class="eng-card-text" dir="auto" lang="'.esc_attr($textLang).'"><h3>'.esc_html($title).'</h3><p>'.esc_html($summary).'</p></div></a>';
+    }
     return $html.'</div>';
 }
 function story95($slug,$id=0) {

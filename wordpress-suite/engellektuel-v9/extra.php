@@ -34,7 +34,7 @@ function site_navigation($html){
  foreach(array_merge(['blog'],array_keys(routes96())) as $k)$urls[$k]=route96($k);
  foreach(['login','register'] as $k)$urls[$k]=add_query_arg(['engellektuel_account'=>'1','account'=>$k],home_url('/','https'));
  $html=str_replace('</head>','<link rel="stylesheet" href="'.esc_url(plugins_url('at/skip.css?v=9150',__FILE__)).'"></head>',$html);
- $tag='<script defer id="eng-shared-nav" data-footer="'.esc_attr(wp_json_encode(Footer\public_config(),JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT)).'" src="'.esc_url(plugins_url('at/common.js?v=9150',__FILE__)).'" data-assets="'.esc_url(plugins_url('assets/',__FILE__)).'" data-routes="'.esc_attr(wp_json_encode($urls)).'"></script>';
+ $tag='<script defer id="eng-shared-nav" data-footer="'.esc_attr(wp_json_encode(Footer\public_config(),JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT)).'" src="'.esc_url(plugins_url('at/common.js?v=9151',__FILE__)).'" data-assets="'.esc_url(plugins_url('assets/',__FILE__)).'" data-routes="'.esc_attr(wp_json_encode($urls)).'"></script>';
  return str_replace('</body>',$tag.'</body>',$html);
 }
 function finish96($html){

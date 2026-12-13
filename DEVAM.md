@@ -1,5 +1,14 @@
 # Engellektüel • Devam notu
 
+## 13 Aralık 2026 · WordPress 9.16.0
+
+Onaylanan ana sayfa ve header logosu site paketine işlendi. Önce wordpress-suite/engellektuel-v9 altındaki home.html, home-*.html, at/approved-home.js, at/approved-home.css ve at/common.js dosyalarını okuyun. Blog kartları WordPress yazılarını portal.php üzerinden alır.
+
+Ana sayfa 12 dilde çalışır. Logo sloganı Türkçe, İngilizce, Rusça, Almanca ve Çince arasında iki saniyede bir döner. Hareketi azaltma tercihinde sabit görsel yüklenir. Masaüstü ve mobil tarayıcıda dil seçimi, sağdan sola düzen, örnek senaryolar, menü, indirme ve tarama yönlendirmeleri denendi. Canlı WordPress kurulumu ayrıca doğrulanmalıdır.
+
+Mevcut üç kaynak arşiviyle aşağıdaki paketleme komutu çalıştırıldığında site için Engellektuel-V9.16.0-WordPress.zip üretilir. Çıktıdaki ana sayfa, önceki sürümün sabit ana sayfasının yerini alır. Merkez ve müşteri paketlerinin sürümleri aynıdır.
+
+
 13 Aralık 2026 • feat/engellektuel-site-915 • main tabanı 7262ec9
 
 Önce AGENTS.md, bu dosya, PROJECT_STATUS.md ve en son açık PR ile commit geçmişini karşılaştırın. Bu dalın main ile birleştiğini veya canlıya yüklendiğini varsaymayın. Yeni bir sürüm varsa onu esas alın. Mevcut özellikleri yeniden yazmayın.
@@ -12,7 +21,7 @@
 - Sayfalar menüsünde Engellektüel İletişim ile Alt Bilgi ve Sayfalar düzenleyicileri vardır. Sosyal simgeler, alt bağlantılar ve dil metinleri düzenlenebilir. Hakkımda ve iki politika için Türkçe kaynak bulunur. Diğer çeviriler ve politika yayını ayrıca kontrol edilmelidir. Yönetici notlarını yayımlamayın.
 - wordpress-suite/engellektuel-cloud 1.2.1 merkez hizmetidir. wordpress-suite/erisim-dugmesi 1.14.0 müşteri eklentisidir. Çerez yönetiminin yeni kurulumda kapalı kalmasını koruyun. Kök dizindeki eski WordPress derleme süreci bu üç paketi üretmez.
 
-## Sıradaki iş
+## 9.15.0 sürümünün önceki notları
 
 Ana sayfada Eklenti indir bölümünün mevcut görünümü beğenilmedi. guest.html içindeki gölge DOM stilinde son main kenar boşluğu kuralı masaüstü hizalamasını geçersiz kılıyor. Yeni açık renkli iki sütunlu Sitenize ekleyin taslağı onay bekliyor. Uygulamadan önce taslağı teyit edin. Başlık, rehber ve kartları mobilde ve 12 dilde kontrol edin. İndirme paketlerini sessizce değiştirmeyin. Site ZIP dosyasındaki eski 1.12.6 kopyaları ile 1.14.0 müşteri paketinin hangi kanallarda sunulduğunu ayrıca inceleyin.
 

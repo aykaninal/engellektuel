@@ -94,10 +94,17 @@ head.addEventListener('focusout',e=>{if(!e.relatedTarget||!head.contains(e.relat
 const simulator=document.getElementById('sim')&&document.getElementById('siteHead');
 const langNode=demo?main:simulator||document.documentElement;
 const current=()=>(langNode.lang||document.documentElement.lang).toLowerCase().split('-')[0];
-const taglines={"tr": "Daha Erişilebilir Bir Dijital Dünya", "en": "A More Accessible Digital World", "de": "Eine barrierefreiere digitale Welt", "fr": "Un monde numérique plus accessible", "ru": "Более доступный цифровой мир", "az": "Daha əlçatan rəqəmsal dünya", "tk": "Has elýeterli sanly dünýä", "ar": "عالم رقمي يسهل الوصول إليه للجميع", "fa": "دنیای دیجیتالِ دسترس‌پذیرتر", "zh": "更无障碍的数字世界", "el": "Ένας πιο προσβάσιμος ψηφιακός κόσμος", "es": "Un mundo digital más accesible"};
-const brand=get('brandLogo'), slogan=document.createElement('span');
-slogan.id='brandSlogan';
-brand.after(slogan);
+const brand=get('brandLogo');
+const picture=document.createElement('picture');
+const still=document.createElement('source');
+still.media='(prefers-reduced-motion: reduce)';
+still.srcset=new URL('engellektuel-header-static.png',assets).href;
+brand.before(picture);
+picture.style.display='block';
+picture.append(still,brand);
+brand.width=1024;
+brand.height=341;
+brand.src=new URL('engellektuel-header-logo.png',assets).href;
 const footerConfig=JSON.parse(config.dataset.footer||'null');
 function renderFooter(l,w){
  if(!footerConfig)return;
@@ -140,11 +147,6 @@ function renderFooter(l,w){
 
 function sync(){
  const l=Object.hasOwn(words,current())?current():'tr',w=words[l];
- slogan.hidden=l==='tr';
- slogan.lang=l;
- slogan.textContent=taglines[l];
- brand.classList.toggle('localized',l!=='tr');
- brand.alt=l==='tr'?'Engellektüel · '+taglines.tr:'Engellektüel';
  for(const root of nodes){
   root.host.lang=l;root.host.dir=['ar','fa'].includes(l)?'rtl':'ltr';
   root.querySelectorAll('[data-nav]').forEach(a=>a.textContent=w[a.dataset.nav]);
@@ -156,8 +158,8 @@ function sync(){
   })
  }
  for(const [k,v] of Object.entries(w)){
-  const el=get(k);if(!el||['waContact','hamb','autoLanguage','currentLanguage'].includes(k))continue;
-  if(el.tagName==='IMG')el.src=new URL(k==='brandLogo'?words.tr.brandLogo:v,assets).href;else el.textContent=v
+  const el=get(k);if(!el||['brandLogo','waContact','hamb','autoLanguage','currentLanguage'].includes(k))continue;
+  if(el.tagName==='IMG')el.src=new URL(v,assets).href;else el.textContent=v
  }
  renderFooter(l,w);
  selector.value=l;selector.setAttribute('aria-label',labels[l]);toggle.setAttribute('aria-label',w.footGroup0+' · '+w.footGroup1+' · Engellektüel');

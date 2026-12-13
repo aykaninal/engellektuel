@@ -26,7 +26,7 @@ def build(folder, output):
             '__CONTACT_NUMBER__': re.search(r'wa.me/(\d+)',data['links']['whatsapp'])[1],
         }
     for name, spec in manifest.items():
-        dest = output/name
+        dest = output/spec.get('output', name)
         if dest.resolve() == (folder/name).resolve():
             raise ValueError('Do not overwrite the input archive')
         with zipfile.ZipFile(folder/name) as old, zipfile.ZipFile(dest,'w',zipfile.ZIP_DEFLATED) as new:
@@ -43,6 +43,8 @@ def build(folder, output):
                     for key, value in replacements.items():
                         data = data.replace(key.encode(),value.encode())
                 new.writestr(item,data)
+            for item in spec.get('add_files', []):
+                new.write(ROOT/item, item)
         with zipfile.ZipFile(dest) as result:
             if result.testzip():
                 raise ValueError(name)
