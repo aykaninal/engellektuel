@@ -1,0 +1,10 @@
+.platform-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
+.platform-grid button{border:1px solid #a4b9cc;border-radius:9px;min-height:46px;padding:8px;background:#fff;color:#193856;font:inherit;font-weight:650;cursor:pointer;overflow-wrap:anywhere}
+.platform-grid button[aria-pressed=true]{border-color:#174d9e;box-shadow:inset 0 0 0 1px #174d9e;background:#edf4ff}
+.platform-grid button[aria-pressed=true]::after{content:'✓';margin-inline-start:.4em;font-weight:800}.platform-grid button:focus-visible,.password-toggle:focus-visible{outline:3px solid #a35400;outline-offset:2px}
+.installer64{margin-top:18px;padding:20px;border:1px solid #c8d9e5;border-radius:14px;background:white}.installer64 .primary,.installer64 #copy-platform{display:inline-flex;margin:8px 0;align-items:center;padding:8px 14px;min-height:44px}
+#platform-snippet textarea{width:100%;margin-top:10px}#platform-status{margin-inline-start:12px}
+.password-toggle{min-height:40px;padding:6px 10px;border:1px solid #9fb4c9;border-radius:7px;background:white;color:#17467b;font:inherit;cursor:pointer}.pw64{display:flex;gap:6px}.pw64>input{min-width:0;flex:1}.panel-platforms p{margin-block:6px 12px}
+@media(max-width:700px){.platform-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.installer64{padding:14px}}
+
+.platform-grid button::before{content:'';display:inline-block;vertical-align:middle;width:1.25em;height:1.25em;margin-inline-end:.45em;background-size:contain;background-position:center;background-repeat:no-repeat}

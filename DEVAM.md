@@ -1,5 +1,10 @@
 # Engellektüel • Devam notu
 
+## WordPress 9.16.4 · Ana sayfa, üyelik ve kurulum
+
+Ürün tanıtımı gerçek menünün üst kısmını gösterir. Eğitim kartının metni üstten hizalanır. Altı platform ana sayfada ve üye panelinde görünür. Panel, kişiye özel kurulum için mevcut hizmet API’sini kullanır. Manuel platform tercihi site adresine göre bu tarayıcıda saklanır. WordPress indirmeleri 1.14.1 paketini kullanır. Bireysel kayıtta parola tekrarı ve iki alanda göster/gizle düğmeleri eklenmiştir. Dil metinleri at/install-locales.json içindedir.
+
+
 ## Ortak menü ve WordPress 1.14.1
 
 Bağımsız WordPress istemcisi 1.14.1 sürümünde profil açıklamalarını içerir. HTML, Wix, Magento, Shopify ve XenForo kurulum kodu aynı menu.js yükleyicisini çağırır. Ortak dağıtım ZIP dosyasındaki menu-v1.js ve menu-v2.js alan adının kök dizinine yerleştirilir. Mevcut menu.js yükleyicisi üyelik ve çerez seçeneklerini yönetmeye devam eder.

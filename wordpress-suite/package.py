@@ -28,7 +28,10 @@ def build(folder, output):
             '__CONTACT_NAME__': re.search(r"'name'=>'([^']+)','photo'=>'default'",site.read('engellektuel-v9/contact-editor.php').decode())[1],
             '__CONTACT_NUMBER__': re.search(r'wa.me/(\d+)',data['links']['whatsapp'])[1],
         }
-    for name, spec in manifest.items():
+    client_name = 'Engellektuel-WordPress-1.14.0.zip'
+    order = [client_name, *(name for name in manifest if name != client_name)]
+    for name in order:
+        spec = manifest[name]
         dest = output/spec.get('output', name)
         if dest.resolve() == (folder/name).resolve():
             raise ValueError('Do not overwrite the input archive')
@@ -50,6 +53,9 @@ def build(folder, output):
                 elif name == 'Engellektuel-WordPress-1.14.0.zip':
                     data = client_file(item, data)
                 new.writestr(item,data)
+            if name == 'Engellektuel-V9.15.0-Site.zip':
+                client_package = manifest[client_name]['output']
+                new.write(output/client_package, 'engellektuel-v9/downloads/' + client_package)
             for item in spec.get('add_files', []):
                 new.write(ROOT/item, item)
         with zipfile.ZipFile(dest) as result:

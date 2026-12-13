@@ -16,28 +16,6 @@ window.engScanHost = function (value) {
 
 (() => {
   const id = key => document.getElementById(key);
-  const menu = () => window.ErisimDugmesi;
-  id('openMenu').onclick = () => menu()?.open();
-  const controls = [...document.querySelectorAll('[data-actual]')];
-  function refresh() {
-    const prefs = menu()?.getPreferences();
-    if (prefs) controls.forEach(button => {
-      const active = Boolean(prefs[button.dataset.actual]);
-      button.classList.toggle('active', active);
-      button.setAttribute('aria-pressed', String(active));
-    });
-  }
-  controls.forEach(button => button.onclick = () => {
-    menu()?.cycle(button.dataset.actual);
-    refresh();
-  });
-  id('resetMenu').onclick = () => { menu()?.reset(); refresh(); };
-  window.addEventListener('erisimdugmesi:change', refresh);
-  window.addEventListener('erisimdugmesi:ready', refresh);
-  refresh();
-  const zoom = id('panelzoom');
-  for (const key of ['openPreview', 'zoomPanel']) id(key).onclick = () => zoom.showModal();
-  zoom.querySelector('button').onclick = () => zoom.close();
   document.querySelectorAll('[data-s]').forEach(button => button.onclick = () => {
     for (const tab of document.querySelectorAll('[data-s]')) {
       const on = tab === button;
@@ -66,18 +44,33 @@ window.engScanHost = function (value) {
   }
   id('add').onclick = () => quantity(1);
   id('minus').onclick = () => quantity(-1);
-  const setup = id('setup'), platform = id('platform');
-  id('installMenu').onclick = () => { setup.open = true; setup.querySelector('summary').focus(); };
-  function revealLinkedSetup() {
-    if (location.hash === '#setup') setup.open = true;
-  }
-  window.addEventListener('hashchange', revealLinkedSetup);
-  revealLinkedSetup();
-  platform.onchange = () => {
-    const link = id('getpackage');
-    link.href = new URL(platform.value, link.href).href;
-    link.textContent = platform.selectedOptions[0].textContent + ' · ' + link.dataset.label;
-  };
+  const setup = id('setup');
+  const download = id('getpackage');
+  const codeBox = id('platform-snippet');
+  const options = Array.from(setup.querySelectorAll('[data-platform]'));
+  options.forEach(option => option.addEventListener('click', () => {
+    options.forEach(button => button.setAttribute('aria-pressed', String(button === option)));
+    const platform = option.dataset.platform;
+    id('platform-tip').textContent = option.dataset.tip;
+    download.href = option.dataset.zip;
+    download.textContent = option.textContent + ' · ' + download.dataset.label;
+    codeBox.hidden = platform === 'wordpress';
+    id('platform-status').textContent = '';
+  }));
+  id('copy-platform').addEventListener('click', async event => {
+    const button = event.currentTarget;
+    const input = codeBox.querySelector('textarea');
+    try {
+      await navigator.clipboard.writeText(input.value);
+      id('platform-status').textContent = button.dataset.copied;
+    } catch {
+      input.focus();
+      input.select();
+      const copied = document.execCommand && document.execCommand('copy');
+      id('platform-status').textContent = copied ? button.dataset.copied : button.dataset.select;
+    }
+  });
+  id('installMenu').addEventListener('click', () => id('setup-title').focus({preventScroll:true}));
   const scan = id('scanForm'), address = id('addr');
   address.oninput = () => address.setCustomValidity('');
   scan.onsubmit = event => {
@@ -85,7 +78,7 @@ window.engScanHost = function (value) {
     const host = window.engScanHost(address.value);
     if (!host) { address.setCustomValidity(address.dataset.error); address.reportValidity(); return; }
     const cookie = id('kind').value === 'cookies';
-    const url = new URL((cookie ? 'cerez' : 'erisilebilirlik') + '-tarayici-' + document.documentElement.lang + '.html', 'https://erisim-dugmesi-aykan.__CONTACT_HANDLE__.chatgpt.site/');
+    const url = new URL((cookie ? 'cerez' : 'erisilebilirlik') + '-tarayici-' + document.documentElement.lang + '.html', 'https://erisim-dugmesi-aykan.aykaninal.chatgpt.site/');
     url.searchParams.set('site', host);
     if (!cookie) url.searchParams.set('start', '1');
     location.assign(url.href);
