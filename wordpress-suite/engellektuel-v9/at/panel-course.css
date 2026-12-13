@@ -1,0 +1,11 @@
+#myEducation{padding:clamp(16px,3vw,30px);border:1px solid #cbdaf7;border-radius:20px;background:linear-gradient(110deg,#f0f6ff,white);margin-bottom:26px;color:#102c53;scroll-margin-top:100px;text-align:start;overflow-wrap:anywhere}
+#myEducation[hidden]{display:none}
+#myEducation h2{font-size:clamp(1.2rem,2.5vw,1.65rem);line-height:1.25;margin:0 0 18px;color:inherit}
+.eduRow{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;justify-content:space-between}
+.eduRow>div{flex:1 1 310px;min-width:0}
+.eduRow p{margin:5px 0 0;color:#3a5578;font-size:.95rem}
+.eduRow a{display:inline-block;background:#104cb6;border-radius:10px;color:white;text-decoration:none;min-height:44px;box-sizing:border-box;font-size:1rem;font-weight:650;padding:12px 18px}
+.eduCert{border-top:1px solid #c9d6e8;padding-top:16px;margin-top:16px}
+.eduCert a{background:white;color:#0c439b;border:1px solid #9cb7e6}
+.eduRow a:hover{text-decoration:underline}
+#myEducation :focus-visible{outline:3px solid #993613;outline-offset:4px}

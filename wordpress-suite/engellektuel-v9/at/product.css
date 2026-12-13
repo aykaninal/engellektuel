@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f6f8fc;color:#112847;font:1rem/1.6 system-ui,sans-serif}
+a{color:#123f88;text-underline-offset:.18em}
+.skip:not(:focus){position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.wrap{width:min(1200px,calc(100% - 32px));margin:auto;padding-block:clamp(20px,4vw,60px)}
+.overview{display:grid;grid-template-columns:minmax(0,3fr) minmax(200px,2fr);align-items:center;gap:clamp(16px,4vw,72px);padding:clamp(24px,4vw,64px);border-radius:24px;background:#102846;color:white}
+h1,h2,dt{line-height:1.16;text-wrap:balance}
+h1{font-size:clamp(2.25rem,4.7vw,4.8rem);letter-spacing:-.035em;margin:0}
+h2{font-size:clamp(1.55rem,2.3vw,2.2rem);margin:0 0 .55em}
+p{max-width:68ch;margin:0 0 1em}
+.lead{font-size:clamp(1.1rem,1.6vw,1.5rem);color:#e2efff;margin-block:1em}
+.actions,.settings,.links{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.actions a,.settings button{display:inline-flex;align-items:center;min-height:44px;padding:10px 17px;border:1px solid #b8d2ec;border-radius:9px;background:transparent;color:white;text-decoration:none;font:inherit;font-weight:650;cursor:pointer}
+.actions .primary{background:#e5f2ff;color:#102846}
+#quick{border-top:1px solid #637c98;margin-top:32px;padding-top:24px}
+#quick h2{font-size:1.13rem}
+.settings button{font-size:.93rem;padding:8px 12px}
+.settings button[aria-pressed=true]{background:white;color:#122c4c}
+figure{margin:0;text-align:center}
+figure img{display:block;width:min(100%,238px);height:auto;margin:auto;border-radius:9px}
+figure a{display:block;color:white}
+figure span{display:inline-block;margin-top:6px}
+.profiles{padding-block:clamp(32px,5vw,68px)}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:14px;margin:24px 0 0}
+dl>div,.navigator{padding:22px;background:white;border:1px solid #ccd9e6;border-radius:14px}
+dt{font-size:1.09rem;font-weight:720;margin-bottom:8px}
+dd{margin:0;color:#334964}
+.links{gap:24px;font-weight:650}
+a:focus-visible,button:focus-visible{outline:3px solid #db8c23;outline-offset:4px}
+@media(max-width:720px){.overview{grid-template-columns:1fr}.overview figure{padding-top:8px}.wrap{width:calc(100% - 24px)}}
+.introduction,.profiles,.navigator,figure{min-width:0;overflow-wrap:anywhere}
+@media(max-width:720px){.overview{grid-template-columns:minmax(0,1fr)}}

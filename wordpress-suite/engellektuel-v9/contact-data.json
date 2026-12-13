@@ -1,0 +1,129 @@
+{
+  "texts": {
+    "tr": {
+      "title": "İletişim",
+      "intro": "Erişilebilirlik menüsüyle ilgili sorularınız ve önerileriniz için bize ulaşın.",
+      "about": "Hakkımda"
+    },
+    "en": {
+      "title": "Contact",
+      "intro": "Get in touch with questions or suggestions about the accessibility menu.",
+      "about": "About me"
+    },
+    "de": {
+      "title": "Kontakt",
+      "intro": "Schreiben Sie uns bei Fragen oder Anregungen zum Barrierefreiheitsmenü.",
+      "about": "Über mich"
+    },
+    "fr": {
+      "title": "Contact",
+      "intro": "Contactez-nous pour toute question ou suggestion sur le menu d’accessibilité.",
+      "about": "À propos de moi"
+    },
+    "es": {
+      "title": "Contacto",
+      "intro": "Escríbenos si tienes preguntas o sugerencias sobre el menú de accesibilidad.",
+      "about": "Sobre mí"
+    },
+    "ru": {
+      "title": "Контакты",
+      "intro": "Напишите нам, если у вас есть вопросы или предложения по меню доступности.",
+      "about": "Обо мне"
+    },
+    "az": {
+      "title": "Əlaqə",
+      "intro": "Əlçatanlıq menyusu ilə bağlı sual və təkliflərinizi bizə yazın.",
+      "about": "Haqqımda"
+    },
+    "tk": {
+      "title": "Habarlaşmak",
+      "intro": "Elýeterlilik menýusy barada soraglaryňyzy we teklipleriňizi bize ýazyň.",
+      "about": "Men hakda"
+    },
+    "el": {
+      "title": "Επικοινωνία",
+      "intro": "Στείλτε μας τις ερωτήσεις και τις προτάσεις σας για το μενού προσβασιμότητας.",
+      "about": "Σχετικά με εμένα"
+    },
+    "ar": {
+      "title": "تواصل معنا",
+      "intro": "راسلنا إذا كان لديك سؤال أو اقتراح حول قائمة إمكانية الوصول.",
+      "about": "نبذة عني"
+    },
+    "fa": {
+      "title": "تماس با ما",
+      "intro": "پرسش‌ها و پیشنهادهای خود دربارهٔ منوی دسترس‌پذیری را برای ما بفرستید.",
+      "about": "دربارهٔ من"
+    },
+    "zh": {
+      "title": "联系我们",
+      "intro": "如对无障碍菜单有任何疑问或建议，欢迎联系我们。",
+      "about": "关于我"
+    }
+  },
+  "bio": {
+    "tr": {
+      "role": "Kurucu ve Geliştirici",
+      "bio": "Microsoft 365 ve BT hizmet yönetimi alanlarında çalışıyorum. Engellektüel’de web sitelerini herkesin daha rahat okuyup kullanabilmesi için araçlar geliştiriyorum."
+    },
+    "en": {
+      "role": "Founder and Developer",
+      "bio": "I work in Microsoft 365 and IT service management. At Engellektüel, I build tools to make websites easier for everyone to read and use."
+    },
+    "de": {
+      "role": "Gründer und Entwickler",
+      "bio": "Ich arbeite mit Microsoft 365 und im IT-Service-Management. Bei Engellektüel entwickle ich Werkzeuge, die Webseiten für alle leichter lesbar und nutzbar machen."
+    },
+    "fr": {
+      "role": "Fondateur et développeur",
+      "bio": "Je travaille avec Microsoft 365 et dans la gestion des services informatiques. Chez Engellektüel, je développe des outils pour faciliter la lecture et la navigation sur le Web."
+    },
+    "es": {
+      "role": "Fundador y desarrollador",
+      "bio": "Trabajo con Microsoft 365 y en la gestión de servicios de TI. En Engellektüel desarrollo herramientas para que sea más fácil leer y usar las páginas web."
+    },
+    "ru": {
+      "role": "Основатель и разработчик",
+      "bio": "Я работаю с Microsoft 365 и управляю ИТ-услугами. В Engellektüel я создаю инструменты, чтобы всем было проще читать сайты и пользоваться ими."
+    },
+    "az": {
+      "role": "Təsisçi və proqramçı",
+      "bio": "Microsoft 365 və İT xidmətlərinin idarə edilməsi sahələrində çalışıram. Engellektüel-də saytların oxunmasını və istifadəsini asanlaşdıran alətlər hazırlayıram."
+    },
+    "tk": {
+      "role": "Dörediji we programmaçy",
+      "bio": "Microsoft 365 we IT hyzmatlaryny dolandyrmak ulgamynda işleýärin. Engellektüel-de web sahypalaryny okamagy we ulanmagy aňsatlaşdyrýan gurallary döredýärin."
+    },
+    "el": {
+      "role": "Ιδρυτής και προγραμματιστής",
+      "bio": "Εργάζομαι με το Microsoft 365 και στη διαχείριση υπηρεσιών πληροφορικής. Στην Engellektüel δημιουργώ εργαλεία που διευκολύνουν την ανάγνωση και τη χρήση ιστοσελίδων."
+    },
+    "ar": {
+      "role": "المؤسس والمطوّر",
+      "bio": "أعمل في مجال Microsoft 365 وإدارة خدمات تقنية المعلومات. أطور في Engellektüel أدوات تسهل قراءة المواقع واستخدامها للجميع."
+    },
+    "fa": {
+      "role": "بنیان‌گذار و توسعه‌دهنده",
+      "bio": "در زمینهٔ Microsoft 365 و مدیریت خدمات فناوری اطلاعات کار می‌کنم. در Engellektüel ابزارهایی می‌سازم تا خواندن و استفاده از وب‌سایت‌ها برای همه آسان‌تر شود."
+    },
+    "zh": {
+      "role": "创始人兼开发者",
+      "bio": "我从事 Microsoft 365 和 IT 服务管理工作。在 Engellektüel，我开发工具，让每个人都能更轻松地阅读和使用网站。"
+    }
+  },
+  "icons": {
+    "linkedin": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"3\"/><path d=\"M7.5 10.5v6m4-6v6m0-3c0-3.7 5-4.2 5-.2v3.2\"/><circle cx=\"7.5\" cy=\"7.3\" r=\".6\" fill=\"currentColor\"/></svg>",
+    "instagram": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"17\" cy=\"7\" r=\".7\" fill=\"currentColor\"/></svg>",
+    "youtube": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"4\"/><path d=\"m10 9 5 3-5 3z\" fill=\"currentColor\"/></svg>",
+    "x": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m4 4 12.5 16H20L7.5 4H4Zm0 16L18.5 4\"/></svg>",
+    "whatsapp": "<svg viewBox=\"0 0 24 24\" width=\"23\" height=\"23\" aria-hidden=\"true\" fill=\"currentColor\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" d=\"M4 17.2a9.6 9.6 0 1 1 3.2 3L2 21.7Z\"/><path d=\"M8 6.7c-.5 0-1.6 1.1-1.6 2.5 0 2.4 3.9 7.7 8.6 8.2 1.5.2 2.9-1 3-2.2 0-.4 0-.6-.4-.8l-2.4-1.1c-.4-.2-.6-.1-.8.2l-.9 1c-.2.3-.4.3-.8.1a8 8 0 0 1-3.5-3.3c-.2-.3-.1-.5.1-.7l.8-1c.1-.2.1-.4 0-.7l-.9-2c-.2-.4-.6-.3-1.2-.2Z\"/></svg>",
+    "mail": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"3\"/><path d=\"M3 6l9 7 9-7\"/></svg>"
+  },
+  "links": {
+    "linkedin": "https://tr.linkedin.com/in/__CONTACT_HANDLE__",
+    "instagram": "https://www.instagram.com/__CONTACT_HANDLE__/",
+    "youtube": "https://www.youtube.com/@__CONTACT_HANDLE__",
+    "x": "https://x.com/__CONTACT_HANDLE__",
+    "whatsapp": "https://wa.me/__CONTACT_NUMBER__?text=Size%20engellektuel.com%E2%80%99dan%20yaz%C4%B1yorum."
+  }
+}

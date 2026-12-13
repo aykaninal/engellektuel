@@ -1,0 +1,31 @@
+body>a:is(.skip,.skip-link):focus{position:fixed!important;top:8px!important;inset-inline-start:8px!important;inset-inline-end:auto!important;z-index:100000!important;color:#10284c!important;background:white!important;outline:3px solid #10284c!important;outline-offset:1px;border-radius:8px;padding:12px!important;transform:none!important;clip-path:none!important;width:auto!important;height:auto!important}
+/* Use the masthead's visible boundaries for outer content, keeping reading columns local. */
+@media screen and (min-width:961px){
+body>eng-mast:not([hidden])~main:is(.wrap,#workspace,#story95),
+body>eng-mast:not([hidden])~main :is(.wrap.hero-grid,#learningHub),
+body>eng-mast:not([hidden])~main>section>.wrap{
+ width:auto!important;max-width:none!important;margin-left:var(--eng-left,4%)!important;margin-right:var(--eng-right,4%)!important;padding-inline:0!important
+}
+body>eng-mast:not([hidden])~main:is(#people,#manual94){padding-left:var(--eng-left,4%);padding-right:var(--eng-right,4%)}
+body #manual94 .rail,body #people .team:not(.one){max-width:none}
+body #manual94 .rail p,body #story95 .post95 p,body #people .team article p{max-width:76ch}
+body #people .team article p{margin-inline:auto}
+body #page~main{right:var(--eng-right,4%)}
+body.flipped #page~main{left:var(--eng-left,4%);right:auto}
+body:not(.closed) article#page{margin-left:var(--eng-left,4%);margin-right:calc(var(--eng-right,4%) + var(--panel) + 32px);padding-inline:0}
+body.flipped:not(.closed) article#page{margin-left:calc(var(--eng-left,4%) + var(--panel) + 32px);margin-right:var(--eng-right,4%)}
+body:not(.closed) article#page section{margin-inline:0}
+body.flipped:not(.closed) article#page section{margin-left:auto}
+}
+@media screen and (min-width:1400px){
+.hero p{max-width:660px;text-wrap:balance;font-size:20px}
+.hero h1{max-width:745px;font-size:64px}
+.hero{padding:36px 0}
+.hero-art{grid-template-columns:236px 1fr!important}
+.hero-art>div:nth-child(2){padding:32px}
+.hero-grid{gap:68px}
+}
+#story95 .eng-copy{max-width:76ch;overflow-wrap:anywhere;display:flow-root}
+#story95 .eng-copy h2,#story95 .eng-copy h3{line-height:1.3;margin-block:1.5em .5em;color:#143e7d}
+#story95 .eng-copy .eng-face{float:inline-end;width:clamp(84px,14vw,150px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;margin:0 0 18px 18px;margin-inline:18px 0}
+#story95 .eng-copy a{text-decoration:underline;color:#114daa}

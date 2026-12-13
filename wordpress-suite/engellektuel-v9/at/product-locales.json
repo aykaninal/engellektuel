@@ -1,0 +1,758 @@
+{
+  "tr": {
+    "title": "Erişilebilirlik menüsü",
+    "intro": "Küçük yazıları büyütün, okuduğunuz satıra odaklanın veya sayfada klavyeyle yolunuzu bulun.",
+    "try": "Menüyü bu sayfada dene",
+    "install": "Siteme ekle",
+    "guide": "Kullanım kılavuzu",
+    "skip": "Ana içeriğe geç",
+    "imageAlt": "Engellektüel erişilebilirlik menüsünün Türkçe profiller ekranı",
+    "zoom": "Görseli büyüt",
+    "quick": "Hemen deneyin",
+    "controls": {
+      "size": "Yazıyı büyüt",
+      "line": "Satır aralığını artır",
+      "links": "Bağlantıları vurgula"
+    },
+    "reset": "Ayarları sıfırla",
+    "profilesTitle": "Hangi profil bana uygun?",
+    "profilesIntro": "10 hazır profilden birini seçin veya ayarları tek tek düzenleyin.",
+    "profiles": [
+      [
+        "Kolay okuma",
+        "Harf ve satır aralığını artırır."
+      ],
+      [
+        "Az görme desteği",
+        "Yazıyı büyütür ve bağlantıları vurgular."
+      ],
+      [
+        "Odaklanma desteği",
+        "Okuduğunuz satırı aydınlatır. Fareyle veya ↑ ↓ ile taşıyın."
+      ],
+      [
+        "Yüksek kontrast",
+        "Koyu zeminde açık renk metin gösterir."
+      ],
+      [
+        "Hareket hassasiyeti",
+        "Sayfadaki animasyonu durdurur."
+      ],
+      [
+        "Klavyeyle gezinme",
+        "Klavye odağını ve bağlantıları belirginleştirir."
+      ],
+      [
+        "Kolay tıklama ve dokunma",
+        "Düğmelerin ve bağlantıların dokunma alanını büyütür."
+      ],
+      [
+        "Disleksi desteği",
+        "Yazı tipini değiştirir ve harfleri aralar."
+      ],
+      [
+        "Renk körlüğü desteği",
+        "Gri tonları kullanır ve bağlantıları vurgular."
+      ],
+      [
+        "İleri yaş desteği",
+        "Yazıyı ve dokunma alanlarını büyütür."
+      ]
+    ],
+    "navigate": "Sayfada aradığım bölüme nasıl giderim?",
+    "navigateText": "Sayfa gezgini sekmesini açın. Arama kutusuna başlığın bir kısmını yazın veya bağlantılar listesini açın. İstediğiniz sonuca basarak o bölüme geçin."
+  },
+  "en": {
+    "title": "Accessibility menu",
+    "intro": "Enlarge small text, focus on the line you are reading or navigate with your keyboard.",
+    "try": "Try the menu on this page",
+    "install": "Add to my site",
+    "guide": "Menu guide",
+    "skip": "Skip to content",
+    "imageAlt": "Engellektuel accessibility menu profile screen in English",
+    "zoom": "Enlarge image",
+    "quick": "Try it now",
+    "controls": {
+      "size": "Enlarge text",
+      "line": "Increase line spacing",
+      "links": "Highlight links"
+    },
+    "reset": "Reset settings",
+    "profilesTitle": "Choose a profile",
+    "profilesIntro": "Choose one of 10 profiles or adjust individual settings.",
+    "profiles": [
+      [
+        "Reading mode",
+        "Adds space between letters and lines."
+      ],
+      [
+        "Low vision support",
+        "Enlarges text and highlights links."
+      ],
+      [
+        "Focus mode",
+        "Highlights the line you read. Move with the pointer or ↑ ↓."
+      ],
+      [
+        "High contrast",
+        "Shows light text on a dark background."
+      ],
+      [
+        "Reduce motion",
+        "Pauses the page animation."
+      ],
+      [
+        "Keyboard navigation",
+        "Makes keyboard focus and links easier to see."
+      ],
+      [
+        "Easier clicking",
+        "Enlarges the tap area of buttons and links."
+      ],
+      [
+        "Reading with dyslexia",
+        "Changes the font and spaces letters apart."
+      ],
+      [
+        "Color vision support",
+        "Uses grayscale and highlights links."
+      ],
+      [
+        "Support for older adults",
+        "Enlarges text and touch targets."
+      ]
+    ],
+    "navigate": "Page navigator",
+    "navigateText": "Choose a heading, link, region or form field to jump to it."
+  },
+  "de": {
+    "title": "Menü für Barrierefreiheit",
+    "intro": "Vergrößern Sie kleine Schrift, markieren Sie die aktuelle Lesezeile oder navigieren Sie per Tastatur.",
+    "try": "Menü hier ausprobieren",
+    "install": "Zu meiner Website hinzufügen",
+    "guide": "Menüanleitung",
+    "skip": "Zum Inhalt springen",
+    "imageAlt": "Profilansicht des Engellektuel-Barrierefreiheitsmenüs auf Deutsch",
+    "zoom": "Bild vergrößern",
+    "quick": "Jetzt ausprobieren",
+    "controls": {
+      "size": "Schrift vergrößern",
+      "line": "Zeilenabstand vergrößern",
+      "links": "Links hervorheben"
+    },
+    "reset": "Zurücksetzen",
+    "profilesTitle": "Profil auswählen",
+    "profilesIntro": "Wählen Sie eines von zehn Profilen oder passen Sie einzelne Einstellungen an.",
+    "profiles": [
+      [
+        "Lesemodus",
+        "Vergrößert Buchstaben- und Zeilenabstände."
+      ],
+      [
+        "Hilfe bei Sehschwäche",
+        "Vergrößert Text und hebt Links hervor."
+      ],
+      [
+        "Fokusmodus",
+        "Betont die Lesezeile. Mit Maus oder ↑ ↓ verschieben."
+      ],
+      [
+        "Hoher Kontrast",
+        "Zeigt helle Schrift auf dunklem Grund."
+      ],
+      [
+        "Bewegung reduzieren",
+        "Hält die Animation an."
+      ],
+      [
+        "Tastaturnavigation",
+        "Hebt Tastaturfokus und Links hervor."
+      ],
+      [
+        "Leichter klicken",
+        "Vergrößert die Klickflächen von Tasten und Links."
+      ],
+      [
+        "Lesehilfe bei Legasthenie",
+        "Ändert die Schrift und erhöht den Zeichenabstand."
+      ],
+      [
+        "Farbsehschwäche",
+        "Zeigt Graustufen und betont Links."
+      ],
+      [
+        "Unterstützung im Alter",
+        "Vergrößert Text und Tippflächen."
+      ]
+    ],
+    "navigate": "Seitennavigator",
+    "navigateText": "Überschrift, Link, Bereich oder Feld als Ziel auswählen."
+  },
+  "fr": {
+    "title": "Menu d’accessibilité",
+    "intro": "Agrandissez le texte, suivez la ligne que vous lisez ou naviguez au clavier.",
+    "try": "Essayer le menu sur cette page",
+    "install": "Ajouter à mon site",
+    "guide": "Guide du menu",
+    "skip": "Aller au contenu",
+    "imageAlt": "Écran des profils du menu d’accessibilité Engellektuel en français",
+    "zoom": "Agrandir l’image",
+    "quick": "Essayer maintenant",
+    "controls": {
+      "size": "Agrandir le texte",
+      "line": "Augmenter l’interligne",
+      "links": "Souligner les liens"
+    },
+    "reset": "Réinitialiser",
+    "profilesTitle": "Choisir un profil",
+    "profilesIntro": "Choisissez parmi 10 profils ou réglez chaque option séparément.",
+    "profiles": [
+      [
+        "Mode lecture",
+        "Espace les lettres et les lignes."
+      ],
+      [
+        "Basse vision",
+        "Agrandit le texte et souligne les liens."
+      ],
+      [
+        "Mode concentration",
+        "Éclaire la ligne lue. Déplacez-la avec la souris ou ↑ ↓."
+      ],
+      [
+        "Contraste élevé",
+        "Affiche un texte clair sur fond sombre."
+      ],
+      [
+        "Réduire les mouvements",
+        "Suspend l’animation."
+      ],
+      [
+        "Navigation au clavier",
+        "Met en évidence le focus clavier et les liens."
+      ],
+      [
+        "Clic facilité",
+        "Agrandit la zone tactile des boutons et des liens."
+      ],
+      [
+        "Lecture et dyslexie",
+        "Change la police et espace les lettres."
+      ],
+      [
+        "Daltonisme",
+        "Affiche des tons de gris et souligne les liens."
+      ],
+      [
+        "Aide aux seniors",
+        "Agrandit le texte et les zones tactiles."
+      ]
+    ],
+    "navigate": "Navigation dans la page",
+    "navigateText": "Choisissez un titre, lien, champ ou une zone pour y accéder."
+  },
+  "ru": {
+    "title": "Меню доступности",
+    "intro": "Увеличьте мелкий текст, выделите строку для чтения или перемещайтесь по странице с клавиатуры.",
+    "try": "Попробовать меню на этой странице",
+    "install": "Добавить на мой сайт",
+    "guide": "Руководство по меню",
+    "skip": "Перейти к содержимому",
+    "imageAlt": "Экран профилей меню доступности Engellektuel на русском языке",
+    "zoom": "Увеличить изображение",
+    "quick": "Попробуйте сейчас",
+    "controls": {
+      "size": "Увеличить текст",
+      "line": "Увеличить межстрочный интервал",
+      "links": "Выделить ссылки"
+    },
+    "reset": "Сбросить настройки",
+    "profilesTitle": "Выбор профиля",
+    "profilesIntro": "Выберите один из 10 профилей или настройте параметры по отдельности.",
+    "profiles": [
+      [
+        "Режим чтения",
+        "Увеличивает интервалы между буквами и строками."
+      ],
+      [
+        "Поддержка слабовидящих",
+        "Увеличивает текст и выделяет ссылки."
+      ],
+      [
+        "Режим концентрации",
+        "Подсвечивает строку. Перемещайте мышью или ↑ ↓."
+      ],
+      [
+        "Высокая контрастность",
+        "Светлый текст на тёмном фоне."
+      ],
+      [
+        "Уменьшить движение",
+        "Останавливает анимацию."
+      ],
+      [
+        "Навигация с клавиатуры",
+        "Выделяет фокус клавиатуры и ссылки."
+      ],
+      [
+        "Удобное нажатие",
+        "Увеличивает область нажатия кнопок и ссылок."
+      ],
+      [
+        "Чтение при дислексии",
+        "Меняет шрифт и увеличивает интервал между буквами."
+      ],
+      [
+        "Нарушение цветового зрения",
+        "Включает оттенки серого и выделяет ссылки."
+      ],
+      [
+        "Помощь пожилым людям",
+        "Увеличивает текст и области нажатия."
+      ]
+    ],
+    "navigate": "Навигатор по странице",
+    "navigateText": "Выберите заголовок, ссылку, раздел или поле для перехода."
+  },
+  "az": {
+    "title": "Əlçatanlıq menyusu",
+    "intro": "Kiçik mətni böyüdün, oxuduğunuz sətrə diqqət yetirin və ya səhifədə klaviatura ilə hərəkət edin.",
+    "try": "Menyunu bu səhifədə sına",
+    "install": "Saytıma əlavə et",
+    "guide": "Menyu bələdçisi",
+    "skip": "Əsas məzmuna keç",
+    "imageAlt": "Engellektuel əlçatanlıq menyusunun Azərbaycan dilində profillər ekranı",
+    "zoom": "Şəkli böyüt",
+    "quick": "İndi sınayın",
+    "controls": {
+      "size": "Mətni böyüt",
+      "line": "Sətirarası məsafəni artır",
+      "links": "Keçidləri vurğula"
+    },
+    "reset": "Parametrləri sıfırla",
+    "profilesTitle": "Profil seçimi",
+    "profilesIntro": "10 hazır profildən birini seçin və ya parametrləri ayrı-ayrılıqda dəyişin.",
+    "profiles": [
+      [
+        "Oxu rejimi",
+        "Hərflər və sətirlər arasındakı məsafəni artırır."
+      ],
+      [
+        "Zəif görmə dəstəyi",
+        "Mətni böyüdür və keçidləri vurğulayır."
+      ],
+      [
+        "Diqqəti cəmləmə",
+        "Oxunan sətri işıqlandırır. Siçanla və ya ↑ ↓ ilə hərəkət etdirin."
+      ],
+      [
+        "Yüksək kontrast",
+        "Tünd fonda açıq mətn göstərir."
+      ],
+      [
+        "Hərəkəti azalt",
+        "Animasiyanı dayandırır."
+      ],
+      [
+        "Klaviatura ilə naviqasiya",
+        "Klaviatura fokusunu və keçidləri vurğulayır."
+      ],
+      [
+        "Rahat klikləmə",
+        "Düymə və keçidlərin toxunma sahəsini böyüdür."
+      ],
+      [
+        "Disleksiya üçün oxu",
+        "Şrifti dəyişir və hərfləri aralayır."
+      ],
+      [
+        "Rəngləri ayırd etməyə dəstək",
+        "Boz çalarlardan istifadə edir və keçidləri vurğulayır."
+      ],
+      [
+        "Yaşlılar üçün dəstək",
+        "Mətni və toxunma sahələrini böyüdür."
+      ]
+    ],
+    "navigate": "Səhifə bələdçisi",
+    "navigateText": "Keçmək üçün başlıq, keçid, bölmə və ya sahə seçin."
+  },
+  "tk": {
+    "title": "Elýeterlilik menýusy",
+    "intro": "Kiçi teksti ulaldyň, okaýan setiriňize üns beriň ýa-da sahypada klawiatura bilen hereket ediň.",
+    "try": "Menýuny şu sahypada syna",
+    "install": "Saýtyma goş",
+    "guide": "Menýu gollanmasy",
+    "skip": "Esasy mazmuna geç",
+    "imageAlt": "Engellektuel elýeterlilik menýusynyň türkmen dilindäki profiller ekrany",
+    "zoom": "Suraty ulalt",
+    "quick": "Häzir synaň",
+    "controls": {
+      "size": "Teksti ulalt",
+      "line": "Setir aralygyny giňelt",
+      "links": "Salgylanmalary tapawutlandyr"
+    },
+    "reset": "Sazlamalary dikelt",
+    "profilesTitle": "Profil saýla",
+    "profilesIntro": "10 profiliň birini saýlaň ýa-da sazlamalary aýratyn üýtgediň.",
+    "profiles": [
+      [
+        "Okamak tertibi",
+        "Harplaryň we setirleriň arasyny açýar."
+      ],
+      [
+        "Pes görüş üçin goldaw",
+        "Teksti ulaldýar we salgylanmalary tapawutlandyrýar."
+      ],
+      [
+        "Ünsi jemlemek",
+        "Okalýan setiri ýagtyldýar. Syçanjyk ýa-da ↑ ↓ bilen süýşüriň."
+      ],
+      [
+        "Ýokary kontrast",
+        "Goýy fonda açyk tekst görkezýär."
+      ],
+      [
+        "Hereketi azalt",
+        "Animasiýany duruzýar."
+      ],
+      [
+        "Klawiatura bilen gezmek",
+        "Klawiaturanyň fokusyny we salgylanmalary görkezýär."
+      ],
+      [
+        "Aňsat basmak",
+        "Düwmeleriň we salgylanmalaryň basylýan ýerini ulaldýar."
+      ],
+      [
+        "Disleksiýa üçin okamak",
+        "Şrifti üýtgedýär we harplaryň arasyny açýar."
+      ],
+      [
+        "Reňkleri tapawutlandyrmaga ýardam",
+        "Çal öwüşginleri ulanýar we salgylanmalary tapawutlandyrýar."
+      ],
+      [
+        "Ýaşulular üçin goldaw",
+        "Teksti we basylýan ýerleri ulaldýar."
+      ]
+    ],
+    "navigate": "Sahypa ugrukdyryjysy",
+    "navigateText": "Geçmek üçin sözbaşy, salgylanma, bölüm ýa-da meýdan saýlaň."
+  },
+  "ar": {
+    "title": "قائمة إمكانية الوصول",
+    "intro": "كبّر النص الصغير وركّز على السطر الذي تقرؤه أو تنقّل باستخدام لوحة المفاتيح.",
+    "try": "جرّب القائمة في هذه الصفحة",
+    "install": "أضف إلى موقعي",
+    "guide": "دليل استخدام القائمة",
+    "skip": "انتقل إلى المحتوى",
+    "imageAlt": "شاشة ملفات قائمة إمكانية الوصول في Engellektuel باللغة العربية",
+    "zoom": "تكبير الصورة",
+    "quick": "جرّب الآن",
+    "controls": {
+      "size": "تكبير النص",
+      "line": "زيادة تباعد الأسطر",
+      "links": "إبراز الروابط"
+    },
+    "reset": "إعادة ضبط الإعدادات",
+    "profilesTitle": "اختيار ملف شخصي",
+    "profilesIntro": "اختر من بين عشرة ملفات إعداد أو اضبط كل خيار على حدة.",
+    "profiles": [
+      [
+        "وضع القراءة",
+        "يزيد المسافة بين الحروف والأسطر."
+      ],
+      [
+        "دعم ضعف البصر",
+        "يكبّر النص ويبرز الروابط."
+      ],
+      [
+        "وضع التركيز",
+        "يضيء سطر القراءة. حرّكه بالمؤشر أو ↑ ↓."
+      ],
+      [
+        "تباين عالٍ",
+        "يعرض نصًا فاتحًا على خلفية داكنة."
+      ],
+      [
+        "تقليل الحركة",
+        "يوقف الحركة في الصفحة."
+      ],
+      [
+        "التنقل بلوحة المفاتيح",
+        "يبرز موضع تركيز لوحة المفاتيح والروابط."
+      ],
+      [
+        "تسهيل النقر",
+        "يوسّع مساحة لمس الأزرار والروابط."
+      ],
+      [
+        "القراءة مع عسر القراءة",
+        "يغيّر الخط ويزيد تباعد الحروف."
+      ],
+      [
+        "دعم تمييز الألوان",
+        "يعرض تدرجات الرمادي ويبرز الروابط."
+      ],
+      [
+        "دعم كبار السن",
+        "يكبّر النص ومناطق اللمس."
+      ]
+    ],
+    "navigate": "متصفح الصفحة",
+    "navigateText": "اختر عنوانًا أو رابطًا أو قسمًا أو حقلًا للانتقال إليه."
+  },
+  "fa": {
+    "title": "منوی دسترس‌پذیری",
+    "intro": "متن ریز را بزرگ کنید، روی سطری که می‌خوانید تمرکز کنید یا با صفحه‌کلید در صفحه حرکت کنید.",
+    "try": "منو را همین‌جا امتحان کنید",
+    "install": "افزودن به سایت من",
+    "guide": "راهنمای منو",
+    "skip": "رفتن به محتوای اصلی",
+    "imageAlt": "صفحه نمایه‌های منوی دسترس‌پذیری Engellektuel به زبان فارسی",
+    "zoom": "بزرگ کردن تصویر",
+    "quick": "اکنون امتحان کنید",
+    "controls": {
+      "size": "بزرگ کردن متن",
+      "line": "افزایش فاصلهٔ سطرها",
+      "links": "برجسته کردن پیوندها"
+    },
+    "reset": "بازنشانی تنظیمات",
+    "profilesTitle": "انتخاب نمایه",
+    "profilesIntro": "یکی از ۱۰ نمایه را انتخاب کنید یا هر گزینه را جداگانه تنظیم کنید.",
+    "profiles": [
+      [
+        "حالت مطالعه",
+        "فاصلهٔ حروف و سطرها را بیشتر می‌کند."
+      ],
+      [
+        "پشتیبانی از کم‌بینایی",
+        "متن را بزرگ و پیوندها را برجسته می‌کند."
+      ],
+      [
+        "حالت تمرکز",
+        "سطر خواندن را روشن می‌کند. با ماوس یا ↑ ↓ جابه‌جا کنید."
+      ],
+      [
+        "کنتراست بالا",
+        "متن روشن را روی زمینهٔ تیره نشان می‌دهد."
+      ],
+      [
+        "کاهش حرکت",
+        "حرکت را متوقف می‌کند."
+      ],
+      [
+        "پیمایش با صفحه‌کلید",
+        "تمرکز صفحه‌کلید و پیوندها را برجسته می‌کند."
+      ],
+      [
+        "کلیک آسان‌تر",
+        "ناحیهٔ لمس دکمه‌ها و پیوندها را بزرگ می‌کند."
+      ],
+      [
+        "مطالعه با خوانش‌پریشی",
+        "قلم را تغییر می‌دهد و فاصلهٔ حروف را بیشتر می‌کند."
+      ],
+      [
+        "کمک به تشخیص رنگ‌ها",
+        "از طیف خاکستری استفاده و پیوندها را برجسته می‌کند."
+      ],
+      [
+        "پشتیبانی از سالمندان",
+        "متن و ناحیه‌های لمس را بزرگ می‌کند."
+      ]
+    ],
+    "navigate": "پیمایش صفحه",
+    "navigateText": "برای رفتن به مقصد، عنوان، پیوند، بخش یا فیلد را انتخاب کنید."
+  },
+  "zh": {
+    "title": "无障碍菜单",
+    "intro": "放大较小的文字，专注于正在阅读的一行，或使用键盘浏览页面。",
+    "try": "在本页试用菜单",
+    "install": "添加到我的网站",
+    "guide": "菜单使用指南",
+    "skip": "跳转至正文",
+    "imageAlt": "Engellektuel 简体中文无障碍菜单配置界面",
+    "zoom": "放大图片",
+    "quick": "立即体验",
+    "controls": {
+      "size": "放大文字",
+      "line": "增大行距",
+      "links": "突出显示链接"
+    },
+    "reset": "重置设置",
+    "profilesTitle": "选择配置",
+    "profilesIntro": "从十种预设方案中选择一种，也可以逐项调整。",
+    "profiles": [
+      [
+        "阅读模式",
+        "增大字间距和行距。"
+      ],
+      [
+        "低视力辅助",
+        "放大文字并突出显示链接。"
+      ],
+      [
+        "专注模式",
+        "高亮正在阅读的行。用鼠标或 ↑ ↓ 移动。"
+      ],
+      [
+        "高对比度",
+        "深色背景上显示浅色文字。"
+      ],
+      [
+        "减少动态效果",
+        "暂停页面动画。"
+      ],
+      [
+        "键盘导航",
+        "突出显示键盘焦点和链接。"
+      ],
+      [
+        "轻松点击",
+        "扩大按钮和链接的点击区域。"
+      ],
+      [
+        "阅读障碍辅助",
+        "更换字体并增大字间距。"
+      ],
+      [
+        "色觉辅助",
+        "以灰度显示并突出链接。"
+      ],
+      [
+        "老年人辅助",
+        "放大文字和触控区域。"
+      ]
+    ],
+    "navigate": "页面导航",
+    "navigateText": "选择标题、链接、区域或表单字段即可跳转。"
+  },
+  "el": {
+    "title": "Μενού προσβασιμότητας",
+    "intro": "Μεγεθύνετε το κείμενο, εστιάστε στη γραμμή που διαβάζετε ή περιηγηθείτε με το πληκτρολόγιο.",
+    "try": "Δοκιμάστε το μενού εδώ",
+    "install": "Προσθήκη στον ιστότοπό μου",
+    "guide": "Οδηγός μενού",
+    "skip": "Μετάβαση στο περιεχόμενο",
+    "imageAlt": "Οθόνη προφίλ του μενού προσβασιμότητας Engellektuel στα Ελληνικά",
+    "zoom": "Μεγέθυνση εικόνας",
+    "quick": "Δοκιμάστε τώρα",
+    "controls": {
+      "size": "Μεγέθυνση κειμένου",
+      "line": "Αύξηση διάστιχου",
+      "links": "Επισήμανση συνδέσμων"
+    },
+    "reset": "Επαναφορά ρυθμίσεων",
+    "profilesTitle": "Επιλογή προφίλ",
+    "profilesIntro": "Επιλέξτε ένα από τα 10 προφίλ ή προσαρμόστε κάθε ρύθμιση ξεχωριστά.",
+    "profiles": [
+      [
+        "Λειτουργία ανάγνωσης",
+        "Αυξάνει τα κενά μεταξύ γραμμάτων και γραμμών."
+      ],
+      [
+        "Υποστήριξη χαμηλής όρασης",
+        "Μεγεθύνει το κείμενο και τονίζει τους συνδέσμους."
+      ],
+      [
+        "Λειτουργία συγκέντρωσης",
+        "Φωτίζει τη γραμμή ανάγνωσης. Μετακίνηση με ποντίκι ή ↑ ↓."
+      ],
+      [
+        "Υψηλή αντίθεση",
+        "Εμφανίζει ανοιχτό κείμενο σε σκούρο φόντο."
+      ],
+      [
+        "Μείωση κίνησης",
+        "Διακόπτει την κίνηση."
+      ],
+      [
+        "Πλοήγηση με πληκτρολόγιο",
+        "Τονίζει την εστίαση του πληκτρολογίου και τους συνδέσμους."
+      ],
+      [
+        "Ευκολότερο κλικ",
+        "Μεγαλώνει την επιφάνεια αφής κουμπιών και συνδέσμων."
+      ],
+      [
+        "Ανάγνωση με δυσλεξία",
+        "Αλλάζει γραμματοσειρά και αραιώνει τα γράμματα."
+      ],
+      [
+        "Διάκριση χρωμάτων",
+        "Χρησιμοποιεί τόνους του γκρι και τονίζει τους συνδέσμους."
+      ],
+      [
+        "Υποστήριξη ηλικιωμένων",
+        "Μεγεθύνει το κείμενο και τις περιοχές αφής."
+      ]
+    ],
+    "navigate": "Πλοήγηση στη σελίδα",
+    "navigateText": "Επιλέξτε τίτλο, σύνδεσμο, περιοχή ή πεδίο για μετάβαση."
+  },
+  "es": {
+    "title": "Menú de accesibilidad",
+    "intro": "Amplía el texto, sigue la línea que estás leyendo o navega con el teclado.",
+    "try": "Probar el menú en esta página",
+    "install": "Añadir a mi sitio",
+    "guide": "Guía de uso",
+    "skip": "Saltar al contenido",
+    "imageAlt": "Perfiles del menú de accesibilidad en español",
+    "zoom": "Ampliar imagen",
+    "quick": "Pruébalo ahora",
+    "controls": {
+      "size": "Ampliar texto",
+      "line": "Aumentar el interlineado",
+      "links": "Resaltar enlaces"
+    },
+    "reset": "Restablecer ajustes",
+    "profilesTitle": "Elegir perfil",
+    "profilesIntro": "Elige uno de los 10 perfiles o ajusta cada opción por separado.",
+    "profiles": [
+      [
+        "Lectura fácil",
+        "Separa las letras y las líneas."
+      ],
+      [
+        "Apoyo para baja visión",
+        "Amplía el texto y resalta los enlaces."
+      ],
+      [
+        "Concentración",
+        "Ilumina la línea de lectura. Muévela con el ratón o ↑ ↓."
+      ],
+      [
+        "Alto contraste",
+        "Muestra texto claro sobre fondo oscuro."
+      ],
+      [
+        "Reducir movimiento",
+        "Pausa la animación."
+      ],
+      [
+        "Navegación con teclado",
+        "Destaca el foco del teclado y los enlaces."
+      ],
+      [
+        "Facilitar los clics",
+        "Amplía el área táctil de botones y enlaces."
+      ],
+      [
+        "Apoyo para la dislexia",
+        "Cambia la fuente y separa las letras."
+      ],
+      [
+        "Apoyo para el daltonismo",
+        "Usa tonos de gris y resalta los enlaces."
+      ],
+      [
+        "Apoyo para personas mayores",
+        "Amplía el texto y las zonas táctiles."
+      ]
+    ],
+    "navigate": "Navegación por la página",
+    "navigateText": "Elige un título, enlace, sección o campo para ir allí."
+  }
+}

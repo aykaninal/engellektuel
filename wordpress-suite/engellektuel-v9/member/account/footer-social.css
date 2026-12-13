@@ -1,0 +1,74 @@
+.eg-footer-channels {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+  min-width: 0;
+  max-width: 100%;
+}
+.eg-footer-channels > a {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: max(44px, 2.75rem);
+  margin: 0;
+  border: 1px solid;
+  text-decoration: none;
+  touch-action: manipulation;
+}
+.eg-footer-channels svg {
+  display: block;
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  pointer-events: none;
+}
+.eg-footer-channels .eg-footer-network {
+  min-width: max(44px, 2.75rem);
+  padding: .5rem;
+  border-radius: 50%;
+  border-color: var(--channel-border, #546078);
+  color: var(--channel-ink, #172740);
+  background: var(--channel-surface, white);
+}
+.eg-footer-channels [data-footer-social="linkedin"] { --channel-ink:#084f90; --channel-border:#91b8da; --channel-surface:#eaf4ff; }
+.eg-footer-channels [data-footer-social="instagram"] { --channel-ink:#96255b; --channel-border:#db9bb8; --channel-surface:#fff1f6; }
+.eg-footer-channels [data-footer-social="youtube"] { --channel-ink:#ba1524; --channel-border:#e8acb1; --channel-surface:#fff2f2; }
+.eg-footer-channels [data-footer-social="x"] { --channel-ink:#181a20; --channel-border:#a2a6af; --channel-surface:#f2f3f6; }
+.eg-footer-channels .eg-footer-whatsapp {
+  max-width: 100%;
+  gap: .45rem;
+  padding: .6rem .95rem;
+  border-color: #a5e2c2;
+  border-radius: .8rem;
+  background: #d7f5e3;
+  color: #114e35;
+  font-size: 1rem;
+  line-height: 1.3;
+  font-weight: 650;
+  text-align: start;
+}
+.eg-footer-channels .eg-footer-whatsapp span { overflow-wrap: anywhere; }
+.eg-footer-channels > a:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px #fff;
+}
+@media (max-width: 25rem) {
+  .eg-footer-channels { gap: .125rem; }
+  .eg-footer-channels .eg-footer-whatsapp {
+    gap: .2rem;
+    padding: .45rem .24rem;
+    font-size: .94rem;
+  }
+  .eg-footer-channels .eg-footer-whatsapp svg { width: 1.05rem; height: 1.05rem; }
+}
+@media (hover: hover) {
+  .eg-footer-channels .eg-footer-network:hover { border-color: currentColor; box-shadow: inset 0 0 0 1px currentColor; }
+  .eg-footer-channels .eg-footer-whatsapp:hover { background: #b9ebd0; color: #103d2c; }
+}
+@media (forced-colors: active) {
+  .eg-footer-channels > a { border-color: LinkText; color: LinkText; }
+  .eg-footer-channels > a:focus-visible { outline-color: Highlight; }
+}

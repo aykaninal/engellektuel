@@ -1,0 +1,38 @@
+<!doctype html><html lang="@@LANG@@" dir="@@DIR@@"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>@@TITLE@@ · Engellektüel</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff3fa;color:#071f48;font-family:system-ui,sans-serif;text-align:center;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+nav{display:flex;justify-content:center;gap:14px;padding:18px;flex-wrap:wrap}button,select{font:inherit;padding:11px 16px;border-radius:9px;border:1px solid #15499a;color:#123778;background:white}button{background:#0c429e;color:white;cursor:pointer}
+main{width:min(1100px,98%);margin:auto;container-type:inline-size}
+article{position:relative;isolation:isolate;aspect-ratio:297/210;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:5cqw 7.5cqw 6.4cqw;background:radial-gradient(ellipse at center,#fff 45%,#f0f5ff 100%);overflow-wrap:anywhere}
+.frame{position:absolute;inset:0;width:100%;height:100%;z-index:-1;color:#184d9e}
+.logo{width:25cqw;height:auto;display:block}
+h1,h2,p{margin:0}h1{font:700 4.45cqw/1.19 Georgia,'Noto Serif',serif;letter-spacing:.22cqw;text-transform:uppercase;color:#081d47}
+[dir=rtl] h1{letter-spacing:normal}h2{font-size:3.55cqw;line-height:1.25;font-weight:500;max-width:72cqw;margin:.65cqw auto 0;padding-bottom:.55cqw;border-bottom:1px solid #8499bf;min-width:58cqw}
+.sal{font:italic 2cqw Georgia,serif;color:#3a527d}
+.divider{display:flex;align-items:center;justify-content:center;gap:1.3cqw}
+.divider:before,.divider:after{content:"";width:12cqw;height:1px;background:#8097bc}
+em{width:.72cqw;height:.72cqw;transform:rotate(45deg);background:#f86159}
+p{width:66cqw;font-size:1.75cqw;line-height:1.62;color:#1c3357}
+p strong{color:#053f9e}
+aside{position:absolute;right:5.1cqw;top:53%;width:9.1cqw;font-size:1.05cqw;line-height:1.1;color:#163d79}aside img{width:100%;display:block;margin-bottom:.25cqw}
+[dir=rtl] aside{right:auto;left:5.1cqw}
+footer{width:65cqw;display:grid;grid-template-columns:1fr 1fr;align-items:center;color:#0e3775;font-size:1.4cqw;line-height:1.5}
+footer div{padding:0 .55cqw}footer div+div{border-inline-start:1px solid #a6b7d3}footer b{display:block;font-size:1.64cqw;color:#071f48}footer div:last-child b{font:600 1.39cqw/1.8 monospace}
+.sample{font-size:1.28cqw;color:#85342e;position:absolute;bottom:3.6cqw;left:14%;right:14%}
+@page{size:A4 landscape;margin:0}
+@media print{body{background:white}nav{display:none}main{width:296mm}article{break-inside:avoid}}
+</style></head><body><nav>@@SELECT@@<button onclick="window.print()">@@PRINT@@</button></nav>
+<main><article>
+<svg class="frame" viewBox="0 0 1100 778" preserveAspectRatio="none" fill="none" aria-hidden="true">
+<defs><g id="corner" stroke="currentColor" stroke-width="1.6">
+<path d="M40 137V40H137M40 40C78 40 76 81 112 63M40 40C40 78 81 76 63 112"/>
+<path stroke-width="1" d="M51 52Q108 90 135 64M52 51Q90 108 64 135"/>
+<path d="M34 40L40 34 46 40 40 46Z M107 65L116 60 113 68Z M65 107L60 116 68 113Z" fill="#fa6259" stroke="none"/>
+</g></defs><g stroke="currentColor"><rect x="17" y="17" width="1066" height="744" stroke-width="2"/><rect x="22" y="22" width="1056" height="734"/><rect x="37" y="37" width="1026" height="704" stroke-width="1.4"/></g>
+<use href="#corner"/><use href="#corner" transform="translate(1100 0) scale(-1 1)"/><use href="#corner" transform="translate(0 778) scale(1 -1)"/><use href="#corner" transform="translate(1100 778) scale(-1 -1)"/></svg>
+<img class="logo" alt="Engellektüel · @@TAGLINE@@" src="@@LOGO@@">
+<h1>@@TITLE@@</h1>
+<div><div class="divider"><em></em>@@SAL@@<em></em></div><h2 dir="auto" style="@@NAMESIZE@@">@@NAME@@</h2></div>
+<p>@@BODY@@</p><aside><img src="@@QR@@" alt="@@URL@@">@@COURSE@@</aside>
+<footer><div>@@DATEWORD@@<b dir="ltr">@@DATE@@</b></div><div>@@NUMBER@@<b dir="ltr">@@ID@@</b></div></footer>
+<div class="sample">@@SAMPLE@@</div></article></main>@@EXTRA@@</body></html>

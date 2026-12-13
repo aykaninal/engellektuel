@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="@@LANG@@" dir="@@DIR@@"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>@@TITLE@@ · Engellektüel</title>
+<!--eng-meta-->
+<style>@@STYLE@@#siteHead .wrap,#footer .wrap{width:min(1320px,94%);margin:auto}
+#siteHead .wrap,#mainNav{display:flex;gap:clamp(12px,1.3vw,24px);align-items:center;justify-content:space-between}
+#siteHead .wrap{padding:12px 0;position:relative}
+#siteHead img,#footer img{display:block;width:clamp(200px,19vw,292px);max-width:100%}
+#siteHead a,#siteHead summary{color:#10284c;text-decoration:none;font-size:15px;font-weight:650;cursor:pointer}
+#siteHead a:hover,#siteHead summary:hover,#footer a:hover{text-decoration:underline}
+#siteHead .cta{color:white;background:#1749c9;border-radius:24px;padding:11px 17px}
+#siteHead details{position:relative}
+#siteHead .drop,#mainNav{z-index:10}
+#siteHead .drop{position:absolute;inset-inline-start:0;top:calc(100% + 12px);background:white;box-shadow:0 8px 25px #092c5526;padding:12px;border:1px solid #dbe2ee;border-radius:14px;width:255px}
+#siteHead .drop a{display:block;padding:9px}
+#hamb{display:none}
+#siteHead #language{font-size:15px;min-height:44px}
+#footer{background:#081d40;color:white;padding:38px 0 20px}
+#footer span{color:inherit;padding:0}
+#footer .footgrid{display:grid;grid-template-columns:1.35fr 1fr 1fr 1fr;gap:26px}
+#footer h3{font-size:17px;margin:0 0 9px;color:white}
+#footer a{color:#e3edff;text-decoration:none;display:flex;align-items:center;font-size:15px;font-weight:450;min-height:35px}
+#footer .footer-social,#footer .copyright{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+#footer .copyright{justify-content:space-between;border-top:1px solid #ffffff38;margin-top:28px;padding-top:17px;font-size:14px;color:#c4d7f3}
+#footer svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7}
+#footer .footer-social a{width:40px;height:40px;border:1px solid #ffffff42;justify-content:center;border-radius:50%}
+#footer #waContact{gap:8px;margin-top:12px;color:#7af2bb}
+#footer a:focus-visible{outline:3px solid gold;outline-offset:2px}
+@media(max-width:1220px){
+#hamb{display:block;padding:6px 12px;min-width:44px}
+#mainNav{display:none}
+#mainNav.open{display:flex;position:absolute;top:100%;inset-inline:0;background:white;border-radius:12px;box-shadow:0 10px 28px #16305a24;flex-direction:column;align-items:stretch;gap:1px;padding:13px;max-height:70vh;overflow:auto}
+#mainNav a,#mainNav summary{padding:10px}
+#siteHead .drop{position:static;width:100%;box-shadow:none}
+#siteHead .wrap>a{margin-inline-end:auto;min-width:0}
+}
+@media(max-width:920px){#footer .footgrid{grid-template-columns:1fr 1fr}.footbrand{grid-column:1/-1}}
+@media(max-width:540px){#footer .footgrid{grid-template-columns:1fr}#siteHead .wrap{gap:7px}#siteHead #language{width:93px;padding:6px}}
+#mainNav{background:transparent;padding:0;flex-wrap:nowrap;border-radius:0}
+#mainNav a{padding:8px 0;flex:none;text-align:start}
+#mainNav summary{padding:8px 0}
+#mainNav details{border:none;margin:0;padding:0;background:transparent}
+@media(max-width:1220px){#siteHead #mainNav.open{background:white;padding:12px;border-radius:12px}#mainNav a,#mainNav summary{padding:11px}}
+#siteHead #language{font-family:inherit;background:white;color:#133769;border:1px solid #748aad;border-radius:8px;padding:8px;max-width:100%}#mainNav [aria-current]{text-decoration:underline}#siteHead #mainNav>a[aria-current="page"]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px;color:#1449bd}
+@media(min-width:1221px){#siteHead #mainNav{gap:clamp(10px,1.1vw,17px);flex-wrap:wrap;justify-content:center}#siteHead #mainNav>a,#siteHead #mainNav summary{font-size:14px}#siteHead .wrap>a{flex:none}#siteHead img{width:clamp(184px,16vw,240px)}}
+</style></head><body>
+<a class="skip" href="#main">@@s:skip@@</a>
+
+<main class="wrap" tabindex="-1" id="main">
+<noscript>@@s:noscript@@</noscript>
+<section id="sim">
+<div class="eyebrow">@@s:eyebrow@@</div>
+<h1>@@s:title@@</h1>
+<p class="lead">@@s:intro@@</p>
+<div class="workspace">
+<aside class="panel settings">
+<h2>@@s:appearance@@</h2><p class="fine" id="fxStatus" role="status">@@s:filterOn@@</p><fieldset id="choices"><legend class="sr">@@s:chooseFx@@</legend></fieldset>
+<div class="rangehead"><label for="strength">@@s:strength@@</label><output id="pct" for="strength"></output></div>
+<input type="range" min="0" max="100" step="5" value="100" id="strength">
+<button class="secondary" id="reset">@@s:reset@@</button>
+</aside>
+<div class="panel board" id="play">
+<div class="stageTabs"><button id="liveTab" aria-pressed="true" aria-controls="demoStage">@@s:scenes@@</button><button id="compareTab" aria-pressed="false" aria-controls="comparison">@@s:compare@@</button></div>
+<div id="demoStage">
+<div class="stories" id="stories"><button>1 · @@s:ferry@@</button><button>2 · @@s:join@@</button><button>3 · @@s:market@@</button></div>
+<section class="brief" aria-labelledby="story"><div id="sender"></div><h2 id="story" tabindex="-1"></h2><p id="note"></p><strong id="walk"></strong></section>
+<div class="trialhead"><label id="aid"><input type="checkbox" id="help"><span id="aidName"></span></label><button class="secondary" id="toggleFx" aria-pressed="true">@@s:off@@</button></div>
+<div id="liveFrame"><div id="ferryScene">
+<div class="ferryTop">
+<strong class="operator"><svg aria-hidden="true" viewBox="0 0 32 32" width="31" height="31"><path fill="#ffb867" d="M15 2v18H2zm3 4 10 14H18Z"/><path d="M2 23h28l-5 6H8Z" fill="white"/></svg> @@s:operator@@</strong>
+<div class="drop">
+<button id="routes" aria-expanded="false" aria-controls="routeList"><span aria-hidden="true">☰</span> @@s:routes@@ <span aria-hidden="true">⌄</span></button>
+<div id="routeList" hidden><strong>@@s:destination@@</strong>
+<button data-island="0" aria-pressed="true">Büyükada</button><button data-island="1" aria-pressed="false">Heybeliada</button><button data-island="2" aria-pressed="false">Burgazada</button>
+</div></div></div>
+<div class="ferryCover"><div><small>@@s:sailings@@</small><h2 id="destination">Kadıköy → Büyükada</h2><span id="duration">75 @@s:minutes@@</span></div><div id="view98"></div></div>
+<form id="booking" autocomplete="off" novalidate>
+<div class="dayline"><label>@@s:day@@<select id="travelDay"><option value="">@@s:chooseDay@@</option><option>@@s:today@@</option><option>@@s:tomorrow@@</option><option>@@s:saturday@@</option></select></label>
+<div><span id="countLabel">@@s:passengers@@</span><div class="counter" role="group" aria-labelledby="countLabel">
+<button type="button" id="minus" aria-label="@@s:minusGuest@@" disabled>−</button><output id="count">1</output><button type="button" id="plus" aria-label="@@s:plusGuest@@">+</button></div></div></div>
+<fieldset id="times"><legend>@@s:departure@@</legend><div id="timeList"></div></fieldset>
+<p id="warning" role="alert"></p>
+<div class="bookbar"><span id="summary98" role="status">@@s:noTrip@@</span><button type="submit">@@s:checkTrip@@</button></div>
+</form>
+</div>
+<section id="joinScene" hidden>
+<div class="joinBanner"><span aria-hidden="true">📚</span><div><small>@@s:library@@</small><h2>@@s:application@@</h2></div></div>
+<form id="joinDemo" autocomplete="off" novalidate>
+<div class="joinIntro"><span>@@s:useSample@@</span><button id="fillDemo" type="button" class="secondary">@@s:fill@@</button></div>
+<div class="joinGrid">
+<div><label for="demoName">@@s:name@@</label><input id="demoName" required placeholder="Deniz Kaya" aria-describedby="nameErr"><span class="errorText" id="nameErr"></span></div>
+<div><label for="demoEmail">@@s:email@@</label><input type="email" id="demoEmail" required placeholder="deniz@example.com" aria-describedby="mailErr"><span class="errorText" id="mailErr"></span></div>
+</div>
+<fieldset id="formats"><legend>@@s:format@@</legend>
+<label><input type="radio" name="kind" value="print" aria-describedby="kindErr"> @@s:print@@</label>
+<label><input type="radio" name="kind" value="audio" aria-describedby="kindErr"> @@s:audio@@</label>
+<label><input type="radio" name="kind" value="digital" aria-describedby="kindErr"> @@s:ebook@@</label>
+<span class="errorText" id="kindErr"></span></fieldset>
+<div id="joinError" role="alert"></div>
+<button type="submit">@@s:submitForm@@</button>
+</form></section>
+<section id="shopScene" hidden>
+<div class="shopBanner"><h2>🌿 @@s:shop@@</h2><button id="goCart">@@s:basket@@ (0)</button></div>
+<div class="marketInside">
+<div id="items"></div>
+<h3 tabindex="-1" id="bagTitle">@@s:basket@@</h3>
+<div id="cartRows"></div>
+<div id="sumBox"><strong>@@s:total@@</strong><strong id="total">0 TL</strong></div>
+<div id="shopNotice" role="status"></div>
+<button id="checkout">@@s:checkout@@</button>
+</div></section>
+</div><div id="ticket" hidden>
+<div class="success"><span aria-hidden="true">✓</span> @@s:success@@</div><h3 tabindex="-1" id="ticketHeading">@@s:success@@</h3>
+<p id="ticketText"></p><p id="lesson"></p>
+<div class="actions"><button id="editTrip" class="secondary">@@s:edit@@</button><button id="newTrip">@@s:next@@</button></div>
+</div>
+<p class="note98">@@s:disclaimer@@</p>
+</div>
+<div id="comparison" hidden>
+<div class="toolbar"><h2 id="sampleTitle">@@s:sample@@</h2>
+<div class="upload"><button class="secondary" id="pick">@@s:upload@@</button>
+<input type="file" id="file" hidden accept="image/png,image/jpeg,image/webp">
+<button id="remove" class="plain" hidden>@@s:removeImage@@</button></div></div>
+<div id="fileMessage" role="status"></div>
+<div class="pair">
+<figure><figcaption>@@s:original@@</figcaption><div class="frame" id="original"></div></figure>
+<figure><figcaption id="filteredLabel">@@s:simulation@@</figcaption><div class="frame"><div id="filtered" aria-hidden="true"></div></div></figure>
+</div>
+</div>
+<label id="better"><input type="checkbox" id="fix"> @@s:showLabels@@</label>
+<div id="tip" class="tip" role="status"></div>
+</div></div>
+<div class="after"><p>@@s:imageNote@@</p><a href="@@EDU@@">@@s:course@@</a></div>
+</section>
+</main>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="vision" color-interpolation-filters="sRGB"><feColorMatrix id="matrix" type="matrix"/></filter></defs></svg>
+<template id="scene"><div class="scene">
+<svg viewBox="0 0 360 163" role="img" aria-label="@@s:imageAlt@@">
+<rect width="360" height="163" fill="#ffcf8e"/><circle cx="245" cy="58" r="38" fill="#fff5c7"/>
+<path fill="#eb8062" d="M0 70L49 28 85 54 112 34 190 88 235 66 267 79 309 49 360 75V120H0"/>
+<path fill="#bf4f54" d="M0 63L65 79 120 61 161 91 238 97 305 70 360 42V115H0"/>
+<path fill="#15695f" d="M0 37Q65 48 113 90L171 106H0M360 69L320 77 271 101H360"/>
+<path fill="#279ba5" d="M0 101H360V163H0Z"/><path fill="#126579" d="M0 116L156 125 61 130 285 143 196 151 360 147V163H0Z"/>
+<path fill="#ffe0ae" d="M191 104H302L216 109H268L219 112H294L202 115 237 110H187L245 106Z"/>
+<path stroke="#fff5dc" stroke-width="2" d="M55 113h74m118 17h65m-172 11h68m-99-23h35m118 25h76"/>
+<g fill="#0a3b47"><path d="M0 84L45 94 91 104 0 110ZM12 84L25 21 38 84ZM32 92L46 42 59 92ZM49 99L62 60 71 99ZM327 100L341 45 355 100ZM308 100L318 66 328 100Z"/>
+<path d="M112 127H183L171 135H126ZM260 121H292L285 125H267Z"/></g>
+<path fill="#fffcef" d="M152 58L115 122H152ZM157 74L178 122H157ZM277 90L262 118H277ZM280 101L290 118H280Z"/>
+<path fill="none" stroke="#593e51" stroke-width="2" stroke-linecap="round" d="M75 24l6 4 6-4m104 19l5 3 5-4m3-15l7 5 8-6"/>
+</svg>
+<div class="event"><small>@@s:weekend@@</small><h3>@@s:islandDay@@</h3><p>@@s:tour@@</p><div class="slots">
+<div><i></i>10.00 <b class="state">@@s:available@@</b></div>
+<div><i></i>13.00 <b class="state">@@s:full@@</b></div>
+<div><i></i>16.00 <b class="state">@@s:available@@</b></div>
+</div></div></div></template>
+<script>const simCopy=@@SIM_COPY@@;
+@@JS@@</script>
+</body></html>

@@ -1,0 +1,90 @@
+{
+  "en": [
+    "Can you navigate your site using only a keyboard?",
+    "Set your mouse aside. Follow the path from the menu to the contact form using Tab.",
+    "What should an image’s alt text say?",
+    "The same photo can serve different purposes. Start with what it tells visitors on this page.",
+    "Check cookie choices in three steps",
+    "Compare what changes before a visitor chooses, after rejection and after acceptance."
+  ],
+  "de": [
+    "Lässt sich Ihre Website nur mit der Tastatur bedienen?",
+    "Legen Sie die Maus beiseite. Folgen Sie mit der Tabulatortaste dem Weg vom Menü zum Kontaktformular.",
+    "Was gehört in den Alternativtext eines Bildes?",
+    "Dasselbe Foto kann verschiedene Aufgaben erfüllen. Was vermittelt es auf dieser Seite?",
+    "Cookie-Einstellungen in drei Schritten prüfen",
+    "Vergleichen Sie den Zustand vor der Auswahl, nach der Ablehnung und nach der Zustimmung."
+  ],
+  "fr": [
+    "Peut-on parcourir votre site au clavier ?",
+    "Laissez la souris de côté et suivez le parcours du menu au formulaire de contact avec la touche Tab.",
+    "Que mettre dans le texte alternatif d’une image ?",
+    "Une photo peut avoir plusieurs fonctions. Cherchez ce qu’elle apporte sur cette page.",
+    "Vérifiez les choix de cookies en trois étapes",
+    "Comparez les changements avant le choix, après le refus et après l’acceptation."
+  ],
+  "es": [
+    "¿Puedes navegar por tu sitio solo con el teclado?",
+    "Deja el ratón a un lado y usa el tabulador para ir del menú al formulario de contacto.",
+    "¿Qué debe decir el texto alternativo de una imagen?",
+    "Una misma foto puede cumplir funciones distintas. Decide qué comunica en esta página.",
+    "Comprueba las preferencias de cookies en tres pasos",
+    "Compara qué cambia antes de elegir, después de rechazar y después de aceptar."
+  ],
+  "ru": [
+    "Можно ли пользоваться сайтом только с клавиатуры?",
+    "Отложите мышь и пройдите от меню до формы обратной связи с помощью клавиши Tab.",
+    "Что написать в альтернативном тексте изображения?",
+    "Одна фотография может служить разным целям. Определите, что она сообщает посетителю здесь.",
+    "Проверьте настройки cookie в три шага",
+    "Сравните состояние до выбора посетителя, после отказа и после согласия."
+  ],
+  "az": [
+    "Saytınızda yalnız klaviatura ilə gəzmək mümkündürmü?",
+    "Siçanı kənara qoyun. Tab düyməsi ilə menyudan əlaqə formasına keçin.",
+    "Şəklin alternativ mətnində nə yazılmalıdır?",
+    "Eyni foto müxtəlif məqsədlər daşıya bilər. Bu səhifədə ziyarətçiyə nə dediyini müəyyən edin.",
+    "Kuki seçimlərini üç addımda yoxlayın",
+    "Seçimdən əvvəl, imtinadan sonra və razılıqdan sonra nəyin dəyişdiyini müqayisə edin."
+  ],
+  "tk": [
+    "Saýtyňyzda diňe klawiatura bilen gezip bolýarmy?",
+    "Syçanjygy bir gyra goýuň we Tab düwmesi bilen menýudan habarlaşma formasyna geçiň.",
+    "Suratyň alternatiw tekstinde näme ýazmaly?",
+    "Şol bir surat dürli maksatlara hyzmat edip biler. Onuň şu sahypada nämäni aňladýandygyny kesgitläň.",
+    "Kuki saýlawlaryny üç ädimde barlaň",
+    "Saýlawdan öňki, ret edilenden we kabul edilenden soňky ýagdaýlary deňeşdiriň."
+  ],
+  "el": [
+    "Μπορείτε να περιηγηθείτε στον ιστότοπο μόνο με το πληκτρολόγιο;",
+    "Αφήστε το ποντίκι και ακολουθήστε με το Tab τη διαδρομή από το μενού στη φόρμα επικοινωνίας.",
+    "Τι γράφουμε στο εναλλακτικό κείμενο μιας εικόνας;",
+    "Η ίδια φωτογραφία μπορεί να εξυπηρετεί διαφορετικούς σκοπούς. Τι μεταδίδει στη συγκεκριμένη σελίδα;",
+    "Ελέγξτε τις επιλογές cookies σε τρία βήματα",
+    "Συγκρίνετε τι αλλάζει πριν από την επιλογή, μετά την απόρριψη και μετά την αποδοχή."
+  ],
+  "ar": [
+    "هل يمكن تصفح موقعك بلوحة المفاتيح فقط؟",
+    "ضع الفأرة جانبًا وانتقل بمفتاح Tab من القائمة إلى نموذج التواصل.",
+    "ماذا تكتب في النص البديل للصورة؟",
+    "قد تؤدي الصورة نفسها أدوارًا مختلفة. حدّد المعلومة التي تنقلها هنا.",
+    "تحقّق من تفضيلات ملفات الارتباط في ثلاث خطوات",
+    "قارن ما يحدث قبل الاختيار وبعد الرفض وبعد الموافقة."
+  ],
+  "fa": [
+    "آیا می‌توان تنها با صفحه‌کلید در سایت شما حرکت کرد؟",
+    "ماوس را کنار بگذارید و با کلید Tab از منو به فرم تماس بروید.",
+    "در متن جایگزین تصویر چه بنویسیم؟",
+    "یک عکس می‌تواند کاربردهای گوناگونی داشته باشد. ببینید در این صفحه چه چیزی را بیان می‌کند.",
+    "تنظیمات کوکی را در سه گام بررسی کنید",
+    "وضعیت پیش از انتخاب، پس از رد کردن و پس از پذیرفتن را مقایسه کنید."
+  ],
+  "zh": [
+    "只用键盘就能浏览你的网站吗？",
+    "放下鼠标，用 Tab 键从菜单一路走到联系表单。",
+    "图片的替代文本应该写什么？",
+    "同一张照片可以有不同的用途。先想想它在这个页面向读者传达了什么。",
+    "分三步检查 Cookie 偏好",
+    "比较访客选择前、拒绝后和接受后分别发生了哪些变化。"
+  ]
+}

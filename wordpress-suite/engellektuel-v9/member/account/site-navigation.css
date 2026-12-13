@@ -1,0 +1,109 @@
+/* Give the six primary links room while keeping the demo and account controls distinct. */
+@media (min-width: 68.01rem) {
+  .site-mast .mast-inner nav.main-nav {column-gap: clamp(.55rem, 1.15vw, 1.15rem)}
+}
+footer.site-footer {
+  border-block-start: 1px solid #d3dce8;
+  background: #f7f9fc;
+  color: #19283b;
+}
+footer.site-footer > .site-footer-inner {
+  box-sizing: border-box;
+  inline-size: min(79rem, calc(100% - clamp(1rem, 4.6vw, 4rem) * 2));
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-flow: row nowrap;
+  gap: clamp(.8rem, 1.6vw, 1.65rem);
+  padding-inline: 0;
+  padding-block-start: 1.55rem;
+  /* Keep the last links reachable above both floating launchers at the end of the page. */
+  padding-block-end: calc(6rem + env(safe-area-inset-bottom, 0px));
+}
+footer.site-footer .site-footer-inner > .studio-brand {
+  flex: 0 1 auto;
+  inline-size: clamp(8.5rem, 12.5vw, 11rem);
+  max-inline-size: 100%;
+}
+footer.site-footer .site-footer-nav {
+  display: flex;
+  min-inline-size: 0;
+  flex: 1 1 0;
+  justify-content: center;
+  align-items: center;
+  flex-flow: row nowrap;
+  gap: .12rem clamp(.45rem, .95vw, .95rem);
+}
+footer.site-footer .site-footer-nav a {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  min-inline-size: 0;
+  min-block-size: 44px;
+  max-inline-size: 100%;
+  padding: .45rem .1rem;
+  margin: 0;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  text-align: start;
+  font: 650 .94rem/1.35 system-ui,sans-serif;
+  overflow-wrap: normal;
+  word-break: normal;
+  text-decoration: none;
+}
+footer.site-footer .site-footer-nav a:is(:hover,[aria-current="page"]) {
+  color: #263d94;
+  text-decoration: underline;
+  text-underline-offset: .24em;
+  text-decoration-thickness: .12em;
+}
+footer.site-footer .eg-footer-channels {
+  flex: 0 0 auto;
+  max-inline-size: 100%;
+  margin-inline-start: auto;
+  justify-content: end;
+}
+footer.site-footer a:focus-visible {outline: 3px solid #273f9a; outline-offset: 3px}
+@media (min-width: 74rem) {
+  footer.site-footer > .site-footer-inner {
+    /* At desktop widths the launchers sit in the outer margins, beside the links. */
+    --footer-edge: calc(6rem + max(env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px)));
+    inline-size: min(79rem, calc(100% - 2 * var(--footer-edge)));
+    padding-block-end: max(1.55rem, env(safe-area-inset-bottom, 0px));
+  }
+}
+@media (min-width: 60rem) and (max-width: 73.99rem) {
+  footer.site-footer > .site-footer-inner {
+    inline-size: calc(100% - 2rem);
+    column-gap: .75rem;
+  }
+  footer.site-footer .site-footer-inner > .studio-brand { inline-size: 7.75rem; }
+  footer.site-footer .site-footer-nav { column-gap: .4rem; }
+  footer.site-footer .site-footer-nav a { padding-inline: 0; }
+  footer.site-footer .eg-footer-channels { column-gap: .2rem; }
+  footer.site-footer .eg-footer-whatsapp { padding-inline: .5rem; gap: .25rem; }
+}
+@media (min-width: 60rem) {
+  footer.site-footer .site-footer-nav a { min-inline-size: min-content; }
+  html:lang(tr) .site-footer-nav a { white-space: nowrap; }
+}
+@media (max-width: 59.99rem) {
+  footer.site-footer > .site-footer-inner {flex-wrap: wrap; row-gap: .65rem}
+  footer.site-footer .site-footer-nav {flex: 1 1 24rem; flex-wrap: wrap}
+}
+@media (max-width: 44rem) {
+  footer.site-footer > .site-footer-inner {align-items: start; flex-direction: column; padding-block-start: 1.2rem}
+  footer.site-footer .site-footer-nav {flex: none; justify-content: start; gap: .12rem .85rem}
+  footer.site-footer .eg-footer-channels {align-self: end}
+}
+@media (max-width: 22rem) {
+  footer.site-footer > .site-footer-inner {
+    inline-size: calc(100% - 2 * max(.43rem, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px)));
+  }
+}
+@media (forced-colors: active) {
+  footer.site-footer .site-footer-nav a[aria-current="page"] {text-decoration: underline}
+  footer.site-footer a:focus-visible {outline-color: Highlight}
+}
