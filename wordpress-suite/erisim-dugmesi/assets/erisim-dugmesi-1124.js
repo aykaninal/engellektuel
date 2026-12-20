@@ -393,6 +393,21 @@ const messages = {"es":{"choices": {"size": ["Tamaño del texto", "Normal", "125
 for(const [l,m] of Object.entries(messages)){
  m.profiles.push(ui9[l][8]);m.profilePurpose.push(ui9[l][9]);m.profileHelp.push(ui9[l][9]);
 }
+// Turkish UX reference: retain stable profile IDs and actual preset effects.
+messages.tr.profiles = ['Rahat okuma','Daha büyük yazılar','Odaklanma','Daha net görünüm','Hareketsiz ekran','Klavye ile kullanım','Kolay tıklama','Disleksi dostu okuma','Renkleri ayırt etme','Kolay kullanım'];
+messages.tr.profilePurpose = ['Uzun yazıları daha rahat okuyun.','Küçük yazıları daha kolay görün.','Okuduğunuz satıra odaklanın.','Yazıları ve bağlantıları belirginleştirin.','Rahatsız edici hareketleri azaltın.','Fare kullanmadan sayfada gezinin.','Tıklama ve dokunma alanlarını büyütün.','Harfleri ve satırları daha rahat takip edin.','Renkler arasındaki farkları belirginleştirin.','Yazıları ve düğmeleri büyütün.'];
+messages.tr.profileHelp[9] = 'Yazıları %125 boyutunda gösterir, satır aralığını açar ve tıklama alanlarını büyütür.';
+messages.tr.copy.tabProfiles = 'Profil seçimi';
+messages.tr.copy.tabSettings = 'Tekil ayarlar';
+messages.tr.copy.reset = 'Ayarları sıfırla';
+messages.tr.copy.automatic = 'Otomatik (Tarayıcı dili)';
+messages.tr.copy.profileIntro = 'Bir profil seçin. Dilerseniz tekil ayarlardan görünümü değiştirin.';
+messages.tr.choices.font[0] = 'Okunabilir yazı tipi';
+messages.tr.choices.font[1] = 'Varsayılan';
+messages.tr.choices.align[1] = 'Varsayılan';
+messages.tr.choices.motion[0] = 'Hareketi azalt';
+ui9.tr[1] = 'Profil seçimi';
+ui9.tr[2] = 'Tekil ayarlar';
 const choices = messages.en.choices;
 function supportedLanguage(tag) {
   if (typeof tag !== 'string') return '';
@@ -417,7 +432,7 @@ function supportedLanguage(tag) {
     const fontSheet = style(document.head, '');
     document.body.appendChild(host);
     function automaticLanguage() {
-      const candidates = [config.language,document.documentElement.lang,...(navigator.languages || []), navigator.language];
+      const candidates = [...(navigator.languages || []), navigator.language];
       for (const candidate of candidates) {
         const code = supportedLanguage(candidate);
         if (code) return code;
