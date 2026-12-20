@@ -66,3 +66,42 @@ body{background:#f7f8fa}.producthero{position:relative;isolation:isolate;overflo
 .welcome-art:before{content:"";position:absolute;width:105%;aspect-ratio:1;border:1px solid #9dc4cd48;border-radius:50%;inset-inline-start:20%;top:-75%;box-shadow:0 0 0 25px #9dc4cd22,0 0 0 57px #9dc4cd18}
 .welcome-screen{position:absolute;inset:26px 22px 0;overflow:hidden;display:flex;justify-content:center;align-items:flex-start}.welcome-screen img{width:min(100%,470px);height:auto;display:block;border-radius:11px 11px 0 0;box-shadow:0 5px 22px #061b3080}
 @media(max-width:750px){.welcome64{grid-template-columns:1fr}.welcome-copy{padding:21px}.welcome64 h1{font-size:37px;margin:14px 0 12px}.welcome-art{height:190px}.welcome-screen{inset:14px 12px 0}.welcome-screen img{width:min(100%,355px)}.welcome-brand{font-size:15px}}
+
+/* Premium homepage — approved December 2026 design direction.
+   Shared by all localized home templates; existing controls and routes remain intact. */
+body{background:linear-gradient(180deg,#f2f7ff 0,#fff 65%,#f4f8fc 100%);color:#101e36}
+.welcome64{position:relative;isolation:isolate;align-items:stretch;background:radial-gradient(ellipse at 88% 10%,#d5e7ff 0,transparent 56%),linear-gradient(120deg,#fff,#eef5ff);border-color:#d8e4f5;box-shadow:0 12px 32px #153f7210}
+.welcome-copy{align-self:center}
+.welcome-brand{width:fit-content;max-width:100%;padding:7px 12px;border:1px solid #c7d9f4;border-radius:24px;background:#ffffffbf;font-size:clamp(13px,1.1vw,16px)}
+.welcome64 h1{color:#101e36;font-weight:800;letter-spacing:-.045em}
+.welcome64 h1 span{color:#114fb4}
+.welcome-copy a.primary,.installer64 .primary,.scan .action{background:#1355c4;color:#fff;border-radius:11px;box-shadow:0 5px 14px #124fa625}
+.welcome-art{min-height:320px;background:radial-gradient(ellipse at 60% 35%,#a8ccff,transparent 70%),linear-gradient(145deg,#e6efff,#c8ddfc)}
+.welcome-art:before{border-color:#fff8;box-shadow:0 0 0 26px #ffffff38,0 0 0 55px #ffffff24}
+.welcome-screen{inset:18px 20px 0}
+.welcome-screen img{width:min(100%,350px);border:1px solid #c5d5ec;border-radius:16px 16px 0 0;box-shadow:0 14px 32px #142e6140}
+.stage{gap:16px}
+.stage .course{background:radial-gradient(ellipse at 95% 90%,#214f9b,transparent 67%),linear-gradient(125deg,#091a35,#102e65);border:1px solid #294b83;border-radius:18px;box-shadow:0 8px 22px #122c5920}
+.course .enrol{background:#fff;color:#122647;border-radius:10px;min-height:44px}
+.stage .lab{background:linear-gradient(135deg,#f5fbff,#dcedfa);color:#112b47;border:1px solid #c8dded;border-radius:18px;box-shadow:0 8px 22px #122c5910}
+.labhead,.labfoot a{color:#234f80}
+.lab .ticket{box-shadow:0 3px 0 #a9c9df;background:#fff;color:#183554}
+.lab .ticket:before,.lab .ticket:after{background:#dfedf9}
+.lab .scene button,.lab .task button{background:#fff;color:#193e65;border-color:#9bbbd7;min-height:44px}
+.lab .scene button[aria-pressed=true],.lab .task button[aria-pressed=true]{background:#124da7;color:#fff;border-color:#124da7}
+.equipment{border-radius:18px;box-shadow:0 7px 22px #153f7210}
+.equipment .service{background:#f4f8ff;border-color:#d8e5f5}
+.installer64{border:0;background:#f7faff}
+.platform-grid button{min-height:56px;box-shadow:0 2px 5px #112b4710}
+.scan{background:linear-gradient(115deg,#091a35,#123c79);color:#fff;border-color:#1b3d70;border-radius:16px;box-shadow:0 8px 22px #142c5320}
+.scan p,.scan .hint{color:#e1ecff}
+.scan .fields label{color:#fff}
+.scan input,.scan select{color:#102f4e;background:#fff}
+.restored{text-align:start;padding-block:24px 34px}
+.restored .blogtop{margin-bottom:16px}
+.restored .v94posts>a,.post-grid>a{border-color:#d4e0f0;border-radius:16px;box-shadow:0 5px 16px #132d5210}
+.restored .cover95{aspect-ratio:16/9;object-fit:cover}
+.eng-card-text h3{color:#122647}
+@media(min-width:1050px){.platform-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:750px){.welcome-art{min-height:230px;height:230px}.welcome-screen{inset:12px 12px 0}.welcome-screen img{width:min(100%,290px)}.welcome-copy a.primary{width:100%}.stage .lab{padding:19px}.scan .action{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
